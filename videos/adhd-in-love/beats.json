@@ -1,0 +1,1231 @@
+{
+  "fps": 30,
+  "durationInFrames": 1050,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "ADHD in {Love}",
+      "subtitle": "(it's a lot)"
+    },
+    {
+      "start": 61,
+      "header": "Remembers {everything}..."
+    },
+    {
+      "start": 164,
+      "header": "The {hyperfocus} phase"
+    },
+    {
+      "start": 444,
+      "header": "Novelty vs {routine}"
+    },
+    {
+      "start": 536,
+      "header": "Small words, {big} hits",
+      "subtitle": "(Rejection sensitivity)"
+    },
+    {
+      "start": 639,
+      "header": "Big {gestures}"
+    },
+    {
+      "start": 756,
+      "header": "Full volume, then {silence}"
+    },
+    {
+      "start": 893,
+      "header": "Love with no {middle}"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "A",
+      "note": "Hook: host centre, heart pops",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "neutral",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "heart",
+          "x": 540,
+          "y": 460,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "heart",
+          "until": 61
+        }
+      ]
+    },
+    {
+      "frame": 44,
+      "word": "love",
+      "characters": [
+        {
+          "id": "host",
+          "x": 320,
+          "slide": true,
+          "pose": "wave"
+        },
+        {
+          "id": "friend",
+          "x": 780,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 54,
+      "word": "is",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 75
+        }
+      ]
+    },
+    {
+      "frame": 59,
+      "word": "lot.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "A LOT",
+          "x": 540,
+          "y": 720,
+          "until": 80
+        }
+      ]
+    },
+    {
+      "frame": 61,
+      "word": "They'll",
+      "note": "1: remembers breathing, forgets birthday",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "heart",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 71,
+      "word": "memorize",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "friend",
+          "label": "breathing: memorized",
+          "labelAt": {
+            "x": 700,
+            "y": 560
+          },
+          "until": 102
+        }
+      ]
+    },
+    {
+      "frame": 83,
+      "word": "how",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 103,
+      "word": "forget",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "cake",
+          "x": 540,
+          "y": 600,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 118,
+      "word": "birthday",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "teary",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 130,
+      "word": "three",
+      "props": [
+        {
+          "id": "years",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "3 years in a row",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 142,
+      "word": "years",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 161,
+      "word": "row.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral"
+        }
+      ]
+    },
+    {
+      "frame": 164,
+      "word": "In",
+      "note": "2: hyperfocus honeymoon",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "cake",
+          "exit": "pop"
+        },
+        {
+          "id": "years",
+          "exit": "pop"
+        },
+        {
+          "id": "laptop",
+          "x": 230,
+          "y": 480,
+          "scale": 0.7,
+          "text": "WORK",
+          "enter": "pop"
+        },
+        {
+          "id": "rent",
+          "type": "note",
+          "x": 520,
+          "y": 470,
+          "scale": 0.75,
+          "text": "Pay rent",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 189,
+      "word": "hyper-focus",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "laptop",
+          "until": 307
+        },
+        {
+          "type": "GreyOut",
+          "target": "rent",
+          "until": 307
+        },
+        {
+          "type": "Glow",
+          "target": "friend",
+          "until": 307
+        }
+      ]
+    },
+    {
+      "frame": 216,
+      "word": "you",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 223,
+      "word": "so",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 300
+        }
+      ]
+    },
+    {
+      "frame": 244,
+      "word": "feels",
+      "characters": [
+        {
+          "id": "friend",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 258,
+      "word": "nobody",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "teary",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 279,
+      "word": "really",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "celebrate"
+        }
+      ]
+    },
+    {
+      "frame": 292,
+      "word": "saw",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 309,
+      "word": "Then",
+      "note": "the Tuesday crash",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "side",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "laptop",
+          "exit": "pop"
+        },
+        {
+          "id": "rent",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 314,
+      "word": "Tuesday,",
+      "props": [
+        {
+          "id": "day",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "One Tuesday...",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 341,
+      "word": "forget",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "until": 400
+        }
+      ]
+    },
+    {
+      "frame": 354,
+      "word": "text",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "holdPhone"
+        }
+      ]
+    },
+    {
+      "frame": 365,
+      "word": "back",
+      "props": [
+        {
+          "id": "day",
+          "text": "Delivered. No reply."
+        }
+      ]
+    },
+    {
+      "frame": 379,
+      "word": "nine",
+      "props": [
+        {
+          "id": "clock",
+          "x": 780,
+          "y": 600,
+          "scale": 0.6,
+          "variant": "skip",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 389,
+      "word": "hours",
+      "props": [
+        {
+          "id": "day",
+          "text": "9 hours later"
+        }
+      ]
+    },
+    {
+      "frame": 411,
+      "word": "wonder",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ],
+      "props": [
+        {
+          "id": "clock",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "friend",
+          "text": "was it fake?",
+          "until": 444
+        }
+      ]
+    },
+    {
+      "frame": 440,
+      "word": "fake.",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "slumped"
+        }
+      ]
+    },
+    {
+      "frame": 444,
+      "word": "Novelty",
+      "note": "3: novelty vs routine (friend steps out)",
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 320,
+          "pose": "celebrate",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "day",
+          "exit": "pop"
+        },
+        {
+          "id": "bolt",
+          "x": 760,
+          "y": 560,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bolt",
+          "until": 488
+        }
+      ]
+    },
+    {
+      "frame": 458,
+      "word": "feels",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 488
+        }
+      ]
+    },
+    {
+      "frame": 475,
+      "word": "electricity.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "ZAP!",
+          "x": 760,
+          "y": 820,
+          "until": 488
+        }
+      ]
+    },
+    {
+      "frame": 488,
+      "word": "Routine",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ],
+      "props": [
+        {
+          "id": "bolt",
+          "exit": "pop"
+        },
+        {
+          "id": "cal",
+          "type": "calendar",
+          "x": 760,
+          "y": 560,
+          "variant": "same",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 500,
+      "word": "feels",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral"
+        }
+      ]
+    },
+    {
+      "frame": 518,
+      "word": "suffocation.",
+      "characters": [
+        {
+          "id": "host",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 536
+        }
+      ]
+    },
+    {
+      "frame": 536,
+      "word": "A",
+      "note": "4: tiny comment becomes a boulder",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 780,
+          "flip": true,
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "open",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "cal",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "You forgot the dishes",
+          "until": 580
+        }
+      ]
+    },
+    {
+      "frame": 549,
+      "word": "forgot",
+      "props": [
+        {
+          "id": "dishes",
+          "x": 800,
+          "y": 600,
+          "scale": 0.7,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 580,
+      "word": "hits",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "wide"
+        },
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "boulder",
+          "x": 330,
+          "y": 600,
+          "scale": 0.45,
+          "text": "",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 595,
+      "word": "you're",
+      "props": [
+        {
+          "id": "boulder",
+          "scale": 1.0,
+          "text": "FAILING AT BEING A PERSON"
+        }
+      ]
+    },
+    {
+      "frame": 603,
+      "word": "failing",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 619,
+      "word": "at",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 626,
+      "word": "being",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "shrug"
+        }
+      ]
+    },
+    {
+      "frame": 639,
+      "word": "They'll",
+      "note": "5: amazing surprise, wrong date",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "wide",
+          "mouth": "smile"
+        },
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "boulder",
+          "exit": "pop"
+        },
+        {
+          "id": "dishes",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 650,
+      "word": "plan",
+      "props": [
+        {
+          "id": "gift",
+          "x": 540,
+          "y": 560,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "gift",
+          "until": 718
+        }
+      ]
+    },
+    {
+      "frame": 670,
+      "word": "thoughtful",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "gift",
+          "until": 718
+        }
+      ]
+    },
+    {
+      "frame": 688,
+      "word": "surprise",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 712,
+      "word": "ever",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 718,
+      "word": "get",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "gift",
+          "exit": "pop"
+        },
+        {
+          "id": "anniv",
+          "type": "calendar",
+          "x": 540,
+          "y": 540,
+          "text": "Anniversary",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 729,
+      "word": "anniversary",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "anniv",
+          "label": "wrong day",
+          "until": 756
+        }
+      ]
+    },
+    {
+      "frame": 752,
+      "word": "wrong.",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "shrug",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 756,
+      "word": "They",
+      "note": "6: full volume, then the battery dies",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        },
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "anniv",
+          "exit": "pop"
+        },
+        {
+          "id": "battery",
+          "x": 250,
+          "y": 520,
+          "scale": 0.8,
+          "text": "100%",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 793
+        }
+      ]
+    },
+    {
+      "frame": 777,
+      "word": "full",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "FULL VOLUME",
+          "x": 540,
+          "y": 700,
+          "until": 795
+        }
+      ]
+    },
+    {
+      "frame": 793,
+      "word": "then",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "battery",
+          "text": "40%"
+        }
+      ]
+    },
+    {
+      "frame": 805,
+      "word": "silent",
+      "props": [
+        {
+          "id": "battery",
+          "text": "10%"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "...",
+          "until": 850
+        }
+      ]
+    },
+    {
+      "frame": 829,
+      "word": "two",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "side"
+        }
+      ],
+      "props": [
+        {
+          "id": "days",
+          "type": "card",
+          "x": 760,
+          "y": 560,
+          "text": "2 days",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 850,
+      "word": "feeling",
+      "speaker": "brain",
+      "characters": [
+        {
+          "id": "brain",
+          "x": 560,
+          "y": 880,
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "open",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "id": "days",
+          "exit": "pop"
+        },
+        {
+          "id": "battery",
+          "text": "2%"
+        }
+      ]
+    },
+    {
+      "frame": 868,
+      "word": "that",
+      "characters": [
+        {
+          "id": "brain",
+          "eyes": "spiral"
+        }
+      ]
+    },
+    {
+      "frame": 878,
+      "word": "wore",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "wobbly"
+        }
+      ],
+      "props": [
+        {
+          "id": "battery",
+          "text": "0%"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "brain",
+          "until": 893
+        }
+      ]
+    },
+    {
+      "frame": 893,
+      "word": "It's",
+      "note": "Close: not less, just no middle",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "brain",
+          "exit": "pop"
+        },
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "battery",
+          "exit": "pop"
+        },
+        {
+          "id": "heart",
+          "x": 540,
+          "y": 460,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 915,
+      "word": "love",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 930,
+      "word": "less.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NOT LESS",
+          "x": 540,
+          "y": 700,
+          "until": 945
+        }
+      ]
+    },
+    {
+      "frame": 943,
+      "word": "They",
+      "characters": [
+        {
+          "id": "host",
+          "x": 420,
+          "slide": true,
+          "pose": "wave"
+        },
+        {
+          "id": "friend",
+          "x": 680,
+          "slide": true,
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 946,
+      "word": "love",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "heart"
+        }
+      ]
+    },
+    {
+      "frame": 954,
+      "word": "deeply,",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 973,
+      "word": "chaotically,",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "heart"
+        }
+      ]
+    },
+    {
+      "frame": 997,
+      "word": "and",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 1011,
+      "word": "middle.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NO MIDDLE",
+          "x": 540,
+          "y": 700
+        }
+      ]
+    }
+  ]
+}

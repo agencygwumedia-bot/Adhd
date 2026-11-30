@@ -1,0 +1,622 @@
+[
+ {
+  "word": "A",
+  "start": 0.07,
+  "end": 0.07
+ },
+ {
+  "word": "D.H.D.",
+  "start": 0.07,
+  "end": 0.97
+ },
+ {
+  "word": "friendships",
+  "start": 0.97,
+  "end": 1.81
+ },
+ {
+  "word": "have",
+  "start": 1.81,
+  "end": 2.11
+ },
+ {
+  "word": "two",
+  "start": 2.11,
+  "end": 2.34
+ },
+ {
+  "word": "plans.",
+  "start": 2.34,
+  "end": 2.557
+ },
+ {
+  "word": "Everyone",
+  "start": 2.557,
+  "end": 3.177
+ },
+ {
+  "word": "starts",
+  "start": 3.177,
+  "end": 3.637
+ },
+ {
+  "word": "on",
+  "start": 3.637,
+  "end": 3.797
+ },
+ {
+  "word": "basic.",
+  "start": 3.797,
+  "end": 4.017
+ },
+ {
+  "word": "That's",
+  "start": 4.017,
+  "end": 4.337
+ },
+ {
+  "word": "the",
+  "start": 4.337,
+  "end": 4.537
+ },
+ {
+  "word": "masked",
+  "start": 4.537,
+  "end": 4.967
+ },
+ {
+  "word": "version.",
+  "start": 4.967,
+  "end": 5.474
+ },
+ {
+  "word": "Right",
+  "start": 5.474,
+  "end": 5.904
+ },
+ {
+  "word": "volume,",
+  "start": 5.904,
+  "end": 6.594
+ },
+ {
+  "word": "right",
+  "start": 6.594,
+  "end": 7.024
+ },
+ {
+  "word": "eye",
+  "start": 7.024,
+  "end": 7.306
+ },
+ {
+  "word": "contact,",
+  "start": 7.306,
+  "end": 7.986
+ },
+ {
+  "word": "no",
+  "start": 7.986,
+  "end": 8.055
+ },
+ {
+  "word": "tangents.",
+  "start": 8.055,
+  "end": 8.413
+ },
+ {
+  "word": "Premium",
+  "start": 8.413,
+  "end": 8.723
+ },
+ {
+  "word": "unlocks",
+  "start": 8.723,
+  "end": 9.033
+ },
+ {
+  "word": "when",
+  "start": 9.033,
+  "end": 9.203
+ },
+ {
+  "word": "their",
+  "start": 9.203,
+  "end": 9.423
+ },
+ {
+  "word": "brain",
+  "start": 9.423,
+  "end": 9.643
+ },
+ {
+  "word": "decides",
+  "start": 9.643,
+  "end": 9.953
+ },
+ {
+  "word": "you're",
+  "start": 9.953,
+  "end": 10.233
+ },
+ {
+  "word": "safe.",
+  "start": 10.233,
+  "end": 10.558
+ },
+ {
+  "word": "And",
+  "start": 10.558,
+  "end": 10.695
+ },
+ {
+  "word": "they",
+  "start": 10.695,
+  "end": 10.825
+ },
+ {
+  "word": "never",
+  "start": 10.825,
+  "end": 11.235
+ },
+ {
+  "word": "announce",
+  "start": 11.235,
+  "end": 11.783
+ },
+ {
+  "word": "it.",
+  "start": 11.783,
+  "end": 11.84
+ },
+ {
+  "word": "You",
+  "start": 11.84,
+  "end": 12.01
+ },
+ {
+  "word": "just",
+  "start": 12.01,
+  "end": 12.34
+ },
+ {
+  "word": "start",
+  "start": 12.34,
+  "end": 12.75
+ },
+ {
+  "word": "noticing.",
+  "start": 12.75,
+  "end": 13.121
+ },
+ {
+  "word": "They",
+  "start": 13.121,
+  "end": 13.291
+ },
+ {
+  "word": "talk",
+  "start": 13.291,
+  "end": 13.511
+ },
+ {
+  "word": "for",
+  "start": 13.511,
+  "end": 13.591
+ },
+ {
+  "word": "11",
+  "start": 13.591,
+  "end": 13.851
+ },
+ {
+  "word": "minutes",
+  "start": 13.851,
+  "end": 14.181
+ },
+ {
+  "word": "about",
+  "start": 14.181,
+  "end": 14.421
+ },
+ {
+  "word": "something",
+  "start": 14.421,
+  "end": 14.971
+ },
+ {
+  "word": "you",
+  "start": 14.971,
+  "end": 15.151
+ },
+ {
+  "word": "never",
+  "start": 15.151,
+  "end": 15.451
+ },
+ {
+  "word": "brought",
+  "start": 15.451,
+  "end": 15.735
+ },
+ {
+  "word": "up.",
+  "start": 15.735,
+  "end": 15.776
+ },
+ {
+  "word": "They",
+  "start": 15.776,
+  "end": 15.866
+ },
+ {
+  "word": "stop",
+  "start": 15.866,
+  "end": 16.106
+ },
+ {
+  "word": "mid-sentence,",
+  "start": 16.106,
+  "end": 16.949
+ },
+ {
+  "word": "get",
+  "start": 16.949,
+  "end": 16.989
+ },
+ {
+  "word": "distracted,",
+  "start": 16.989,
+  "end": 17.706
+ },
+ {
+  "word": "and",
+  "start": 17.706,
+  "end": 17.802
+ },
+ {
+  "word": "finish",
+  "start": 17.802,
+  "end": 18.032
+ },
+ {
+  "word": "the",
+  "start": 18.032,
+  "end": 18.292
+ },
+ {
+  "word": "thought",
+  "start": 18.292,
+  "end": 18.802
+ },
+ {
+  "word": "20",
+  "start": 18.802,
+  "end": 19.242
+ },
+ {
+  "word": "minutes",
+  "start": 19.242,
+  "end": 19.832
+ },
+ {
+  "word": "later,",
+  "start": 19.832,
+  "end": 20.252
+ },
+ {
+  "word": "like",
+  "start": 20.252,
+  "end": 20.542
+ },
+ {
+  "word": "no",
+  "start": 20.542,
+  "end": 20.682
+ },
+ {
+  "word": "time",
+  "start": 20.682,
+  "end": 20.938
+ },
+ {
+  "word": "passed.",
+  "start": 20.938,
+  "end": 21.009
+ },
+ {
+  "word": "They",
+  "start": 21.009,
+  "end": 21.359
+ },
+ {
+  "word": "stop",
+  "start": 21.359,
+  "end": 21.589
+ },
+ {
+  "word": "apologizing",
+  "start": 21.589,
+  "end": 22.399
+ },
+ {
+  "word": "for",
+  "start": 22.399,
+  "end": 22.619
+ },
+ {
+  "word": "every",
+  "start": 22.619,
+  "end": 23.039
+ },
+ {
+  "word": "little",
+  "start": 23.039,
+  "end": 23.372
+ },
+ {
+  "word": "thing.",
+  "start": 23.372,
+  "end": 23.464
+ },
+ {
+  "word": "They",
+  "start": 23.464,
+  "end": 23.744
+ },
+ {
+  "word": "send",
+  "start": 23.744,
+  "end": 24.014
+ },
+ {
+  "word": "you",
+  "start": 24.014,
+  "end": 24.234
+ },
+ {
+  "word": "a",
+  "start": 24.234,
+  "end": 24.304
+ },
+ {
+  "word": "9-minute",
+  "start": 24.304,
+  "end": 25.004
+ },
+ {
+  "word": "voice",
+  "start": 25.004,
+  "end": 25.354
+ },
+ {
+  "word": "note",
+  "start": 25.354,
+  "end": 25.634
+ },
+ {
+  "word": "at",
+  "start": 25.634,
+  "end": 25.774
+ },
+ {
+  "word": "1",
+  "start": 25.774,
+  "end": 25.984
+ },
+ {
+  "word": "a.m.",
+  "start": 25.984,
+  "end": 26.574
+ },
+ {
+  "word": "with",
+  "start": 26.574,
+  "end": 26.824
+ },
+ {
+  "word": "no",
+  "start": 26.824,
+  "end": 26.956
+ },
+ {
+  "word": "context.",
+  "start": 26.956,
+  "end": 27.121
+ },
+ {
+  "word": "That's",
+  "start": 27.121,
+  "end": 27.561
+ },
+ {
+  "word": "not",
+  "start": 27.561,
+  "end": 27.771
+ },
+ {
+  "word": "bad",
+  "start": 27.771,
+  "end": 27.981
+ },
+ {
+  "word": "manners.",
+  "start": 27.981,
+  "end": 28.371
+ },
+ {
+  "word": "That's",
+  "start": 28.371,
+  "end": 28.381
+ },
+ {
+  "word": "their",
+  "start": 28.381,
+  "end": 28.711
+ },
+ {
+  "word": "brain",
+  "start": 28.711,
+  "end": 29.041
+ },
+ {
+  "word": "deciding",
+  "start": 29.041,
+  "end": 29.571
+ },
+ {
+  "word": "it",
+  "start": 29.571,
+  "end": 29.701
+ },
+ {
+  "word": "can",
+  "start": 29.701,
+  "end": 29.901
+ },
+ {
+  "word": "stop",
+  "start": 29.901,
+  "end": 30.171
+ },
+ {
+  "word": "pretending.",
+  "start": 30.171,
+  "end": 30.511
+ },
+ {
+  "word": "If",
+  "start": 30.511,
+  "end": 30.561
+ },
+ {
+  "word": "your",
+  "start": 30.561,
+  "end": 30.811
+ },
+ {
+  "word": "A.D.H.D.",
+  "start": 30.811,
+  "end": 31.761
+ },
+ {
+  "word": "friend",
+  "start": 31.761,
+  "end": 32.001
+ },
+ {
+  "word": "stops",
+  "start": 32.001,
+  "end": 32.321
+ },
+ {
+  "word": "masking",
+  "start": 32.321,
+  "end": 32.671
+ },
+ {
+  "word": "around",
+  "start": 32.671,
+  "end": 33.091
+ },
+ {
+  "word": "you,",
+  "start": 33.091,
+  "end": 33.366
+ },
+ {
+  "word": "that's",
+  "start": 33.366,
+  "end": 33.696
+ },
+ {
+  "word": "the",
+  "start": 33.696,
+  "end": 33.906
+ },
+ {
+  "word": "compliment.",
+  "start": 33.906,
+  "end": 34.488
+ },
+ {
+  "word": "You're",
+  "start": 34.488,
+  "end": 34.868
+ },
+ {
+  "word": "one",
+  "start": 34.868,
+  "end": 35.058
+ },
+ {
+  "word": "of",
+  "start": 35.058,
+  "end": 35.238
+ },
+ {
+  "word": "the",
+  "start": 35.238,
+  "end": 35.358
+ },
+ {
+  "word": "few",
+  "start": 35.358,
+  "end": 35.568
+ },
+ {
+  "word": "places",
+  "start": 35.568,
+  "end": 35.938
+ },
+ {
+  "word": "their",
+  "start": 35.533,
+  "end": 35.733
+ },
+ {
+  "word": "brain",
+  "start": 35.733,
+  "end": 36.033
+ },
+ {
+  "word": "gets",
+  "start": 36.033,
+  "end": 36.233
+ },
+ {
+  "word": "to",
+  "start": 36.233,
+  "end": 36.367
+ },
+ {
+  "word": "rest.",
+  "start": 36.367,
+  "end": 36.8
+ },
+ {
+  "word": "Follow",
+  "start": 36.9,
+  "end": 37.1
+ },
+ {
+  "word": "for",
+  "start": 37.089,
+  "end": 37.269
+ },
+ {
+  "word": "more",
+  "start": 37.269,
+  "end": 37.569
+ },
+ {
+  "word": "A.D.H.D.",
+  "start": 37.569,
+  "end": 38.399
+ },
+ {
+  "word": "stuff.",
+  "start": 38.399,
+  "end": 38.809
+ }
+]

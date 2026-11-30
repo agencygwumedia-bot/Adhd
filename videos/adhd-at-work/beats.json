@@ -1,0 +1,1253 @@
+{
+  "fps": 30,
+  "durationInFrames": 1200,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "ADHD at {Work}",
+      "subtitle": "(is a mystery)"
+    },
+    {
+      "start": 67,
+      "header": "The {morning} sprint"
+    },
+    {
+      "start": 213,
+      "header": "The {simple} report"
+    },
+    {
+      "start": 326,
+      "header": "The {meeting}"
+    },
+    {
+      "start": 435,
+      "header": "The {emergency}"
+    },
+    {
+      "start": 589,
+      "header": "How it {works}:",
+      "subtitle": "(Interest-based nervous system)"
+    },
+    {
+      "start": 822,
+      "header": "What the boss {says}",
+      "subtitle": "(vs. what they hear)"
+    },
+    {
+      "start": 985,
+      "header": "Not a bad {employee}"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "ADHD",
+      "note": "Hook: host centre, confused",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "laptop0",
+          "type": "laptop",
+          "x": 540,
+          "y": 600,
+          "text": "WORK",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 42,
+      "word": "work",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 53,
+      "word": "mystery.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ],
+      "props": [
+        {
+          "id": "laptop0",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "until": 69
+        }
+      ]
+    },
+    {
+      "frame": 67,
+      "word": "They'll",
+      "note": "Morning sprint",
+      "characters": [
+        {
+          "id": "host",
+          "x": 320,
+          "slide": true,
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 91,
+      "word": "40",
+      "props": [
+        {
+          "id": "inbox",
+          "x": 780,
+          "y": 760,
+          "scale": 1.3,
+          "text": "40",
+          "variant": "count",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 124,
+      "word": "9,",
+      "props": [
+        {
+          "id": "nine",
+          "type": "card",
+          "x": 780,
+          "y": 520,
+          "text": "before 9:00",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "holdPhone",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 130,
+      "word": "fix",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "inbox",
+          "exit": "pop"
+        },
+        {
+          "id": "nine",
+          "exit": "pop"
+        },
+        {
+          "id": "printer",
+          "x": 780,
+          "y": 780,
+          "scale": 1.3,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 141,
+      "word": "printer,",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "mouth": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "printer",
+          "variant": "fixed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "printer",
+          "until": 160
+        }
+      ]
+    },
+    {
+      "frame": 158,
+      "word": "reorganize",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "mouth": "open"
+        }
+      ],
+      "props": [
+        {
+          "id": "printer",
+          "exit": "pop"
+        },
+        {
+          "id": "folders",
+          "x": 780,
+          "y": 780,
+          "scale": 1.2,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 192,
+      "word": "shared",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "folders",
+          "variant": "tidy"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "folders",
+          "until": 213
+        }
+      ]
+    },
+    {
+      "frame": 205,
+      "word": "drive.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 213
+        }
+      ]
+    },
+    {
+      "frame": 213,
+      "word": "Then",
+      "note": "Cut to desk: the simple report",
+      "cut": true,
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "sitDesk",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "folders",
+          "exit": "pop"
+        },
+        {
+          "id": "report",
+          "type": "laptop",
+          "x": 540,
+          "y": 640,
+          "scale": 1.3,
+          "text": "|"
+        }
+      ]
+    },
+    {
+      "frame": 218,
+      "note": "stare (3f after Then)",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 228,
+      "word": "one",
+      "props": [
+        {
+          "id": "task",
+          "type": "note",
+          "x": 840,
+          "y": 470,
+          "rotate": 6,
+          "text": "Simple report",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 248,
+      "word": "report",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "report",
+          "until": 326
+        }
+      ]
+    },
+    {
+      "frame": 268,
+      "word": "3",
+      "props": [
+        {
+          "id": "clock",
+          "x": 230,
+          "y": 470,
+          "variant": "skip",
+          "scale": 0.8,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 274,
+      "word": "hours",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 288,
+      "word": "and",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 300,
+      "word": "not",
+      "characters": [
+        {
+          "id": "host",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 326
+        }
+      ]
+    },
+    {
+      "frame": 319,
+      "word": "word.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "0 WORDS",
+          "x": 540,
+          "y": 880,
+          "until": 326
+        }
+      ]
+    },
+    {
+      "frame": 326,
+      "word": "They'll",
+      "note": "Meeting",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 790,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "report",
+          "exit": "pop"
+        },
+        {
+          "id": "task",
+          "exit": "pop"
+        },
+        {
+          "id": "clock",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 352,
+      "word": "best",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "bulb",
+          "x": 300,
+          "y": 560,
+          "scale": 1.2,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bulb",
+          "until": 437
+        }
+      ]
+    },
+    {
+      "frame": 378,
+      "word": "meeting",
+      "speaker": "friend",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "pointing"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "...and Q3 budgets...",
+          "until": 437
+        }
+      ]
+    },
+    {
+      "frame": 394,
+      "word": "forget",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 405,
+      "word": "everything",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "side"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 437
+        }
+      ]
+    },
+    {
+      "frame": 423,
+      "word": "else",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "smile",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 435,
+      "word": "But",
+      "note": "Emergency at 4:59 Friday",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "bulb",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 464,
+      "word": "emergency",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "siren",
+          "x": 540,
+          "y": 540,
+          "scale": 1.3,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 486,
+      "word": "4:59",
+      "props": [
+        {
+          "id": "time",
+          "type": "card",
+          "x": 250,
+          "y": 800,
+          "text": "4:59 PM",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 513,
+      "word": "Friday,",
+      "props": [
+        {
+          "id": "cal",
+          "type": "calendar",
+          "x": 840,
+          "y": 800,
+          "scale": 0.7,
+          "text": "FRIDAY",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 529,
+      "word": "they're",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 546,
+      "word": "calmest",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "host",
+          "until": 591
+        }
+      ]
+    },
+    {
+      "frame": 581,
+      "word": "building.",
+      "props": [
+        {
+          "id": "time",
+          "exit": "pop"
+        },
+        {
+          "id": "cal",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "CALM",
+          "x": 540,
+          "y": 880,
+          "until": 591
+        }
+      ]
+    },
+    {
+      "frame": 589,
+      "word": "Their",
+      "note": "How it works: Brain + bars",
+      "speaker": "brain",
+      "characters": [
+        {
+          "id": "host",
+          "x": 270,
+          "slide": true,
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        },
+        {
+          "id": "brain",
+          "x": 790,
+          "pose": "wave",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "id": "siren",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 610,
+      "word": "doesn't",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "neutral"
+        }
+      ],
+      "props": [
+        {
+          "id": "bars",
+          "x": 540,
+          "y": 660,
+          "text": "85,12",
+          "variant": "Ability,Interest",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 646,
+      "word": "ability,",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 659,
+      "word": "runs",
+      "characters": [
+        {
+          "id": "brain",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 678,
+      "word": "interest.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "label": "running low",
+          "box": {
+            "x": 560,
+            "y": 700,
+            "w": 190,
+            "h": 140
+          },
+          "labelAt": {
+            "x": 655,
+            "y": 660
+          },
+          "until": 690
+        }
+      ]
+    },
+    {
+      "frame": 688,
+      "word": "boring",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        },
+        {
+          "id": "brain",
+          "pose": "shrug"
+        }
+      ],
+      "props": [
+        {
+          "id": "bars",
+          "exit": "pop"
+        },
+        {
+          "id": "hill",
+          "x": 540,
+          "y": 640,
+          "scale": 0.9,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 704,
+      "word": "task",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "label": "boring task",
+          "target": "hill",
+          "until": 769
+        }
+      ]
+    },
+    {
+      "frame": 732,
+      "word": "pushing",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "handsOnHead",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 769
+        }
+      ]
+    },
+    {
+      "frame": 752,
+      "word": "uphill.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary"
+        }
+      ]
+    },
+    {
+      "frame": 769,
+      "word": "crisis",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "wide",
+          "mouth": "open"
+        },
+        {
+          "id": "brain",
+          "pose": "neutral",
+          "eyes": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "hill",
+          "exit": "pop"
+        },
+        {
+          "id": "siren2",
+          "type": "siren",
+          "x": 540,
+          "y": 560,
+          "scale": 1.3,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 784,
+      "word": "like",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "celebrate"
+        }
+      ]
+    },
+    {
+      "frame": 794,
+      "word": "superpower.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "siren2",
+          "exit": "pop"
+        },
+        {
+          "id": "bolt",
+          "x": 540,
+          "y": 560,
+          "scale": 1.3,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bolt",
+          "until": 824
+        },
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 824
+        }
+      ]
+    },
+    {
+      "frame": 822,
+      "word": "And",
+      "note": "Boss: tiny remark becomes a boulder",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "brain",
+          "exit": "pop"
+        },
+        {
+          "id": "host",
+          "x": 290,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "boss",
+          "x": 790,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "bolt",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 838,
+      "word": "says",
+      "speaker": "boss",
+      "characters": [
+        {
+          "id": "boss",
+          "pose": "pointing"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "boss",
+          "text": "Just be more organized.",
+          "until": 892
+        }
+      ]
+    },
+    {
+      "frame": 868,
+      "word": "organized,",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 890,
+      "word": "hear",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "boss",
+          "pose": "neutral",
+          "mouth": "closed"
+        },
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "rock",
+          "type": "boulder",
+          "x": 540,
+          "y": 560,
+          "scale": 0.45,
+          "text": "...",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 912,
+      "word": "mistake",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ],
+      "props": [
+        {
+          "id": "rock",
+          "scale": 0.6,
+          "text": "one more mistake..."
+        }
+      ]
+    },
+    {
+      "frame": 932,
+      "word": "everyone",
+      "props": [
+        {
+          "id": "rock",
+          "scale": 0.8
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 987
+        }
+      ]
+    },
+    {
+      "frame": 949,
+      "word": "finds",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped"
+        }
+      ]
+    },
+    {
+      "frame": 971,
+      "word": "don't",
+      "props": [
+        {
+          "id": "rock",
+          "scale": 1.05,
+          "text": "you don't belong"
+        }
+      ]
+    },
+    {
+      "frame": 985,
+      "word": "They're",
+      "note": "Not bad employees",
+      "characters": [
+        {
+          "id": "boss",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "rock",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 998,
+      "word": "not",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NOT BAD",
+          "x": 540,
+          "y": 600,
+          "until": 1028
+        }
+      ]
+    },
+    {
+      "frame": 1009,
+      "word": "employees.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "wave"
+        }
+      ]
+    },
+    {
+      "frame": 1026,
+      "word": "Their",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 1052,
+      "word": "12",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "tabs",
+          "x": 540,
+          "y": 580,
+          "scale": 0.9,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1080,
+      "word": "3",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "spiral"
+        }
+      ],
+      "props": [
+        {
+          "id": "tabs",
+          "exit": "pop"
+        },
+        {
+          "id": "p1",
+          "type": "progress",
+          "x": 540,
+          "y": 440,
+          "text": "Project 1",
+          "variant": "50",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1086,
+      "note": "projects (+4f)",
+      "props": [
+        {
+          "id": "p2",
+          "type": "progress",
+          "x": 540,
+          "y": 580,
+          "text": "Project 2",
+          "variant": "45",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1099,
+      "word": "half",
+      "props": [
+        {
+          "id": "p3",
+          "type": "progress",
+          "x": 540,
+          "y": 720,
+          "text": "Project 3",
+          "variant": "55",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1111,
+      "word": "done,",
+      "characters": [
+        {
+          "id": "host",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 1127,
+      "word": "best",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "exit": "pop"
+        },
+        {
+          "id": "p2",
+          "exit": "pop"
+        },
+        {
+          "id": "p3",
+          "exit": "pop"
+        },
+        {
+          "id": "bulb2",
+          "type": "bulb",
+          "x": 780,
+          "y": 560,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bulb2",
+          "until": 1200
+        }
+      ]
+    },
+    {
+      "frame": 1172,
+      "word": "meeting",
+      "props": [
+        {
+          "id": "over",
+          "type": "card",
+          "x": 320,
+          "y": 560,
+          "text": "Meeting over",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1182,
+      "word": "ends.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "open"
+        }
+      ]
+    }
+  ]
+}

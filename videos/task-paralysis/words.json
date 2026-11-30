@@ -1,0 +1,687 @@
+[
+ {
+  "word": "ADHD",
+  "start": 0.07,
+  "end": 0.45
+ },
+ {
+  "word": "pattern",
+  "start": 0.45,
+  "end": 1.27
+ },
+ {
+  "word": "recognition.",
+  "start": 1.27,
+  "end": 2.143
+ },
+ {
+  "word": "They",
+  "start": 2.143,
+  "end": 2.483
+ },
+ {
+  "word": "will",
+  "start": 2.483,
+  "end": 2.643
+ },
+ {
+  "word": "instantly",
+  "start": 2.643,
+  "end": 3.203
+ },
+ {
+  "word": "dislike",
+  "start": 3.203,
+  "end": 3.643
+ },
+ {
+  "word": "someone",
+  "start": 3.643,
+  "end": 4.083
+ },
+ {
+  "word": "everyone",
+  "start": 4.083,
+  "end": 4.583
+ },
+ {
+  "word": "else",
+  "start": 4.583,
+  "end": 4.823
+ },
+ {
+  "word": "loves,",
+  "start": 4.823,
+  "end": 5.113
+ },
+ {
+  "word": "say",
+  "start": 5.113,
+  "end": 5.373
+ },
+ {
+  "word": "nothing,",
+  "start": 5.373,
+  "end": 5.705
+ },
+ {
+  "word": "and",
+  "start": 5.705,
+  "end": 5.855
+ },
+ {
+  "word": "then",
+  "start": 5.855,
+  "end": 6.085
+ },
+ {
+  "word": "be",
+  "start": 6.085,
+  "end": 6.175
+ },
+ {
+  "word": "quietly",
+  "start": 6.175,
+  "end": 6.525
+ },
+ {
+  "word": "right",
+  "start": 6.525,
+  "end": 6.995
+ },
+ {
+  "word": "about",
+  "start": 6.995,
+  "end": 7.465
+ },
+ {
+  "word": "it",
+  "start": 7.465,
+  "end": 7.655
+ },
+ {
+  "word": "six",
+  "start": 7.655,
+  "end": 7.935
+ },
+ {
+  "word": "months",
+  "start": 7.935,
+  "end": 8.214
+ },
+ {
+  "word": "later.",
+  "start": 8.214,
+  "end": 8.275
+ },
+ {
+  "word": "They",
+  "start": 8.275,
+  "end": 8.575
+ },
+ {
+  "word": "get",
+  "start": 8.575,
+  "end": 8.725
+ },
+ {
+  "word": "bored",
+  "start": 8.725,
+  "end": 9.095
+ },
+ {
+  "word": "halfway",
+  "start": 9.095,
+  "end": 9.515
+ },
+ {
+  "word": "through",
+  "start": 9.515,
+  "end": 9.929
+ },
+ {
+  "word": "a",
+  "start": 9.929,
+  "end": 9.929
+ },
+ {
+  "word": "movie,",
+  "start": 9.929,
+  "end": 9.979
+ },
+ {
+  "word": "because",
+  "start": 9.979,
+  "end": 10.439
+ },
+ {
+  "word": "they",
+  "start": 10.439,
+  "end": 10.699
+ },
+ {
+  "word": "solve",
+  "start": 10.699,
+  "end": 11.019
+ },
+ {
+  "word": "the",
+  "start": 11.019,
+  "end": 11.219
+ },
+ {
+  "word": "ending",
+  "start": 11.219,
+  "end": 11.609
+ },
+ {
+  "word": "during",
+  "start": 11.609,
+  "end": 11.999
+ },
+ {
+  "word": "the",
+  "start": 11.999,
+  "end": 12.189
+ },
+ {
+  "word": "opening",
+  "start": 12.189,
+  "end": 12.495
+ },
+ {
+  "word": "scene.",
+  "start": 12.495,
+  "end": 12.55
+ },
+ {
+  "word": "They",
+  "start": 12.55,
+  "end": 12.78
+ },
+ {
+  "word": "interrupt",
+  "start": 12.78,
+  "end": 13.256
+ },
+ {
+  "word": "people",
+  "start": 13.256,
+  "end": 13.438
+ },
+ {
+  "word": "because",
+  "start": 13.438,
+  "end": 13.868
+ },
+ {
+  "word": "their",
+  "start": 13.868,
+  "end": 14.098
+ },
+ {
+  "word": "brain",
+  "start": 14.098,
+  "end": 14.388
+ },
+ {
+  "word": "finished",
+  "start": 14.388,
+  "end": 14.908
+ },
+ {
+  "word": "the",
+  "start": 14.908,
+  "end": 15.038
+ },
+ {
+  "word": "sentence",
+  "start": 15.038,
+  "end": 15.478
+ },
+ {
+  "word": "ten",
+  "start": 15.478,
+  "end": 15.648
+ },
+ {
+  "word": "seconds",
+  "start": 15.648,
+  "end": 16.011
+ },
+ {
+  "word": "ago",
+  "start": 16.011,
+  "end": 16.054
+ },
+ {
+  "word": "and",
+  "start": 16.054,
+  "end": 16.104
+ },
+ {
+  "word": "got",
+  "start": 16.104,
+  "end": 16.384
+ },
+ {
+  "word": "tired",
+  "start": 16.384,
+  "end": 16.854
+ },
+ {
+  "word": "of",
+  "start": 16.854,
+  "end": 17.011
+ },
+ {
+  "word": "waiting.",
+  "start": 17.011,
+  "end": 17.063
+ },
+ {
+  "word": "They",
+  "start": 17.063,
+  "end": 17.373
+ },
+ {
+  "word": "get",
+  "start": 17.373,
+  "end": 17.463
+ },
+ {
+  "word": "genuinely",
+  "start": 17.463,
+  "end": 17.973
+ },
+ {
+  "word": "annoyed",
+  "start": 17.973,
+  "end": 18.359
+ },
+ {
+  "word": "about",
+  "start": 18.359,
+  "end": 18.459
+ },
+ {
+  "word": "problems",
+  "start": 18.459,
+  "end": 18.919
+ },
+ {
+  "word": "that",
+  "start": 18.919,
+  "end": 19.149
+ },
+ {
+  "word": "haven't",
+  "start": 19.149,
+  "end": 19.589
+ },
+ {
+  "word": "happened",
+  "start": 19.589,
+  "end": 19.999
+ },
+ {
+  "word": "yet,",
+  "start": 19.999,
+  "end": 20.157
+ },
+ {
+  "word": "because",
+  "start": 20.157,
+  "end": 20.197
+ },
+ {
+  "word": "their",
+  "start": 20.197,
+  "end": 20.537
+ },
+ {
+  "word": "brain",
+  "start": 20.537,
+  "end": 20.857
+ },
+ {
+  "word": "has",
+  "start": 20.857,
+  "end": 21.077
+ },
+ {
+  "word": "already",
+  "start": 21.077,
+  "end": 21.607
+ },
+ {
+  "word": "run",
+  "start": 21.607,
+  "end": 21.827
+ },
+ {
+  "word": "the",
+  "start": 21.827,
+  "end": 22.047
+ },
+ {
+  "word": "whole",
+  "start": 22.047,
+  "end": 22.255
+ },
+ {
+  "word": "thing",
+  "start": 22.255,
+  "end": 22.495
+ },
+ {
+  "word": "to",
+  "start": 22.495,
+  "end": 22.645
+ },
+ {
+  "word": "its",
+  "start": 22.645,
+  "end": 22.865
+ },
+ {
+  "word": "conclusion.",
+  "start": 22.865,
+  "end": 23.269
+ },
+ {
+  "word": "They",
+  "start": 23.269,
+  "end": 23.489
+ },
+ {
+  "word": "notice",
+  "start": 23.489,
+  "end": 23.809
+ },
+ {
+  "word": "the",
+  "start": 23.809,
+  "end": 23.969
+ },
+ {
+  "word": "exact",
+  "start": 23.969,
+  "end": 24.279
+ },
+ {
+  "word": "moment",
+  "start": 24.279,
+  "end": 24.499
+ },
+ {
+  "word": "your",
+  "start": 24.499,
+  "end": 24.719
+ },
+ {
+  "word": "tone",
+  "start": 24.719,
+  "end": 24.939
+ },
+ {
+  "word": "changes",
+  "start": 24.939,
+  "end": 25.329
+ },
+ {
+  "word": "and",
+  "start": 25.329,
+  "end": 25.469
+ },
+ {
+  "word": "know",
+  "start": 25.469,
+  "end": 25.709
+ },
+ {
+  "word": "you're",
+  "start": 25.709,
+  "end": 26.019
+ },
+ {
+  "word": "lying",
+  "start": 26.019,
+  "end": 26.289
+ },
+ {
+  "word": "before",
+  "start": 26.289,
+  "end": 26.609
+ },
+ {
+  "word": "you",
+  "start": 26.609,
+  "end": 26.769
+ },
+ {
+  "word": "finish",
+  "start": 26.769,
+  "end": 27.169
+ },
+ {
+  "word": "the",
+  "start": 27.169,
+  "end": 27.349
+ },
+ {
+  "word": "sentence.",
+  "start": 27.349,
+  "end": 27.989
+ },
+ {
+  "word": "They",
+  "start": 27.989,
+  "end": 28.259
+ },
+ {
+  "word": "pick",
+  "start": 28.259,
+  "end": 28.449
+ },
+ {
+  "word": "up",
+  "start": 28.449,
+  "end": 28.559
+ },
+ {
+  "word": "a",
+  "start": 28.559,
+  "end": 28.609
+ },
+ {
+  "word": "new",
+  "start": 28.609,
+  "end": 28.779
+ },
+ {
+  "word": "hobby,",
+  "start": 28.779,
+  "end": 29.039
+ },
+ {
+  "word": "master",
+  "start": 29.039,
+  "end": 29.239
+ },
+ {
+  "word": "the",
+  "start": 29.239,
+  "end": 29.359
+ },
+ {
+  "word": "pattern",
+  "start": 29.359,
+  "end": 29.769
+ },
+ {
+  "word": "in",
+  "start": 29.769,
+  "end": 29.979
+ },
+ {
+  "word": "two",
+  "start": 29.979,
+  "end": 30.049
+ },
+ {
+  "word": "weeks,",
+  "start": 30.049,
+  "end": 30.422
+ },
+ {
+  "word": "and",
+  "start": 30.422,
+  "end": 30.456
+ },
+ {
+  "word": "drop",
+  "start": 30.456,
+  "end": 30.606
+ },
+ {
+  "word": "it",
+  "start": 30.606,
+  "end": 30.666
+ },
+ {
+  "word": "immediately,",
+  "start": 30.666,
+  "end": 31.416
+ },
+ {
+  "word": "because",
+  "start": 31.416,
+  "end": 31.83
+ },
+ {
+  "word": "once",
+  "start": 31.83,
+  "end": 32.17
+ },
+ {
+  "word": "the",
+  "start": 32.17,
+  "end": 32.35
+ },
+ {
+  "word": "puzzle",
+  "start": 32.35,
+  "end": 32.79
+ },
+ {
+  "word": "is",
+  "start": 32.79,
+  "end": 32.94
+ },
+ {
+  "word": "solved,",
+  "start": 32.94,
+  "end": 33.14
+ },
+ {
+  "word": "there",
+  "start": 33.14,
+  "end": 33.57
+ },
+ {
+  "word": "is",
+  "start": 33.57,
+  "end": 33.66
+ },
+ {
+  "word": "nothing",
+  "start": 33.66,
+  "end": 34.16
+ },
+ {
+  "word": "left",
+  "start": 34.16,
+  "end": 34.279
+ },
+ {
+  "word": "to",
+  "start": 34.279,
+  "end": 34.279
+ },
+ {
+  "word": "do.",
+  "start": 34.279,
+  "end": 34.381
+ },
+ {
+  "word": "And",
+  "start": 34.381,
+  "end": 34.531
+ },
+ {
+  "word": "they",
+  "start": 34.531,
+  "end": 34.731
+ },
+ {
+  "word": "feel",
+  "start": 34.731,
+  "end": 34.931
+ },
+ {
+  "word": "actual",
+  "start": 34.931,
+  "end": 35.281
+ },
+ {
+  "word": "physical",
+  "start": 35.281,
+  "end": 35.631
+ },
+ {
+  "word": "rage",
+  "start": 35.631,
+  "end": 35.821
+ },
+ {
+  "word": "when",
+  "start": 35.821,
+  "end": 36.031
+ },
+ {
+  "word": "someone",
+  "start": 36.031,
+  "end": 36.381
+ },
+ {
+  "word": "explains",
+  "start": 36.381,
+  "end": 36.781
+ },
+ {
+  "word": "something",
+  "start": 36.781,
+  "end": 37.231
+ },
+ {
+  "word": "they",
+  "start": 37.231,
+  "end": 37.378
+ },
+ {
+  "word": "understood",
+  "start": 37.378,
+  "end": 37.848
+ },
+ {
+  "word": "the",
+  "start": 37.848,
+  "end": 37.998
+ },
+ {
+  "word": "first",
+  "start": 37.998,
+  "end": 38.298
+ }
+]

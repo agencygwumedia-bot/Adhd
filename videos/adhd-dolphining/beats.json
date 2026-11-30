@@ -1,0 +1,1140 @@
+{
+ "fps": 30,
+ "durationInFrames": 1067,
+ "audio": "voiceover.tight.wav",
+ "headerCrossfade": 4,
+ "sections": [
+  {
+   "start": 0,
+   "header": "{ADHD} Dolphining",
+   "subtitle": "(explained like you're five)"
+  },
+  {
+   "start": 82,
+   "header": "Situation: {Burnt toast}"
+  },
+  {
+   "start": 328,
+   "header": "How it {works}:",
+   "subtitle": "(Dolphining)"
+  },
+  {
+   "start": 483,
+   "header": "In {their} head",
+   "subtitle": "(it makes sense)"
+  },
+  {
+   "start": 767,
+   "header": "They're just {continuing}"
+  },
+  {
+   "start": 851,
+   "header": "Tent part {out loud}",
+   "subtitle": "(no explaining)"
+  },
+  {
+   "start": 965,
+   "header": "{Comfortable} around you"
+  },
+  {
+   "start": 1001
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "A",
+   "note": "Hook: host + the word, dolphin jumps in",
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "host",
+     "x": 300,
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 22,
+   "word": "dolphin-ing,",
+   "props": [
+    {
+     "id": "dol",
+     "type": "dolphin",
+     "x": 560,
+     "y": 620,
+     "scale": 1.3,
+     "variant": "jump",
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "dol",
+     "until": 60
+    }
+   ]
+  },
+  {
+   "frame": 47,
+   "word": "explained",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 63,
+   "word": "like",
+   "props": [
+    {
+     "id": "five",
+     "type": "card",
+     "x": 540,
+     "y": 420,
+     "text": "Explain like I'm 5",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 82,
+   "word": "five.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "dol",
+     "exit": "pop"
+    },
+    {
+     "id": "five",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 82,
+   "word": "You",
+   "note": "Situation",
+   "characters": [
+    {
+     "id": "partner",
+     "x": 780,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 88,
+   "word": "tell",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 104,
+   "word": "friend,",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "partner",
+     "label": "friend",
+     "labelAt": {
+      "x": 780,
+      "y": 560
+     },
+     "until": 124
+    }
+   ]
+  },
+  {
+   "frame": 110,
+   "word": "My",
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "host",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "My toast burnt this morning.",
+     "side": "right",
+     "until": 150
+    }
+   ]
+  },
+  {
+   "frame": 115,
+   "word": "toast",
+   "props": [
+    {
+     "id": "toast",
+     "x": 540,
+     "y": 720,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 124,
+   "word": "burnt",
+   "props": [
+    {
+     "id": "toast",
+     "variant": "burnt"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 145,
+   "word": "morning.",
+   "props": [
+    {
+     "id": "toast",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 153,
+   "word": "They",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "partner",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ],
+   "speaker": null
+  },
+  {
+   "frame": 169,
+   "word": "quiet,",
+   "characters": [
+    {
+     "id": "partner",
+     "eyes": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 179,
+   "word": "stare",
+   "characters": [
+    {
+     "id": "partner",
+     "eyes": "wide"
+    },
+    {
+     "id": "host",
+     "eyes": "wide",
+     "mouth": "wobbly"
+    }
+   ]
+  },
+  {
+   "frame": 196,
+   "word": "you.",
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "neutral"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 226
+    }
+   ]
+  },
+  {
+   "frame": 203,
+   "word": "Then,",
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 215,
+   "word": "Do",
+   "speaker": "partner",
+   "characters": [
+    {
+     "id": "partner",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "partner",
+     "text": "Do you still have that tent?",
+     "side": "left",
+     "until": 270
+    }
+   ]
+  },
+  {
+   "frame": 251,
+   "word": "tent?",
+   "props": [
+    {
+     "id": "tent",
+     "x": 540,
+     "y": 720,
+     "scale": 0.8,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 254,
+   "word": "And",
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "wide",
+     "mouth": "open"
+    },
+    {
+     "id": "partner",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 270,
+   "word": "Which",
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "Which part of breakfast involved camping?",
+     "side": "right",
+     "until": 326
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral"
+    }
+   ]
+  },
+  {
+   "frame": 291,
+   "word": "breakfast",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 324,
+   "word": "camping?",
+   "props": [
+    {
+     "id": "tent",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 328,
+   "word": "That's",
+   "note": "How it works",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "partner",
+     "pose": "wave",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 341,
+   "word": "dolphin-ing.",
+   "props": [
+    {
+     "id": "dol",
+     "type": "dolphin",
+     "x": 540,
+     "y": 640,
+     "scale": 1.2,
+     "variant": "jump",
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "dol",
+     "label": "Dolphining",
+     "labelAt": {
+      "x": 540,
+      "y": 500
+     },
+     "until": 357
+    }
+   ]
+  },
+  {
+   "frame": 357,
+   "word": "One",
+   "speaker": "brain",
+   "props": [
+    {
+     "id": "dol",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "partner",
+     "exit": "sink"
+    },
+    {
+     "id": "brain",
+     "x": 780,
+     "flip": true,
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open",
+     "enter": "float"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "brain",
+     "text": "!",
+     "side": "left",
+     "until": 376
+    }
+   ]
+  },
+  {
+   "frame": 376,
+   "word": "surfaces,",
+   "props": [
+    {
+     "id": "dol",
+     "type": "dolphin",
+     "x": 300,
+     "y": 560,
+     "scale": 0.9,
+     "variant": "jump",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 392,
+   "word": "dives",
+   "props": [
+    {
+     "id": "dol",
+     "exit": "sink"
+    }
+   ],
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "handOnChin"
+    }
+   ]
+  },
+  {
+   "frame": 408,
+   "word": "underwater,",
+   "props": [
+    {
+     "id": "uw",
+     "type": "card",
+     "x": 540,
+     "y": 900,
+     "text": "(underwater…)",
+     "enter": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 432,
+   "word": "pops",
+   "props": [
+    {
+     "id": "uw",
+     "exit": "pop"
+    },
+    {
+     "id": "dol",
+     "type": "dolphin",
+     "x": 800,
+     "y": 520,
+     "scale": 0.9,
+     "variant": "jump left",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "pointing"
+    }
+   ]
+  },
+  {
+   "frame": 443,
+   "word": "somewhere",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 473,
+   "word": "different.",
+   "props": [
+    {
+     "id": "dol",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ]
+  },
+  {
+   "frame": 483,
+   "word": "In",
+   "note": "Their logic chain",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 499,
+   "word": "head,",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "handOnChin"
+    }
+   ]
+  },
+  {
+   "frame": 519,
+   "word": "makes",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "pointing",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 533,
+   "word": "Burnt",
+   "props": [
+    {
+     "id": "toast",
+     "variant": "burnt",
+     "x": 170,
+     "y": 540,
+     "scale": 0.65,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 555,
+   "word": "smoke",
+   "props": [
+    {
+     "id": "alarm",
+     "x": 410,
+     "y": 540,
+     "scale": 0.65,
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "brain",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 580,
+   "word": "batteries.",
+   "props": [
+    {
+     "id": "batt",
+     "type": "batteries",
+     "x": 650,
+     "y": 540,
+     "scale": 0.65,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 601,
+   "word": "flashlight",
+   "props": [
+    {
+     "id": "fl",
+     "type": "flashlight",
+     "x": 890,
+     "y": 540,
+     "scale": 0.65,
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 626,
+   "word": "never",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "frown"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "batt",
+     "until": 664
+    }
+   ]
+  },
+  {
+   "frame": 664,
+   "word": "last",
+   "props": [
+    {
+     "id": "last",
+     "type": "card",
+     "x": 540,
+     "y": 700,
+     "text": "last time they used it",
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "fl",
+     "until": 690
+    }
+   ],
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 690,
+   "word": "Camping.",
+   "props": [
+    {
+     "id": "last",
+     "exit": "pop"
+    },
+    {
+     "id": "camp",
+     "type": "card",
+     "x": 260,
+     "y": 700,
+     "text": "Camping",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 716,
+   "word": "Tent.",
+   "props": [
+    {
+     "id": "tent",
+     "x": 730,
+     "y": 760,
+     "scale": 0.7,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "tent",
+     "until": 766
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 730,
+   "word": "All",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "celebrate",
+     "eyes": "wide",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 749,
+   "word": "three",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "3 seconds",
+     "x": 540,
+     "y": 1000,
+     "color": "#D7263D",
+     "size": 96,
+     "until": 767
+    }
+   ]
+  },
+  {
+   "frame": 767,
+   "word": "So",
+   "note": "They're just continuing",
+   "props": [
+    {
+     "id": "toast",
+     "exit": "pop"
+    },
+    {
+     "id": "alarm",
+     "exit": "pop"
+    },
+    {
+     "id": "batt",
+     "exit": "pop"
+    },
+    {
+     "id": "fl",
+     "exit": "pop"
+    },
+    {
+     "id": "camp",
+     "exit": "pop"
+    },
+    {
+     "id": "tent",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 791,
+   "word": "they're",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "pointing"
+    }
+   ]
+  },
+  {
+   "frame": 810,
+   "word": "continuing",
+   "props": [
+    {
+     "id": "route",
+     "x": 540,
+     "y": 640,
+     "text": "Toast;Camping;Tent",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 838,
+   "word": "conversation.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "wave",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 851,
+   "word": "And",
+   "note": "Out loud",
+   "props": [
+    {
+     "id": "route",
+     "exit": "pop"
+    }
+   ],
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "brain",
+     "exit": "sink"
+    },
+    {
+     "id": "partner",
+     "x": 780,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile",
+     "enter": "right"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 883,
+   "word": "tent",
+   "speaker": "partner",
+   "characters": [
+    {
+     "id": "partner",
+     "mouth": "open",
+     "pose": "pointing"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "partner",
+     "text": "…so, the tent?",
+     "side": "left",
+     "until": 913
+    }
+   ]
+  },
+  {
+   "frame": 913,
+   "word": "without",
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "shrug",
+     "mouth": "smile"
+    },
+    {
+     "id": "host",
+     "eyes": "wide",
+     "pose": "handOnChin"
+    }
+   ]
+  },
+  {
+   "frame": 927,
+   "word": "explaining",
+   "props": [
+    {
+     "id": "route",
+     "x": 540,
+     "y": 640,
+     "text": "Toast;???;Tent",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 950,
+   "word": "connections,",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "route",
+     "label": "skipped steps",
+     "labelAt": {
+      "x": 540,
+      "y": 420
+     },
+     "until": 965
+    }
+   ]
+  },
+  {
+   "frame": 965,
+   "word": "comfortable",
+   "note": "Comfortable",
+   "props": [
+    {
+     "id": "route",
+     "exit": "pop"
+    },
+    {
+     "id": "heart",
+     "x": 540,
+     "y": 620,
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "partner",
+     "eyes": "hearts",
+     "mouth": "smile",
+     "pose": "neutral"
+    },
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "heart",
+     "until": 1001
+    },
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "partner",
+     "until": 1000
+    }
+   ]
+  },
+  {
+   "frame": 991,
+   "word": "around",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "wave",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 1001,
+   "word": "Comment",
+   "note": "CTA",
+   "props": [
+    {
+     "id": "heart",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    },
+    {
+     "id": "partner",
+     "pose": "wave",
+     "eyes": "normal"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "Comment below",
+     "x": 540,
+     "y": 560,
+     "color": "#D7263D",
+     "size": 92,
+     "until": 1018
+    }
+   ]
+  },
+  {
+   "frame": 1018,
+   "word": "dolphin-ing",
+   "props": [
+    {
+     "id": "dol",
+     "type": "dolphin",
+     "x": 540,
+     "y": 760,
+     "scale": 1.1,
+     "variant": "jump",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 1042,
+   "word": "below.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    },
+    {
+     "id": "partner",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "dol",
+     "until": 1067
+    }
+   ]
+  }
+ ]
+}

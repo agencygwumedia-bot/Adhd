@@ -1,0 +1,712 @@
+[
+ {
+  "word": "ADHD",
+  "start": 0.06,
+  "end": 1.07
+ },
+ {
+  "word": "at",
+  "start": 1.07,
+  "end": 1.48
+ },
+ {
+  "word": "work",
+  "start": 1.48,
+  "end": 1.58
+ },
+ {
+  "word": "is",
+  "start": 1.58,
+  "end": 1.75
+ },
+ {
+  "word": "a",
+  "start": 1.75,
+  "end": 1.83
+ },
+ {
+  "word": "mystery.",
+  "start": 1.83,
+  "end": 2.284
+ },
+ {
+  "word": "They'll",
+  "start": 2.284,
+  "end": 2.824
+ },
+ {
+  "word": "answer",
+  "start": 2.824,
+  "end": 3.094
+ },
+ {
+  "word": "40",
+  "start": 3.094,
+  "end": 3.534
+ },
+ {
+  "word": "emails",
+  "start": 3.534,
+  "end": 3.844
+ },
+ {
+  "word": "before",
+  "start": 3.844,
+  "end": 4.184
+ },
+ {
+  "word": "9,",
+  "start": 4.184,
+  "end": 4.407
+ },
+ {
+  "word": "fix",
+  "start": 4.407,
+  "end": 4.617
+ },
+ {
+  "word": "the",
+  "start": 4.617,
+  "end": 4.757
+ },
+ {
+  "word": "printer,",
+  "start": 4.757,
+  "end": 5.237
+ },
+ {
+  "word": "and",
+  "start": 5.237,
+  "end": 5.337
+ },
+ {
+  "word": "reorganize",
+  "start": 5.337,
+  "end": 5.897
+ },
+ {
+  "word": "the",
+  "start": 5.897,
+  "end": 6.147
+ },
+ {
+  "word": "whole",
+  "start": 6.147,
+  "end": 6.477
+ },
+ {
+  "word": "shared",
+  "start": 6.477,
+  "end": 6.907
+ },
+ {
+  "word": "drive.",
+  "start": 6.907,
+  "end": 7.164
+ },
+ {
+  "word": "Then",
+  "start": 7.164,
+  "end": 7.244
+ },
+ {
+  "word": "stare",
+  "start": 7.244,
+  "end": 7.524
+ },
+ {
+  "word": "at",
+  "start": 7.524,
+  "end": 7.664
+ },
+ {
+  "word": "one",
+  "start": 7.664,
+  "end": 7.884
+ },
+ {
+  "word": "simple",
+  "start": 7.884,
+  "end": 8.324
+ },
+ {
+  "word": "report",
+  "start": 8.324,
+  "end": 8.804
+ },
+ {
+  "word": "for",
+  "start": 8.804,
+  "end": 9.004
+ },
+ {
+  "word": "3",
+  "start": 9.004,
+  "end": 9.204
+ },
+ {
+  "word": "hours",
+  "start": 9.204,
+  "end": 9.654
+ },
+ {
+  "word": "and",
+  "start": 9.654,
+  "end": 10.064
+ },
+ {
+  "word": "not",
+  "start": 10.064,
+  "end": 10.254
+ },
+ {
+  "word": "type",
+  "start": 10.254,
+  "end": 10.624
+ },
+ {
+  "word": "a",
+  "start": 10.624,
+  "end": 10.694
+ },
+ {
+  "word": "word.",
+  "start": 10.694,
+  "end": 10.924
+ },
+ {
+  "word": "They'll",
+  "start": 10.924,
+  "end": 11.364
+ },
+ {
+  "word": "have",
+  "start": 11.364,
+  "end": 11.604
+ },
+ {
+  "word": "the",
+  "start": 11.604,
+  "end": 11.784
+ },
+ {
+  "word": "best",
+  "start": 11.784,
+  "end": 12.034
+ },
+ {
+  "word": "idea",
+  "start": 12.034,
+  "end": 12.284
+ },
+ {
+  "word": "in",
+  "start": 12.284,
+  "end": 12.404
+ },
+ {
+  "word": "the",
+  "start": 12.404,
+  "end": 12.664
+ },
+ {
+  "word": "meeting",
+  "start": 12.664,
+  "end": 13.034
+ },
+ {
+  "word": "and",
+  "start": 13.034,
+  "end": 13.194
+ },
+ {
+  "word": "forget",
+  "start": 13.194,
+  "end": 13.564
+ },
+ {
+  "word": "everything",
+  "start": 13.564,
+  "end": 14.174
+ },
+ {
+  "word": "else",
+  "start": 14.174,
+  "end": 14.472
+ },
+ {
+  "word": "anyone",
+  "start": 14.472,
+  "end": 14.472
+ },
+ {
+  "word": "said.",
+  "start": 14.472,
+  "end": 14.553
+ },
+ {
+  "word": "But",
+  "start": 14.553,
+  "end": 14.553
+ },
+ {
+  "word": "give",
+  "start": 14.553,
+  "end": 14.813
+ },
+ {
+  "word": "them",
+  "start": 14.813,
+  "end": 15.093
+ },
+ {
+  "word": "a",
+  "start": 15.093,
+  "end": 15.133
+ },
+ {
+  "word": "client",
+  "start": 15.133,
+  "end": 15.533
+ },
+ {
+  "word": "emergency",
+  "start": 15.533,
+  "end": 16.193
+ },
+ {
+  "word": "at",
+  "start": 16.193,
+  "end": 16.263
+ },
+ {
+  "word": "4:59",
+  "start": 16.263,
+  "end": 16.863
+ },
+ {
+  "word": "on",
+  "start": 16.863,
+  "end": 16.993
+ },
+ {
+  "word": "a",
+  "start": 16.993,
+  "end": 17.153
+ },
+ {
+  "word": "Friday,",
+  "start": 17.153,
+  "end": 17.618
+ },
+ {
+  "word": "and",
+  "start": 17.618,
+  "end": 17.693
+ },
+ {
+  "word": "they're",
+  "start": 17.693,
+  "end": 18.103
+ },
+ {
+  "word": "the",
+  "start": 18.103,
+  "end": 18.253
+ },
+ {
+  "word": "calmest",
+  "start": 18.253,
+  "end": 18.713
+ },
+ {
+  "word": "person",
+  "start": 18.713,
+  "end": 19.113
+ },
+ {
+  "word": "in",
+  "start": 19.113,
+  "end": 19.243
+ },
+ {
+  "word": "the",
+  "start": 19.243,
+  "end": 19.433
+ },
+ {
+  "word": "building.",
+  "start": 19.433,
+  "end": 19.688
+ },
+ {
+  "word": "Their",
+  "start": 19.688,
+  "end": 20.038
+ },
+ {
+  "word": "brain",
+  "start": 20.038,
+  "end": 20.398
+ },
+ {
+  "word": "doesn't",
+  "start": 20.398,
+  "end": 20.878
+ },
+ {
+  "word": "run",
+  "start": 20.878,
+  "end": 21.088
+ },
+ {
+  "word": "low",
+  "start": 21.088,
+  "end": 21.298
+ },
+ {
+  "word": "on",
+  "start": 21.298,
+  "end": 21.591
+ },
+ {
+  "word": "ability,",
+  "start": 21.591,
+  "end": 21.951
+ },
+ {
+  "word": "it",
+  "start": 21.951,
+  "end": 22.021
+ },
+ {
+  "word": "runs",
+  "start": 22.021,
+  "end": 22.301
+ },
+ {
+  "word": "low",
+  "start": 22.301,
+  "end": 22.501
+ },
+ {
+  "word": "on",
+  "start": 22.501,
+  "end": 22.651
+ },
+ {
+  "word": "interest.",
+  "start": 22.651,
+  "end": 22.989
+ },
+ {
+  "word": "A",
+  "start": 22.989,
+  "end": 23.009
+ },
+ {
+  "word": "boring",
+  "start": 23.009,
+  "end": 23.549
+ },
+ {
+  "word": "task",
+  "start": 23.549,
+  "end": 23.759
+ },
+ {
+  "word": "feels",
+  "start": 23.759,
+  "end": 24.139
+ },
+ {
+  "word": "like",
+  "start": 24.139,
+  "end": 24.459
+ },
+ {
+  "word": "pushing",
+  "start": 24.459,
+  "end": 24.919
+ },
+ {
+  "word": "a",
+  "start": 24.919,
+  "end": 24.949
+ },
+ {
+  "word": "car",
+  "start": 24.949,
+  "end": 25.149
+ },
+ {
+  "word": "uphill.",
+  "start": 25.149,
+  "end": 25.625
+ },
+ {
+  "word": "A",
+  "start": 25.625,
+  "end": 25.697
+ },
+ {
+  "word": "crisis",
+  "start": 25.697,
+  "end": 25.847
+ },
+ {
+  "word": "feels",
+  "start": 25.847,
+  "end": 26.187
+ },
+ {
+  "word": "like",
+  "start": 26.187,
+  "end": 26.487
+ },
+ {
+  "word": "a",
+  "start": 26.487,
+  "end": 26.517
+ },
+ {
+  "word": "superpower.",
+  "start": 26.517,
+  "end": 27.465
+ },
+ {
+  "word": "And",
+  "start": 27.465,
+  "end": 27.465
+ },
+ {
+  "word": "when",
+  "start": 27.465,
+  "end": 27.545
+ },
+ {
+  "word": "the",
+  "start": 27.545,
+  "end": 27.695
+ },
+ {
+  "word": "boss",
+  "start": 27.695,
+  "end": 28.005
+ },
+ {
+  "word": "says",
+  "start": 28.005,
+  "end": 28.345
+ },
+ {
+  "word": "just",
+  "start": 28.345,
+  "end": 28.675
+ },
+ {
+  "word": "be",
+  "start": 28.675,
+  "end": 28.745
+ },
+ {
+  "word": "more",
+  "start": 28.745,
+  "end": 29.005
+ },
+ {
+  "word": "organized,",
+  "start": 29.005,
+  "end": 29.718
+ },
+ {
+  "word": "they",
+  "start": 29.718,
+  "end": 29.738
+ },
+ {
+  "word": "hear",
+  "start": 29.738,
+  "end": 29.988
+ },
+ {
+  "word": "one",
+  "start": 29.988,
+  "end": 30.188
+ },
+ {
+  "word": "more",
+  "start": 30.188,
+  "end": 30.458
+ },
+ {
+  "word": "mistake",
+  "start": 30.458,
+  "end": 30.928
+ },
+ {
+  "word": "and",
+  "start": 30.928,
+  "end": 31.138
+ },
+ {
+  "word": "everyone",
+  "start": 31.138,
+  "end": 31.688
+ },
+ {
+  "word": "finds",
+  "start": 31.688,
+  "end": 32.028
+ },
+ {
+  "word": "out",
+  "start": 32.028,
+  "end": 32.228
+ },
+ {
+  "word": "you",
+  "start": 32.228,
+  "end": 32.428
+ },
+ {
+  "word": "don't",
+  "start": 32.428,
+  "end": 32.787
+ },
+ {
+  "word": "belong.",
+  "start": 32.787,
+  "end": 32.911
+ },
+ {
+  "word": "They're",
+  "start": 32.911,
+  "end": 33.341
+ },
+ {
+  "word": "not",
+  "start": 33.341,
+  "end": 33.601
+ },
+ {
+  "word": "bad",
+  "start": 33.601,
+  "end": 33.701
+ },
+ {
+  "word": "employees.",
+  "start": 33.701,
+  "end": 34.257
+ },
+ {
+  "word": "Their",
+  "start": 34.257,
+  "end": 34.337
+ },
+ {
+  "word": "brain",
+  "start": 34.337,
+  "end": 34.647
+ },
+ {
+  "word": "is",
+  "start": 34.647,
+  "end": 34.757
+ },
+ {
+  "word": "just",
+  "start": 34.757,
+  "end": 35.117
+ },
+ {
+  "word": "12",
+  "start": 35.117,
+  "end": 35.387
+ },
+ {
+  "word": "tabs",
+  "start": 35.387,
+  "end": 35.637
+ },
+ {
+  "word": "open,",
+  "start": 35.637,
+  "end": 36.082
+ },
+ {
+  "word": "3",
+  "start": 36.082,
+  "end": 36.122
+ },
+ {
+  "word": "projects",
+  "start": 36.122,
+  "end": 36.692
+ },
+ {
+  "word": "half",
+  "start": 36.692,
+  "end": 37.112
+ },
+ {
+  "word": "done,",
+  "start": 37.112,
+  "end": 37.472
+ },
+ {
+  "word": "and",
+  "start": 37.472,
+  "end": 37.472
+ },
+ {
+  "word": "the",
+  "start": 37.472,
+  "end": 37.632
+ },
+ {
+  "word": "best",
+  "start": 37.632,
+  "end": 37.832
+ },
+ {
+  "word": "idea",
+  "start": 37.832,
+  "end": 38.022
+ },
+ {
+  "word": "showing",
+  "start": 38.022,
+  "end": 38.372
+ },
+ {
+  "word": "up",
+  "start": 38.372,
+  "end": 38.472
+ },
+ {
+  "word": "right",
+  "start": 38.472,
+  "end": 38.722
+ },
+ {
+  "word": "after",
+  "start": 38.722,
+  "end": 39.002
+ },
+ {
+  "word": "the",
+  "start": 39.002,
+  "end": 39.122
+ },
+ {
+  "word": "meeting",
+  "start": 39.122,
+  "end": 39.472
+ },
+ {
+  "word": "ends.",
+  "start": 39.472,
+  "end": 39.832
+ }
+]

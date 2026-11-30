@@ -1,0 +1,577 @@
+[
+ {
+  "word": "A",
+  "start": 0.06,
+  "end": 0.08
+ },
+ {
+  "word": "D.H.D.",
+  "start": 0.08,
+  "end": 0.81
+ },
+ {
+  "word": "dolphin-ing,",
+  "start": 0.81,
+  "end": 1.65
+ },
+ {
+  "word": "explained",
+  "start": 1.65,
+  "end": 2.24
+ },
+ {
+  "word": "like",
+  "start": 2.24,
+  "end": 2.5
+ },
+ {
+  "word": "you're",
+  "start": 2.5,
+  "end": 2.85
+ },
+ {
+  "word": "five.",
+  "start": 2.85,
+  "end": 3.44
+ },
+ {
+  "word": "You",
+  "start": 3.44,
+  "end": 3.64
+ },
+ {
+  "word": "tell",
+  "start": 3.64,
+  "end": 3.96
+ },
+ {
+  "word": "your",
+  "start": 3.96,
+  "end": 4.18
+ },
+ {
+  "word": "friend,",
+  "start": 4.18,
+  "end": 4.78
+ },
+ {
+  "word": "\"My",
+  "start": 4.78,
+  "end": 4.93
+ },
+ {
+  "word": "toast",
+  "start": 4.93,
+  "end": 5.25
+ },
+ {
+  "word": "burnt",
+  "start": 5.25,
+  "end": 5.59
+ },
+ {
+  "word": "this",
+  "start": 5.59,
+  "end": 5.86
+ },
+ {
+  "word": "morning.\"",
+  "start": 5.86,
+  "end": 6.68
+ },
+ {
+  "word": "They",
+  "start": 6.68,
+  "end": 7.04
+ },
+ {
+  "word": "go",
+  "start": 7.04,
+  "end": 7.22
+ },
+ {
+  "word": "quiet,",
+  "start": 7.22,
+  "end": 7.9
+ },
+ {
+  "word": "stare",
+  "start": 7.9,
+  "end": 8.29
+ },
+ {
+  "word": "at",
+  "start": 8.29,
+  "end": 8.48
+ },
+ {
+  "word": "you.",
+  "start": 8.48,
+  "end": 9.04
+ },
+ {
+  "word": "Then,",
+  "start": 9.04,
+  "end": 9.56
+ },
+ {
+  "word": "\"Do",
+  "start": 9.56,
+  "end": 10.12
+ },
+ {
+  "word": "you",
+  "start": 10.12,
+  "end": 10.18
+ },
+ {
+  "word": "still",
+  "start": 10.18,
+  "end": 10.58
+ },
+ {
+  "word": "have",
+  "start": 10.58,
+  "end": 10.96
+ },
+ {
+  "word": "that",
+  "start": 10.96,
+  "end": 11.66
+ },
+ {
+  "word": "tent?\"",
+  "start": 11.66,
+  "end": 12.08
+ },
+ {
+  "word": "And",
+  "start": 12.08,
+  "end": 12.27
+ },
+ {
+  "word": "you're",
+  "start": 12.27,
+  "end": 12.65
+ },
+ {
+  "word": "like,",
+  "start": 12.65,
+  "end": 13.1
+ },
+ {
+  "word": "\"Which",
+  "start": 13.1,
+  "end": 13.43
+ },
+ {
+  "word": "part",
+  "start": 13.43,
+  "end": 13.7
+ },
+ {
+  "word": "of",
+  "start": 13.7,
+  "end": 13.82
+ },
+ {
+  "word": "breakfast",
+  "start": 13.82,
+  "end": 14.47
+ },
+ {
+  "word": "involved",
+  "start": 14.47,
+  "end": 15.07
+ },
+ {
+  "word": "camping?\"",
+  "start": 15.07,
+  "end": 15.72
+ },
+ {
+  "word": "That's",
+  "start": 15.72,
+  "end": 16.14
+ },
+ {
+  "word": "dolphin-ing.",
+  "start": 16.14,
+  "end": 17.18
+ },
+ {
+  "word": "One",
+  "start": 17.18,
+  "end": 17.37
+ },
+ {
+  "word": "thought",
+  "start": 17.37,
+  "end": 17.81
+ },
+ {
+  "word": "surfaces,",
+  "start": 17.81,
+  "end": 18.49
+ },
+ {
+  "word": "dives",
+  "start": 18.49,
+  "end": 18.77
+ },
+ {
+  "word": "back",
+  "start": 18.77,
+  "end": 19.02
+ },
+ {
+  "word": "underwater,",
+  "start": 19.02,
+  "end": 19.86
+ },
+ {
+  "word": "and",
+  "start": 19.86,
+  "end": 20.02
+ },
+ {
+  "word": "pops",
+  "start": 20.02,
+  "end": 20.22
+ },
+ {
+  "word": "up",
+  "start": 20.22,
+  "end": 20.37
+ },
+ {
+  "word": "somewhere",
+  "start": 20.37,
+  "end": 20.93
+ },
+ {
+  "word": "totally",
+  "start": 20.93,
+  "end": 21.38
+ },
+ {
+  "word": "different.",
+  "start": 21.38,
+  "end": 22.24
+ },
+ {
+  "word": "In",
+  "start": 22.24,
+  "end": 22.4
+ },
+ {
+  "word": "their",
+  "start": 22.4,
+  "end": 22.79
+ },
+ {
+  "word": "head,",
+  "start": 22.79,
+  "end": 23.28
+ },
+ {
+  "word": "it",
+  "start": 23.28,
+  "end": 23.44
+ },
+ {
+  "word": "makes",
+  "start": 23.44,
+  "end": 23.76
+ },
+ {
+  "word": "sense.",
+  "start": 23.76,
+  "end": 24.52
+ },
+ {
+  "word": "Burnt",
+  "start": 24.52,
+  "end": 24.82
+ },
+ {
+  "word": "toast,",
+  "start": 24.82,
+  "end": 25.36
+ },
+ {
+  "word": "smoke",
+  "start": 25.36,
+  "end": 25.71
+ },
+ {
+  "word": "alarm,",
+  "start": 25.71,
+  "end": 26.2
+ },
+ {
+  "word": "batteries.",
+  "start": 26.2,
+  "end": 27.08
+ },
+ {
+  "word": "The",
+  "start": 27.08,
+  "end": 27.25
+ },
+ {
+  "word": "flashlight",
+  "start": 27.25,
+  "end": 27.84
+ },
+ {
+  "word": "they",
+  "start": 27.84,
+  "end": 28.1
+ },
+ {
+  "word": "never",
+  "start": 28.1,
+  "end": 28.36
+ },
+ {
+  "word": "bought",
+  "start": 28.36,
+  "end": 28.71
+ },
+ {
+  "word": "batteries",
+  "start": 28.71,
+  "end": 29.14
+ },
+ {
+  "word": "for.",
+  "start": 29.14,
+  "end": 29.62
+ },
+ {
+  "word": "The",
+  "start": 29.63,
+  "end": 29.8
+ },
+ {
+  "word": "last",
+  "start": 29.8,
+  "end": 30.05
+ },
+ {
+  "word": "time",
+  "start": 30.05,
+  "end": 30.3
+ },
+ {
+  "word": "they",
+  "start": 30.3,
+  "end": 30.55
+ },
+ {
+  "word": "used",
+  "start": 30.55,
+  "end": 30.73
+ },
+ {
+  "word": "it.",
+  "start": 30.73,
+  "end": 31.12
+ },
+ {
+  "word": "Camping.",
+  "start": 31.12,
+  "end": 32.12
+ },
+ {
+  "word": "Tent.",
+  "start": 32.12,
+  "end": 33.12
+ },
+ {
+  "word": "All",
+  "start": 33.12,
+  "end": 33.31
+ },
+ {
+  "word": "in",
+  "start": 33.31,
+  "end": 33.45
+ },
+ {
+  "word": "about",
+  "start": 33.45,
+  "end": 33.76
+ },
+ {
+  "word": "three",
+  "start": 33.76,
+  "end": 34.07
+ },
+ {
+  "word": "seconds.",
+  "start": 34.07,
+  "end": 34.76
+ },
+ {
+  "word": "So",
+  "start": 34.76,
+  "end": 34.92
+ },
+ {
+  "word": "to",
+  "start": 34.92,
+  "end": 35.08
+ },
+ {
+  "word": "them,",
+  "start": 35.08,
+  "end": 35.88
+ },
+ {
+  "word": "they're",
+  "start": 35.88,
+  "end": 36.12
+ },
+ {
+  "word": "just",
+  "start": 36.12,
+  "end": 36.44
+ },
+ {
+  "word": "continuing",
+  "start": 36.44,
+  "end": 37.24
+ },
+ {
+  "word": "the",
+  "start": 37.24,
+  "end": 37.45
+ },
+ {
+  "word": "conversation.",
+  "start": 37.45,
+  "end": 38.72
+ },
+ {
+  "word": "And",
+  "start": 38.72,
+  "end": 38.91
+ },
+ {
+  "word": "when",
+  "start": 38.91,
+  "end": 39.17
+ },
+ {
+  "word": "they",
+  "start": 39.17,
+  "end": 39.45
+ },
+ {
+  "word": "say",
+  "start": 39.45,
+  "end": 39.6
+ },
+ {
+  "word": "the",
+  "start": 39.6,
+  "end": 39.79
+ },
+ {
+  "word": "tent",
+  "start": 39.79,
+  "end": 40.04
+ },
+ {
+  "word": "part",
+  "start": 40.04,
+  "end": 40.29
+ },
+ {
+  "word": "out",
+  "start": 40.29,
+  "end": 40.47
+ },
+ {
+  "word": "loud",
+  "start": 40.47,
+  "end": 40.73
+ },
+ {
+  "word": "without",
+  "start": 40.73,
+  "end": 41.17
+ },
+ {
+  "word": "explaining",
+  "start": 41.17,
+  "end": 41.82
+ },
+ {
+  "word": "the",
+  "start": 41.82,
+  "end": 42.76
+ },
+ {
+  "word": "connections,",
+  "start": 42.76,
+  "end": 42.84
+ },
+ {
+  "word": "that",
+  "start": 42.84,
+  "end": 42.96
+ },
+ {
+  "word": "means",
+  "start": 42.96,
+  "end": 43.1
+ },
+ {
+  "word": "they're",
+  "start": 43.1,
+  "end": 43.28
+ },
+ {
+  "word": "comfortable",
+  "start": 43.28,
+  "end": 44.14
+ },
+ {
+  "word": "around",
+  "start": 44.14,
+  "end": 44.58
+ },
+ {
+  "word": "you.",
+  "start": 44.58,
+  "end": 45.08
+ },
+ {
+  "word": "Comment",
+  "start": 45.08,
+  "end": 45.51
+ },
+ {
+  "word": "your",
+  "start": 45.51,
+  "end": 45.68
+ },
+ {
+  "word": "dolphin-ing",
+  "start": 45.68,
+  "end": 46.18
+ },
+ {
+  "word": "moment",
+  "start": 46.18,
+  "end": 46.48
+ },
+ {
+  "word": "below.",
+  "start": 46.48,
+  "end": 46.92
+ }
+]

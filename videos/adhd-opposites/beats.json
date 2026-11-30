@@ -1,0 +1,1191 @@
+{
+ "fps": 30,
+ "durationInFrames": 821,
+ "audio": "voiceover.tight.wav",
+ "headerCrossfade": 4,
+ "sections": [
+  {
+   "start": 0,
+   "header": "ADHD is a bundle of {opposites}"
+  },
+  {
+   "start": 71,
+   "header": "{Exhausted} + wide awake"
+  },
+  {
+   "start": 166,
+   "header": "{Odd one out} everywhere"
+  },
+  {
+   "start": 280,
+   "header": "Genius. {Can't} reply."
+  },
+  {
+   "start": 421,
+   "header": "Feels yours. {Can't} name theirs."
+  },
+  {
+   "start": 517,
+   "header": "Loves being {different}...",
+   "subtitle": "(until someone notices)"
+  },
+  {
+   "start": 602,
+   "header": "{Midnight} obsessions"
+  },
+  {
+   "start": 702,
+   "header": "Not {broken}."
+  },
+  {
+   "start": 724,
+   "header": "Just one very {tired} brain"
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "A",
+   "note": "Hook: open tight, pull back",
+   "speaker": "host",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1150
+    },
+    "scale": 1.25,
+    "to": {
+     "x": 540,
+     "y": 1150
+    },
+    "frames": 1
+   },
+   "characters": [
+    {
+     "id": "host",
+     "x": 540,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 26,
+   "word": "is",
+   "camera": {
+    "reset": true,
+    "frames": 40
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 36,
+   "word": "bundle",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 51,
+   "word": "opposites.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "wide",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GhostTwin",
+     "target": "host",
+     "color": "red",
+     "dx": -150,
+     "dy": -10,
+     "until": 71
+    },
+    {
+     "type": "GhostTwin",
+     "target": "host",
+     "color": "blue",
+     "dx": 150,
+     "dy": -10,
+     "until": 71
+    }
+   ]
+  },
+  {
+   "frame": 82,
+   "word": "exhausted",
+   "note": "Tired AND wired at 3 a.m.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "closed",
+     "mouth": "frown"
+    }
+   ],
+   "props": [
+    {
+     "id": "battery",
+     "x": 290,
+     "y": 580,
+     "text": "3%",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 100,
+   "word": "wide",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1060
+    },
+    "scale": 1.28,
+    "to": {
+     "x": 540,
+     "y": 1150
+    },
+    "frames": 7
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "wide",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 116,
+   "word": "3",
+   "props": [
+    {
+     "id": "moon",
+     "x": 770,
+     "y": 580,
+     "enter": "drop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "moon",
+     "until": 164
+    }
+   ]
+  },
+  {
+   "frame": 141,
+   "word": "same",
+   "camera": {
+    "reset": true,
+    "frames": 16
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "mouth": "wobbly"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GhostTwin",
+     "target": "host",
+     "color": "red",
+     "dx": -150,
+     "dy": -10,
+     "until": 164
+    },
+    {
+     "type": "GhostTwin",
+     "target": "host",
+     "color": "blue",
+     "dx": 150,
+     "dy": -10,
+     "until": 164
+    }
+   ]
+  },
+  {
+   "frame": 153,
+   "word": "time.",
+   "props": [
+    {
+     "id": "battery",
+     "exit": "fade"
+    },
+    {
+     "id": "moon",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 167,
+   "word": "They",
+   "note": "Every chat, still the odd one out",
+   "characters": [
+    {
+     "id": "host",
+     "x": 330,
+     "slide": true,
+     "slideFrames": 16,
+     "pose": "holdPhone",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "chats",
+     "x": 600,
+     "y": 560,
+     "text": "Family;Work;Book club;Gym crew;Besties",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 169,
+   "word": "group",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 194,
+   "word": "everything",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "hearts"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "chats",
+     "until": 216
+    }
+   ]
+  },
+  {
+   "frame": 216,
+   "word": "and",
+   "characters": [
+    {
+     "id": "host",
+     "x": 200,
+     "slide": true,
+     "slideFrames": 14,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "x": 560,
+     "pose": "wave",
+     "eyes": "normal",
+     "mouth": "smile",
+     "enter": "right"
+    },
+    {
+     "id": "partner",
+     "x": 810,
+     "flip": true,
+     "pose": "wave",
+     "eyes": "normal",
+     "mouth": "smile",
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "id": "chats",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 216,
+   "word": "still",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "celebrate",
+     "eyes": "closed"
+    },
+    {
+     "id": "partner",
+     "pose": "celebrate",
+     "eyes": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 229,
+   "word": "feel",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "side",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 248,
+   "word": "odd",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "host",
+     "label": "odd one out",
+     "labelAt": {
+      "x": 300,
+      "y": 780
+     },
+     "until": 285
+    }
+   ]
+  },
+  {
+   "frame": 266,
+   "word": "in",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    },
+    {
+     "id": "partner",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 280,
+   "word": "them.",
+   "note": "Genius vs. one reply",
+   "characters": [
+    {
+     "id": "friend",
+     "exit": "right"
+    },
+    {
+     "id": "partner",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "x": 540,
+     "slide": true,
+     "slideFrames": 14,
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 303,
+   "word": "problem",
+   "props": [
+    {
+     "id": "problem",
+     "type": "card",
+     "x": 540,
+     "y": 470,
+     "rotate": -3,
+     "text": "Unsolvable problem",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 313,
+   "word": "nobody",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "bulb",
+     "x": 850,
+     "y": 440,
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "bulb",
+     "until": 350
+    }
+   ]
+  },
+  {
+   "frame": 340,
+   "word": "crack,",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "SOLVED",
+     "x": 540,
+     "y": 720,
+     "color": "#2E8B57",
+     "until": 352
+    },
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 365
+    }
+   ]
+  },
+  {
+   "frame": 348,
+   "word": "then",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "problem",
+     "exit": "fade"
+    },
+    {
+     "id": "bulb",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 360,
+   "word": "hour",
+   "props": [
+    {
+     "id": "clock",
+     "x": 300,
+     "y": 500,
+     "scale": 0.8,
+     "variant": "skip",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 368,
+   "word": "avoiding",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ],
+   "props": [
+    {
+     "id": "reply",
+     "type": "note",
+     "x": 790,
+     "y": 500,
+     "rotate": 4,
+     "text": "Reply: “Sounds good!”",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 384,
+   "word": "two-minute",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "reply",
+     "label": "2 min",
+     "labelAt": {
+      "x": 790,
+      "y": 330
+     },
+     "until": 421
+    }
+   ]
+  },
+  {
+   "frame": 402,
+   "word": "reply.",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1060
+    },
+    "scale": 1.12,
+    "to": {
+     "x": 540,
+     "y": 1120
+    },
+    "frames": 8
+   },
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "teary"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 421
+    }
+   ]
+  },
+  {
+   "frame": 421,
+   "word": "They",
+   "note": "Feels yours, can't name theirs",
+   "camera": {
+    "reset": true,
+    "frames": 12
+   },
+   "characters": [
+    {
+     "id": "host",
+     "x": 300,
+     "slide": true,
+     "slideFrames": 12,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "x": 780,
+     "flip": true,
+     "pose": "slumped",
+     "eyes": "teary",
+     "mouth": "frown",
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "exit": "fade"
+    },
+    {
+     "id": "reply",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 425,
+   "word": "exactly",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "teary"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "friend",
+     "until": 457
+    }
+   ]
+  },
+  {
+   "frame": 444,
+   "word": "feeling",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "You're hurting. I get it.",
+     "side": "left",
+     "until": 460
+    }
+   ]
+  },
+  {
+   "frame": 462,
+   "word": "can't",
+   "camera": {
+    "focus": {
+     "x": 480,
+     "y": 1100
+    },
+    "scale": 1.15,
+    "to": {
+     "x": 540,
+     "y": 1100
+    },
+    "frames": 22
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 469,
+   "word": "tell",
+   "props": [
+    {
+     "id": "yarn",
+     "x": 300,
+     "y": 620,
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 485,
+   "word": "they're",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "friend",
+     "text": "?",
+     "side": "left",
+     "until": 517
+    }
+   ]
+  },
+  {
+   "frame": 497,
+   "word": "feeling.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "frame": 517,
+   "word": "They",
+   "note": "Different... until noticed",
+   "camera": {
+    "reset": true,
+    "frames": 14
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "yarn",
+     "exit": "fade"
+    },
+    {
+     "id": "spot",
+     "type": "spotlight",
+     "x": 300,
+     "y": 1150,
+     "layer": "back",
+     "enter": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 527,
+   "word": "different",
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 556
+    }
+   ]
+  },
+  {
+   "frame": 557,
+   "word": "someone",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "friend",
+     "text": "Wow, you're SO different!",
+     "side": "left",
+     "until": 601
+    }
+   ]
+  },
+  {
+   "frame": 574,
+   "word": "actually",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "wide",
+     "mouth": "wobbly"
+    }
+   ],
+   "props": [
+    {
+     "id": "spot",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 591,
+   "word": "notices.",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1100
+    },
+    "scale": 1.1,
+    "to": {
+     "x": 540,
+     "y": 1100
+    },
+    "frames": 6
+   },
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 604
+    }
+   ]
+  },
+  {
+   "frame": 602,
+   "word": "They",
+   "note": "Midnight hobby, gone by breakfast",
+   "camera": {
+    "reset": true,
+    "frames": 10
+   },
+   "characters": [
+    {
+     "id": "friend",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "x": 540,
+     "slide": true,
+     "slideFrames": 14,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "moon2",
+     "type": "moon",
+     "x": 830,
+     "y": 450,
+     "text": "12:00 AM",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 614,
+   "word": "love",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "guitar",
+     "x": 270,
+     "y": 560,
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "host",
+     "until": 650
+    },
+    {
+     "type": "Glow",
+     "target": "guitar",
+     "until": 669
+    }
+   ]
+  },
+  {
+   "frame": 636,
+   "word": "hobby",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "guitar",
+     "label": "new obsession!",
+     "labelAt": {
+      "x": 330,
+      "y": 290
+     },
+     "until": 669
+    }
+   ]
+  },
+  {
+   "frame": 669,
+   "word": "forget",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "moon2",
+     "exit": "fade"
+    },
+    {
+     "id": "mug",
+     "x": 800,
+     "y": 520,
+     "enter": "drop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "guitar",
+     "until": 702
+    }
+   ]
+  },
+  {
+   "frame": 691,
+   "word": "breakfast.",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1100
+    },
+    "scale": 1.08,
+    "to": {
+     "x": 540,
+     "y": 1100
+    },
+    "frames": 12
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 702,
+   "word": "They're",
+   "note": "Not broken",
+   "camera": {
+    "reset": true,
+    "frames": 10
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "guitar",
+     "exit": "fade"
+    },
+    {
+     "id": "mug",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 712,
+   "word": "not",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "NOT BROKEN",
+     "x": 540,
+     "y": 600,
+     "color": "#2E8B57",
+     "until": 726
+    }
+   ]
+  },
+  {
+   "frame": 724,
+   "word": "They're",
+   "note": "Contradictions in one tired brain",
+   "characters": [
+    {
+     "id": "host",
+     "x": 280,
+     "slide": true,
+     "slideFrames": 14,
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 729,
+   "word": "just",
+   "characters": [
+    {
+     "id": "brain",
+     "x": 780,
+     "flip": true,
+     "pose": "slumped",
+     "eyes": "closed",
+     "mouth": "wobbly",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 734,
+   "word": "a",
+   "props": [
+    {
+     "id": "m3",
+     "type": "moon",
+     "x": 610,
+     "y": 900,
+     "scale": 0.6,
+     "text": "",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 736,
+   "word": "lot",
+   "props": [
+    {
+     "id": "b3",
+     "type": "battery",
+     "x": 950,
+     "y": 900,
+     "scale": 0.6,
+     "text": "3%",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 742,
+   "word": "of",
+   "props": [
+    {
+     "id": "bulb3",
+     "type": "bulb",
+     "x": 790,
+     "y": 820,
+     "scale": 0.6,
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 745,
+   "word": "contradictions",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing"
+    }
+   ],
+   "props": [
+    {
+     "id": "mug3",
+     "type": "mug",
+     "x": 970,
+     "y": 1110,
+     "scale": 0.6,
+     "enter": "grow"
+    },
+    {
+     "id": "g3",
+     "type": "guitar",
+     "x": 590,
+     "y": 1110,
+     "scale": 0.5,
+     "rotate": -20,
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 767,
+   "word": "living",
+   "camera": {
+    "focus": {
+     "x": 560,
+     "y": 1200
+    },
+    "scale": 1.12,
+    "to": {
+     "x": 540,
+     "y": 1200
+    },
+    "frames": 48
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 779,
+   "word": "one",
+   "characters": [
+    {
+     "id": "brain",
+     "eyes": "normal",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 793,
+   "word": "tired",
+   "characters": [
+    {
+     "id": "brain",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "zzz",
+     "x": 900,
+     "y": 1260,
+     "scale": 0.6,
+     "enter": "float"
+    }
+   ]
+  }
+ ]
+}

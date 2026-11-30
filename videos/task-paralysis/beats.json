@@ -1,0 +1,1250 @@
+{
+  "fps": 30,
+  "durationInFrames": 1163,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "ADHD {Pattern} Recognition",
+      "subtitle": "(7 common experiences)"
+    },
+    {
+      "start": 62,
+      "header": "1. The {gut} feeling"
+    },
+    {
+      "start": 246,
+      "header": "2. Movie {spoilers}"
+    },
+    {
+      "start": 375,
+      "header": "3. The {interrupt}"
+    },
+    {
+      "start": 510,
+      "header": "4. Future {problems}"
+    },
+    {
+      "start": 696,
+      "header": "5. Tone {radar}"
+    },
+    {
+      "start": 838,
+      "header": "6. Hobby {speedrun}"
+    },
+    {
+      "start": 1029,
+      "header": "7. Over-{explained}"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "ADHD",
+      "note": "Hook: host centre, wide-eyed",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "word": "pattern",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side"
+        }
+      ],
+      "props": [
+        {
+          "id": "hookNote",
+          "type": "note",
+          "x": 540,
+          "y": 600,
+          "text": "A → B → C",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "hookNote",
+          "until": 61
+        }
+      ]
+    },
+    {
+      "frame": 36,
+      "word": "recognition.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 61
+        }
+      ]
+    },
+    {
+      "frame": 60,
+      "note": "eye swap so the hook never sits still",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 62,
+      "word": "They",
+      "note": "Trait 1",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "armsCrossed",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "hookNote",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 77,
+      "word": "instantly",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 94,
+      "word": "dislike",
+      "characters": [
+        {
+          "id": "host",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "until": 150
+        }
+      ]
+    },
+    {
+      "frame": 107,
+      "word": "someone",
+      "characters": [
+        {
+          "id": "friend",
+          "x": 790,
+          "flip": true,
+          "pose": "wave",
+          "eyes": "closed",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "word": "everyone",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "friend",
+          "until": 168
+        }
+      ]
+    },
+    {
+      "frame": 143,
+      "word": "loves,",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "celebrate",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 151,
+      "word": "say",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 159,
+      "word": "nothing,",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "...",
+          "until": 192
+        }
+      ]
+    },
+    {
+      "frame": 169,
+      "word": "and",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 183,
+      "word": "quietly",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 194,
+      "word": "right",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin"
+        }
+      ]
+    },
+    {
+      "frame": 228,
+      "word": "six",
+      "props": [
+        {
+          "id": "later",
+          "type": "card",
+          "x": 540,
+          "y": 600,
+          "text": "6 months later",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 244,
+      "word": "later.",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "angry",
+          "mouth": "frown",
+          "pose": "armsCrossed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GhostTwin",
+          "target": "friend",
+          "color": "red",
+          "until": 246
+        }
+      ]
+    },
+    {
+      "frame": 246,
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "CALLED IT",
+          "x": 540,
+          "y": 760,
+          "until": 246
+        }
+      ]
+    },
+    {
+      "frame": 246,
+      "word": "They",
+      "note": "Trait 2: cut to the desk",
+      "cut": true,
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "sitDesk",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "later",
+          "exit": "pop"
+        },
+        {
+          "id": "laptop",
+          "x": 540,
+          "y": 1320,
+          "text": "MOVIE"
+        }
+      ]
+    },
+    {
+      "frame": 260,
+      "word": "bored",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 271,
+      "word": "halfway",
+      "props": [
+        {
+          "id": "progress",
+          "type": "card",
+          "x": 540,
+          "y": 600,
+          "text": "▶ 45:00 / 1:30:00",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 283,
+      "word": "through",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 297,
+      "word": "because",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "!",
+          "until": 356
+        }
+      ]
+    },
+    {
+      "frame": 319,
+      "word": "solve",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 335,
+      "word": "ending",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "SOLVED",
+          "x": 540,
+          "y": 800,
+          "until": 374
+        }
+      ]
+    },
+    {
+      "frame": 358,
+      "word": "the",
+      "props": [
+        {
+          "id": "progress",
+          "text": "Solved at 0:03"
+        }
+      ]
+    },
+    {
+      "frame": 364,
+      "word": "opening",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "progress",
+          "label": "Opening scene",
+          "labelAt": {
+            "x": 540,
+            "y": 460
+          },
+          "until": 375
+        }
+      ]
+    },
+    {
+      "frame": 373,
+      "word": "scene.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 375,
+      "word": "They",
+      "note": "Trait 3: cut to two people talking",
+      "cut": true,
+      "speaker": "friend",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 790,
+          "flip": true,
+          "pose": "handOnChin",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "laptop",
+          "exit": "pop"
+        },
+        {
+          "id": "progress",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "So what I was trying to say is...",
+          "until": 394
+        }
+      ]
+    },
+    {
+      "frame": 381,
+      "word": "interrupt",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "mouth": "wide"
+        },
+        {
+          "id": "friend",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 396,
+      "word": "people",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "The answer is X!",
+          "until": 433
+        }
+      ]
+    },
+    {
+      "frame": 414,
+      "word": "their",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "side",
+          "mouth": "frown"
+        },
+        {
+          "id": "host",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 421,
+      "word": "brain",
+      "speaker": "brain",
+      "characters": [
+        {
+          "id": "brain",
+          "x": 540,
+          "y": 880,
+          "pose": "wave",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 430,
+      "word": "finished",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "celebrate"
+        }
+      ],
+      "props": [
+        {
+          "id": "done",
+          "type": "checkbox",
+          "x": 820,
+          "y": 520,
+          "variant": "checked",
+          "text": "Sentence",
+          "scale": 0.8,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 462,
+      "word": "ten",
+      "props": [
+        {
+          "id": "clock3",
+          "type": "clock",
+          "x": 250,
+          "y": 560,
+          "scale": 0.6,
+          "variant": "skip",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 478,
+      "word": "ago",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "armsCrossed"
+        }
+      ]
+    },
+    {
+      "frame": 490,
+      "word": "tired",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "slumped",
+          "eyes": "closed"
+        },
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 508,
+      "word": "waiting.",
+      "characters": [
+        {
+          "id": "brain",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "brain",
+          "until": 510
+        }
+      ]
+    },
+    {
+      "frame": 510,
+      "word": "They",
+      "note": "Trait 4: cut, host alone",
+      "cut": true,
+      "speaker": null,
+      "characters": [
+        {
+          "id": "brain",
+          "exit": "pop"
+        },
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 330,
+          "pose": "armsCrossed",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "done",
+          "exit": "pop"
+        },
+        {
+          "id": "clock3",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 522,
+      "word": "genuinely",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "angry"
+        }
+      ]
+    },
+    {
+      "frame": 537,
+      "word": "annoyed",
+      "characters": [
+        {
+          "id": "host",
+          "mouth": "frown",
+          "pose": "handsOnHead"
+        }
+      ]
+    },
+    {
+      "frame": 552,
+      "word": "problems",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "!?",
+          "until": 604
+        }
+      ]
+    },
+    {
+      "frame": 572,
+      "word": "haven't",
+      "props": [
+        {
+          "id": "future",
+          "type": "note",
+          "x": 790,
+          "y": 760,
+          "text": "Problem (next month)",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 598,
+      "word": "yet,",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 604,
+      "word": "their",
+      "speaker": "brain",
+      "characters": [
+        {
+          "id": "brain",
+          "x": 790,
+          "y": 1690,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "pop"
+        }
+      ],
+      "props": [
+        {
+          "id": "future",
+          "y": 600
+        }
+      ]
+    },
+    {
+      "frame": 630,
+      "word": "already",
+      "props": [
+        {
+          "id": "clock4",
+          "type": "clock",
+          "x": 250,
+          "y": 560,
+          "scale": 0.6,
+          "variant": "skip",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 646,
+      "word": "run",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "pointing",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 666,
+      "word": "thing",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 684,
+      "word": "conclusion.",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "celebrate",
+          "eyes": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "DONE",
+          "x": 790,
+          "y": 600,
+          "until": 696
+        }
+      ]
+    },
+    {
+      "frame": 696,
+      "word": "They",
+      "note": "Trait 5: friend back, tone changes",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "brain",
+          "exit": "pop"
+        },
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 790,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "future",
+          "exit": "pop"
+        },
+        {
+          "id": "clock4",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 703,
+      "word": "notice",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "pose": "handOnChin"
+        }
+      ]
+    },
+    {
+      "frame": 726,
+      "word": "moment",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "friend",
+          "label": "Tone change",
+          "until": 784
+        }
+      ]
+    },
+    {
+      "frame": 740,
+      "word": "tone",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "side",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 762,
+      "word": "know",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "normal",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 779,
+      "word": "lying",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "friend",
+          "until": 838
+        }
+      ]
+    },
+    {
+      "frame": 787,
+      "word": "before",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "I'm totally fi-",
+          "until": 838
+        }
+      ]
+    },
+    {
+      "frame": 818,
+      "word": "sentence.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "smile",
+          "pose": "armsCrossed"
+        }
+      ]
+    },
+    {
+      "frame": 838,
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "shrug",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 838,
+      "word": "They",
+      "note": "Trait 6: hobby speedrun",
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 846,
+      "word": "pick",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "wave",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 861,
+      "word": "hobby,",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "hobby",
+          "type": "note",
+          "x": 810,
+          "y": 640,
+          "text": "NEW: Guitar",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "hobby",
+          "until": 913
+        }
+      ]
+    },
+    {
+      "frame": 869,
+      "word": "master",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate"
+        }
+      ],
+      "props": [
+        {
+          "id": "mastered",
+          "type": "checkbox",
+          "x": 300,
+          "y": 560,
+          "scale": 0.8,
+          "variant": "checked",
+          "text": "Mastered",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 891,
+      "word": "in",
+      "props": [
+        {
+          "id": "hobby",
+          "text": "Guitar: 2 weeks"
+        }
+      ]
+    },
+    {
+      "frame": 897,
+      "word": "two",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "2 WEEKS",
+          "x": 540,
+          "y": 800,
+          "until": 913
+        }
+      ]
+    },
+    {
+      "frame": 912,
+      "word": "drop",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "mastered",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "hobby",
+          "until": 1028
+        }
+      ]
+    },
+    {
+      "frame": 940,
+      "word": "because",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 969,
+      "word": "puzzle",
+      "props": [
+        {
+          "id": "hobby",
+          "exit": "pop"
+        },
+        {
+          "id": "puzzle",
+          "type": "card",
+          "x": 540,
+          "y": 600,
+          "text": "Puzzle",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 986,
+      "word": "solved,",
+      "props": [
+        {
+          "id": "puzzle",
+          "text": "Puzzle: solved"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 1008,
+      "word": "nothing",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "normal",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "puzzle",
+          "until": 1028
+        }
+      ]
+    },
+    {
+      "frame": 1026,
+      "word": "to",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 1029,
+      "word": "And",
+      "note": "Trait 7: being over-explained to",
+      "speaker": "friend",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 790,
+          "flip": true,
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "puzzle",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1040,
+      "word": "feel",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "angry"
+        }
+      ]
+    },
+    {
+      "frame": 1056,
+      "word": "physical",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 1067,
+      "word": "rage",
+      "fx": [
+        {
+          "type": "GhostTwin",
+          "target": "host",
+          "color": "red",
+          "until": 1163
+        }
+      ]
+    },
+    {
+      "frame": 1079,
+      "word": "someone",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "So basically, a circle is round...",
+          "until": 1163
+        }
+      ]
+    },
+    {
+      "frame": 1101,
+      "word": "something",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "handOnChin"
+        }
+      ]
+    },
+    {
+      "frame": 1119,
+      "word": "understood",
+      "props": [
+        {
+          "id": "gotit",
+          "type": "note",
+          "x": 290,
+          "y": 640,
+          "text": "Got it the first time",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1138,
+      "word": "first",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral"
+        }
+      ]
+    }
+  ]
+}

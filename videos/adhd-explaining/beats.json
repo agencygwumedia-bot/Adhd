@@ -1,0 +1,1071 @@
+{
+ "fps": 30,
+ "durationInFrames": 926,
+ "audio": "voiceover.tight.wav",
+ "headerCrossfade": 4,
+ "sections": [
+  {
+   "start": 0,
+   "header": "Uncool things {ADHD} people do"
+  },
+  {
+   "start": 70,
+   "header": "We {over-explain}"
+  },
+  {
+   "start": 195,
+   "header": "Not right. {Accurate.}"
+  },
+  {
+   "start": 271,
+   "header": "What's {really} going on:",
+   "subtitle": "(repeating it back)"
+  },
+  {
+   "start": 398,
+   "header": "Not a {challenge}"
+  },
+  {
+   "start": 443,
+   "header": "Here's how I {got there}"
+  },
+  {
+   "start": 576,
+   "header": "Seeing it differently? {Okay.}"
+  },
+  {
+   "start": 691,
+   "header": "Why I say it {out loud}"
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "Uncool",
+   "note": "Hook: tight on host, pull out",
+   "speaker": "host",
+   "camera": {
+    "focus": {
+     "x": 420,
+     "y": 1120
+    },
+    "scale": 1.22,
+    "to": {
+     "x": 540,
+     "y": 1120
+    },
+    "frames": 1
+   },
+   "characters": [
+    {
+     "id": "host",
+     "x": 300,
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 29,
+   "word": "ADHD",
+   "camera": {
+    "reset": true,
+    "frames": 30
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 54,
+   "word": "do.",
+   "characters": [
+    {
+     "id": "friend",
+     "x": 780,
+     "flip": true,
+     "pose": "armsCrossed",
+     "eyes": "side",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 72,
+   "word": "Sometimes",
+   "note": "Over-explaining",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "Okay so basically—",
+     "side": "left",
+     "until": 136
+    }
+   ]
+  },
+  {
+   "frame": 98,
+   "word": "ourselves",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ],
+   "props": [
+    {
+     "id": "r1",
+     "type": "card",
+     "x": 760,
+     "y": 420,
+     "rotate": 4,
+     "text": "And also…",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 121,
+   "word": "so",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "r2",
+     "type": "card",
+     "x": 600,
+     "y": 540,
+     "rotate": -3,
+     "text": "Plus, context:",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 126,
+   "word": "much,",
+   "props": [
+    {
+     "id": "r3",
+     "type": "card",
+     "x": 800,
+     "y": 660,
+     "rotate": 2,
+     "text": "Point #7…",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 138,
+   "word": "sounds",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 159,
+   "word": "trying",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "r1",
+     "exit": "fade"
+    },
+    {
+     "id": "r2",
+     "exit": "fade"
+    },
+    {
+     "id": "r3",
+     "exit": "fade"
+    },
+    {
+     "id": "trophy",
+     "x": 540,
+     "y": 500,
+     "text": "WINNER",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 173,
+   "word": "win",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "armsCrossed",
+     "eyes": "angry"
+    }
+   ]
+  },
+  {
+   "frame": 182,
+   "word": "argument.",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "angry",
+     "mouth": "frown"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "ARGUMENT?",
+     "x": 540,
+     "y": 730,
+     "size": 105,
+     "until": 197
+    }
+   ]
+  },
+  {
+   "frame": 197,
+   "word": "But",
+   "note": "Accurate, not right",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 300,
+     "slide": true,
+     "text": "RIGHT"
+    }
+   ]
+  },
+  {
+   "frame": 224,
+   "word": "right,",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "armsCrossed",
+     "eyes": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "trophy",
+     "until": 273
+    }
+   ]
+  },
+  {
+   "frame": 250,
+   "word": "accurate.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "target",
+     "x": 770,
+     "y": 520,
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "target",
+     "until": 273
+    },
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 273
+    }
+   ]
+  },
+  {
+   "frame": 273,
+   "word": "So",
+   "note": "Repeat back + add everything",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    },
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "exit": "fade"
+    },
+    {
+     "id": "target",
+     "exit": "fade"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "friend",
+     "text": "Let's leave at 6.",
+     "side": "left",
+     "until": 298
+    }
+   ]
+  },
+  {
+   "frame": 288,
+   "word": "back",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "So, 6. Got it.",
+     "side": "left",
+     "until": 330
+    }
+   ]
+  },
+  {
+   "frame": 324,
+   "word": "add",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "type": "card",
+     "x": 320,
+     "y": 380,
+     "rotate": -4,
+     "text": "6:00 or 6:15?",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 332,
+   "word": "everything",
+   "props": [
+    {
+     "id": "t2",
+     "type": "card",
+     "x": 740,
+     "y": 470,
+     "rotate": 3,
+     "text": "Traffic?",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 346,
+   "word": "that's",
+   "props": [
+    {
+     "id": "t3",
+     "type": "card",
+     "x": 380,
+     "y": 570,
+     "rotate": 2,
+     "text": "Snacks??",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 358,
+   "word": "running",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1000
+    },
+    "scale": 1.08,
+    "to": {
+     "x": 540,
+     "y": 1000
+    },
+    "frames": 40
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral",
+     "mouth": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "t4",
+     "type": "card",
+     "x": 730,
+     "y": 680,
+     "rotate": -3,
+     "text": "What if it rains",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 387,
+   "word": "my",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 400,
+   "word": "I'm",
+   "note": "Not a challenge",
+   "camera": {
+    "reset": true,
+    "frames": 10
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "t1",
+     "exit": "fade"
+    },
+    {
+     "id": "t2",
+     "exit": "fade"
+    },
+    {
+     "id": "t3",
+     "exit": "fade"
+    },
+    {
+     "id": "t4",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 413,
+   "word": "challenging",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "NOT A FIGHT",
+     "x": 540,
+     "y": 560,
+     "color": "#2E8B57",
+     "until": 439
+    }
+   ]
+  },
+  {
+   "frame": 445,
+   "word": "showing",
+   "note": "Showing my route",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ],
+   "props": [
+    {
+     "id": "route",
+     "x": 540,
+     "y": 540,
+     "text": "You said;I heard;So I think…",
+     "enter": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 474,
+   "word": "heard",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 501,
+   "word": "got",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "route",
+     "until": 510
+    }
+   ]
+  },
+  {
+   "frame": 510,
+   "word": "so",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "route",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 513,
+   "word": "check",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ],
+   "props": [
+    {
+     "id": "mag",
+     "type": "magnifier",
+     "x": 760,
+     "y": 500,
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 547,
+   "word": "know",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 564,
+   "word": "true.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "type": "checkbox",
+     "x": 330,
+     "y": 520,
+     "text": "True?",
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 572,
+   "word": null,
+   "props": [
+    {
+     "id": "box",
+     "variant": "checked"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "box",
+     "until": 596
+    }
+   ]
+  },
+  {
+   "frame": 578,
+   "word": "If",
+   "note": "Different views are okay",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "mag",
+     "exit": "fade"
+    },
+    {
+     "id": "box",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 599,
+   "word": "seeing",
+   "props": [
+    {
+     "id": "v1",
+     "type": "card",
+     "x": 300,
+     "y": 660,
+     "text": "My view",
+     "enter": "float"
+    },
+    {
+     "id": "v2",
+     "type": "card",
+     "x": 780,
+     "y": 660,
+     "text": "Your view",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 612,
+   "word": "differently,",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "normal"
+    },
+    {
+     "id": "friend",
+     "eyes": "normal"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "v2",
+     "until": 628
+    }
+   ]
+  },
+  {
+   "frame": 628,
+   "word": "okay.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "mouth": "smile"
+    },
+    {
+     "id": "friend",
+     "pose": "celebrate",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "THAT'S OKAY",
+     "x": 540,
+     "y": 460,
+     "color": "#2E8B57",
+     "until": 652
+    }
+   ]
+  },
+  {
+   "frame": 646,
+   "word": "even",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "v1",
+     "exit": "fade"
+    },
+    {
+     "id": "v2",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 652,
+   "word": "handle",
+   "props": [
+    {
+     "id": "wrong",
+     "type": "card",
+     "x": 540,
+     "y": 520,
+     "text": "Oh — I was wrong!",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 672,
+   "word": "I'm",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 700
+    }
+   ]
+  },
+  {
+   "frame": 693,
+   "word": "because",
+   "note": "Why I say it out loud",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "wrong",
+     "exit": "fade"
+    },
+    {
+     "id": "heart",
+     "x": 540,
+     "y": 520,
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "heart",
+     "until": 761
+    }
+   ]
+  },
+  {
+   "frame": 709,
+   "word": "matters",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1100
+    },
+    "scale": 1.06,
+    "to": {
+     "x": 540,
+     "y": 1100
+    },
+    "frames": 40
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 744,
+   "word": "me",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 761,
+   "word": "understand",
+   "camera": {
+    "reset": true,
+    "frames": 12
+   },
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "heart",
+     "exit": "fade"
+    },
+    {
+     "id": "route2",
+     "type": "route",
+     "x": 540,
+     "y": 540,
+     "text": "My head;My thinking;You",
+     "enter": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 803,
+   "word": "I'm",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 810,
+   "word": "coming",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    },
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "route2",
+     "until": 845
+    }
+   ]
+  },
+  {
+   "frame": 843,
+   "word": "and",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1100
+    },
+    "scale": 1.1,
+    "to": {
+     "x": 540,
+     "y": 1100
+    },
+    "frames": 60
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "wide"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "route2",
+     "exit": "fade"
+    },
+    {
+     "id": "mega",
+     "type": "megaphone",
+     "x": 540,
+     "y": 520,
+     "enter": "grow"
+    }
+   ]
+  },
+  {
+   "frame": 878,
+   "word": "all",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "celebrate",
+     "eyes": "hearts"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 926
+    }
+   ]
+  },
+  {
+   "frame": 895,
+   "word": "loud.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "mega",
+     "until": 926
+    }
+   ]
+  }
+ ]
+}

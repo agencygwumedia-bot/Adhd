@@ -1,0 +1,1445 @@
+{
+ "fps": 30,
+ "durationInFrames": 1169,
+ "audio": "voiceover.tight.wav",
+ "sections": [
+  {
+   "start": 0,
+   "header": "ADHD friendships have {two plans}"
+  },
+  {
+   "start": 75,
+   "header": "Plan 1: {Basic}",
+   "subtitle": "(the masked version)"
+  },
+  {
+   "start": 250,
+   "header": "Plan 2: {Premium}",
+   "subtitle": "(unlocks when you're safe)"
+  },
+  {
+   "start": 392,
+   "header": "Signs you're {Premium}:"
+  },
+  {
+   "start": 812,
+   "header": "How it {works}:",
+   "subtitle": "(unmasking)"
+  },
+  {
+   "start": 913,
+   "header": "That's the {compliment}"
+  },
+  {
+   "start": 1107,
+   "header": "Follow for {more}"
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "A",
+   "note": "Hook: two friends, two plans",
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "host",
+     "x": 300,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "friend",
+     "x": 780,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 27,
+   "word": "friendships",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "wave"
+    },
+    {
+     "id": "friend",
+     "pose": "wave"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "host",
+     "until": 55
+    }
+   ]
+  },
+  {
+   "frame": 52,
+   "word": "have",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 61,
+   "word": "two",
+   "props": [
+    {
+     "id": "basic",
+     "type": "plan",
+     "x": 290,
+     "y": 580,
+     "scale": 0.66,
+     "text": "BASIC;Small talk;Polite;Masked",
+     "enter": "pop"
+    },
+    {
+     "id": "premium",
+     "type": "plan",
+     "x": 790,
+     "y": 580,
+     "scale": 0.66,
+     "text": "PREMIUM",
+     "variant": "locked",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 68,
+   "word": "plans.",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "premium",
+     "until": 112
+    }
+   ]
+  },
+  {
+   "frame": 75,
+   "word": "Everyone",
+   "note": "Basic = masked",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "premium",
+     "exit": "pop"
+    },
+    {
+     "id": "basic",
+     "x": 540,
+     "slide": true
+    }
+   ]
+  },
+  {
+   "frame": 93,
+   "word": "starts",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "pointing"
+    }
+   ]
+  },
+  {
+   "frame": 112,
+   "word": "basic.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "basic",
+     "until": 134
+    }
+   ]
+  },
+  {
+   "frame": 119,
+   "word": "That's",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 134,
+   "word": "masked",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ],
+   "props": [
+    {
+     "id": "basic",
+     "exit": "pop"
+    },
+    {
+     "id": "mask",
+     "x": 300,
+     "y": 1054,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "host",
+     "label": "masked",
+     "labelAt": {
+      "x": 300,
+      "y": 780
+     },
+     "until": 160
+    }
+   ]
+  },
+  {
+   "frame": 147,
+   "word": "version.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "armsCrossed"
+    }
+   ]
+  },
+  {
+   "frame": 162,
+   "word": "Right",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "type": "card",
+     "x": 540,
+     "y": 400,
+     "rotate": -4,
+     "text": "✓ Right volume",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 196,
+   "word": "right",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "c2",
+     "type": "card",
+     "x": 540,
+     "y": 520,
+     "rotate": 3,
+     "text": "✓ Right eye contact",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 238,
+   "word": "no",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "normal",
+     "mouth": "wobbly"
+    }
+   ],
+   "props": [
+    {
+     "id": "c3",
+     "type": "card",
+     "x": 540,
+     "y": 640,
+     "rotate": -2,
+     "text": "✓ No tangents",
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 262
+    }
+   ]
+  },
+  {
+   "frame": 250,
+   "word": "Premium",
+   "note": "Premium unlocks",
+   "characters": [
+    {
+     "id": "host",
+     "mouth": "closed",
+     "eyes": "side"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "exit": "pop"
+    },
+    {
+     "id": "c2",
+     "exit": "pop"
+    },
+    {
+     "id": "c3",
+     "exit": "pop"
+    },
+    {
+     "id": "prem2",
+     "type": "plan",
+     "x": 540,
+     "y": 550,
+     "scale": 0.8,
+     "text": "PREMIUM;Tangents;Real volume;Zero filter",
+     "variant": "locked",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 260,
+   "word": "unlocks",
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "prem2",
+     "until": 351
+    }
+   ]
+  },
+  {
+   "frame": 281,
+   "word": "brain",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "friend",
+     "text": "?",
+     "side": "right",
+     "until": 305
+    }
+   ]
+  },
+  {
+   "frame": 297,
+   "word": "you're",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 305,
+   "word": "safe.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "prem2",
+     "variant": "unlocked"
+    },
+    {
+     "id": "mask",
+     "exit": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 335
+    }
+   ]
+  },
+  {
+   "frame": 315,
+   "word": "And",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 323,
+   "word": "never",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "id": "prem2",
+     "exit": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "NO MEMO",
+     "x": 540,
+     "y": 560,
+     "until": 351
+    }
+   ]
+  },
+  {
+   "frame": 351,
+   "word": "it.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 353,
+   "word": "You",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 380,
+   "word": "noticing.",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "friend",
+     "text": "!",
+     "side": "right",
+     "until": 392
+    }
+   ]
+  },
+  {
+   "frame": 392,
+   "word": "They",
+   "note": "Signs: 11-minute monologue",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "mouth": "open"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "So, octopuses...",
+     "side": "left",
+     "until": 470
+    }
+   ]
+  },
+  {
+   "frame": 406,
+   "word": "11",
+   "props": [
+    {
+     "id": "clock",
+     "x": 780,
+     "y": 470,
+     "scale": 0.7,
+     "variant": "skip",
+     "enter": "pop"
+    },
+    {
+     "id": "min11",
+     "type": "card",
+     "x": 780,
+     "y": 700,
+     "text": "11 minutes",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 431,
+   "word": "something",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "wide",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 453,
+   "word": "never",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "side"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "exit": "pop"
+    },
+    {
+     "id": "min11",
+     "exit": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "friend",
+     "text": "?",
+     "side": "right",
+     "until": 470
+    }
+   ]
+  },
+  {
+   "frame": 470,
+   "word": "up.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "open"
+    },
+    {
+     "id": "friend",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 474,
+   "word": "stop",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "So the thing is—",
+     "side": "left",
+     "until": 506
+    }
+   ]
+  },
+  {
+   "frame": 481,
+   "word": "mid-sentence,",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 506,
+   "word": "get",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 540,
+     "y": 560,
+     "scale": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "phone",
+     "until": 532
+    }
+   ]
+  },
+  {
+   "frame": 532,
+   "word": "finish",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "shrug",
+     "eyes": "side"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 562,
+   "word": "20",
+   "cut": true,
+   "note": "Hard cut: 20 minutes later",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock2",
+     "type": "clock",
+     "x": 540,
+     "y": 430,
+     "scale": 0.8,
+     "variant": "skip"
+    },
+    {
+     "id": "later",
+     "type": "card",
+     "x": 540,
+     "y": 660,
+     "text": "20 minutes later..."
+    }
+   ]
+  },
+  {
+   "frame": 593,
+   "word": "later,",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "wide"
+    },
+    {
+     "id": "friend",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock2",
+     "exit": "pop"
+    },
+    {
+     "id": "later",
+     "exit": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "—and THAT'S why!",
+     "side": "left",
+     "until": 628
+    }
+   ]
+  },
+  {
+   "frame": 606,
+   "word": "like",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "shrug",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 628,
+   "word": "They",
+   "note": "No more sorry",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "open"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "type": "card",
+     "x": 470,
+     "y": 360,
+     "rotate": -6,
+     "text": "Sorry!",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 646,
+   "word": "apologizing",
+   "props": [
+    {
+     "id": "s2",
+     "type": "card",
+     "x": 620,
+     "y": 480,
+     "rotate": 5,
+     "text": "Sorry!!",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 677,
+   "word": "every",
+   "props": [
+    {
+     "id": "s3",
+     "type": "card",
+     "x": 500,
+     "y": 600,
+     "rotate": -3,
+     "text": "So sorry...",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 689,
+   "word": "little",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "s1",
+     "until": 702
+    },
+    {
+     "type": "GreyOut",
+     "target": "s2",
+     "until": 702
+    },
+    {
+     "type": "GreyOut",
+     "target": "s3",
+     "until": 702
+    }
+   ]
+  },
+  {
+   "frame": 699,
+   "word": "thing.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "0 SORRYS",
+     "x": 540,
+     "y": 700,
+     "color": "#2E8B57",
+     "until": 720
+    }
+   ]
+  },
+  {
+   "frame": 702,
+   "word": "They",
+   "note": "1 a.m. voice note",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "holdPhone",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "s1",
+     "exit": "pop"
+    },
+    {
+     "id": "s2",
+     "exit": "pop"
+    },
+    {
+     "id": "s3",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 718,
+   "word": "you",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 727,
+   "word": "9-minute",
+   "props": [
+    {
+     "id": "vn",
+     "type": "voiceNote",
+     "x": 540,
+     "y": 400,
+     "text": "9:04",
+     "variant": "1:07 AM",
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "vn",
+     "until": 812
+    }
+   ]
+  },
+  {
+   "frame": 748,
+   "word": "voice",
+   "characters": [
+    {
+     "id": "host",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 771,
+   "word": "1",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "friend",
+     "until": 795
+    }
+   ]
+  },
+  {
+   "frame": 795,
+   "word": "with",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "friend",
+     "text": "?",
+     "side": "right",
+     "until": 812
+    }
+   ]
+  },
+  {
+   "frame": 812,
+   "word": "That's",
+   "note": "Not bad manners: unmasking",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "vn",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 825,
+   "word": "not",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "armsCrossed"
+    }
+   ],
+   "props": [
+    {
+     "id": "manners",
+     "type": "card",
+     "x": 540,
+     "y": 480,
+     "text": "Bad manners",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 837,
+   "word": "manners.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "NOPE",
+     "x": 540,
+     "y": 600,
+     "until": 849
+    },
+    {
+     "type": "GreyOut",
+     "target": "manners",
+     "until": 849
+    }
+   ]
+  },
+  {
+   "frame": 849,
+   "word": "That's",
+   "characters": [
+    {
+     "id": "friend",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "pose": "pointing"
+    }
+   ],
+   "props": [
+    {
+     "id": "manners",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 859,
+   "word": "brain",
+   "characters": [
+    {
+     "id": "brain",
+     "x": 780,
+     "flip": true,
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open",
+     "enter": "pop"
+    },
+    {
+     "id": "host",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 869,
+   "word": "deciding",
+   "characters": [
+    {
+     "id": "brain",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 885,
+   "word": "it",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 300,
+     "y": 1054,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 895,
+   "word": "stop",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "mouth": "smile"
+    },
+    {
+     "id": "brain",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "exit": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 930
+    }
+   ]
+  },
+  {
+   "frame": 903,
+   "word": "pretending.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "UNMASKED",
+     "x": 540,
+     "y": 500,
+     "until": 913
+    }
+   ]
+  },
+  {
+   "frame": 913,
+   "word": "If",
+   "note": "The compliment",
+   "characters": [
+    {
+     "id": "brain",
+     "exit": "pop"
+    },
+    {
+     "id": "friend",
+     "x": 780,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed",
+     "enter": "right"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 951,
+   "word": "friend",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "host",
+     "label": "your ADHD friend",
+     "labelAt": {
+      "x": 330,
+      "y": 780
+     },
+     "until": 990
+    }
+   ]
+  },
+  {
+   "frame": 958,
+   "word": "stops",
+   "props": [
+    {
+     "id": "mask",
+     "x": 300,
+     "y": 1054,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 978,
+   "word": "around",
+   "characters": [
+    {
+     "id": "host",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 991,
+   "word": "you,",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "pointing",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 1009,
+   "word": "the",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts"
+    },
+    {
+     "id": "friend",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "heart",
+     "x": 540,
+     "y": 480,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "heart",
+     "until": 1033
+    },
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "friend",
+     "until": 1033
+    }
+   ]
+  },
+  {
+   "frame": 1033,
+   "word": "You're",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "heart",
+     "exit": "pop"
+    },
+    {
+     "id": "couch",
+     "x": 540,
+     "y": 520,
+     "scale": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "couch",
+     "label": "safe place",
+     "labelAt": {
+      "x": 540,
+      "y": 300
+     },
+     "until": 1105
+    }
+   ]
+  },
+  {
+   "frame": 1059,
+   "word": "few",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 1070,
+   "word": "brain",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "zzz",
+     "x": 470,
+     "y": 770,
+     "scale": 0.8,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 1089,
+   "word": "rest.",
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "host",
+     "until": 1120
+    }
+   ]
+  },
+  {
+   "frame": 1107,
+   "word": "Follow",
+   "note": "CTA",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "wave",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "friend",
+     "pose": "wave",
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "id": "couch",
+     "exit": "pop"
+    },
+    {
+     "id": "zzz",
+     "exit": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 1125,
+   "word": "ADHD",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing"
+    }
+   ],
+   "props": [
+    {
+     "id": "follow",
+     "type": "card",
+     "x": 540,
+     "y": 500,
+     "text": "More ADHD stuff →",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 1150,
+   "word": "stuff.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate"
+    },
+    {
+     "id": "friend",
+     "pose": "celebrate"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 1169
+    }
+   ]
+  }
+ ]
+}

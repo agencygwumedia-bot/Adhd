@@ -1,0 +1,1055 @@
+{
+  "fps": 30,
+  "durationInFrames": 949,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "Talking to {ADHD} people",
+      "subtitle": "(my favorite thing)"
+    },
+    {
+      "start": 105,
+      "header": "Interrupting? {Nope.}"
+    },
+    {
+      "start": 231,
+      "header": "How it {works}:",
+      "subtitle": "(thoughts about thoughts)"
+    },
+    {
+      "start": 527,
+      "header": "Three {topics} deep"
+    },
+    {
+      "start": 684,
+      "header": "Other {people}:"
+    },
+    {
+      "start": 751,
+      "header": "To {me}:"
+    },
+    {
+      "start": 860,
+      "header": "Send this to {them}"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "Why",
+      "note": "Hook: two ADHDers face each other, host wonders",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        },
+        {
+          "id": "partner",
+          "x": 780,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "side": "left",
+          "until": 13
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "word": "love",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "heart",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "heart",
+          "until": 73
+        },
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 40
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "word": "talking",
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "wave",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 47,
+      "word": "ADHD",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "normal"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "partner",
+          "label": "fellow ADHDer",
+          "labelAt": {
+            "x": 760,
+            "y": 560
+          },
+          "until": 92
+        }
+      ]
+    },
+    {
+      "frame": 73,
+      "word": "more",
+      "props": [
+        {
+          "id": "heart",
+          "exit": "pop"
+        },
+        {
+          "id": "bars",
+          "x": 540,
+          "y": 500,
+          "text": "95,25",
+          "variant": "ADHD people,Anyone else",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 94,
+      "word": "anyone?",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "side",
+          "mouth": "smile"
+        },
+        {
+          "id": "partner",
+          "pose": "neutral",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 105,
+      "word": "Because",
+      "note": "No interrupting",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal"
+        },
+        {
+          "id": "partner",
+          "eyes": "normal"
+        }
+      ],
+      "props": [
+        {
+          "id": "bars",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 124,
+      "word": "us,",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 140,
+      "word": "no",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "eyes": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 167,
+      "word": "interrupting.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "normal"
+        }
+      ],
+      "props": [
+        {
+          "id": "interrupt",
+          "type": "card",
+          "x": 540,
+          "y": 500,
+          "text": "Interrupting",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 181,
+      "word": "It's",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NOPE",
+          "x": 540,
+          "y": 640,
+          "until": 209
+        },
+        {
+          "type": "GreyOut",
+          "target": "interrupt",
+          "until": 211
+        }
+      ],
+      "characters": [
+        {
+          "id": "partner",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 211,
+      "word": "conversation.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "normal",
+          "mouth": "smile"
+        },
+        {
+          "id": "partner",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "interrupt",
+          "exit": "pop"
+        },
+        {
+          "id": "convo",
+          "type": "card",
+          "x": 540,
+          "y": 500,
+          "text": "Conversation",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "convo",
+          "until": 231
+        },
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "convo",
+          "until": 231
+        }
+      ]
+    },
+    {
+      "frame": 231,
+      "word": "If",
+      "note": "Thoughts about thoughts",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        },
+        {
+          "id": "partner",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "convo",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 240,
+      "word": "mid-thought",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "normal"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "So I was thinking...",
+          "side": "left",
+          "until": 343
+        }
+      ]
+    },
+    {
+      "frame": 265,
+      "word": "you",
+      "characters": [
+        {
+          "id": "partner",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 280,
+      "word": "thought",
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "handOnChin",
+          "eyes": "side"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "partner",
+          "text": "!",
+          "side": "right",
+          "until": 343
+        }
+      ]
+    },
+    {
+      "frame": 303,
+      "word": "my",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 325,
+      "word": "absolutely",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "wave",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 343,
+      "word": "cut",
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "partner",
+          "text": "OMG wait—",
+          "side": "right",
+          "until": 432
+        }
+      ]
+    },
+    {
+      "frame": 362,
+      "word": "thought",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "!",
+          "side": "left",
+          "until": 432
+        }
+      ]
+    },
+    {
+      "frame": 403,
+      "word": "middle",
+      "characters": [
+        {
+          "id": "partner",
+          "eyes": "side"
+        },
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 434,
+      "word": "I'll",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        },
+        {
+          "id": "partner",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "That reminds me—",
+          "side": "left",
+          "until": 504
+        }
+      ]
+    },
+    {
+      "frame": 444,
+      "word": "say",
+      "characters": [
+        {
+          "id": "partner",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 463,
+      "word": "Then",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 479,
+      "word": "add",
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "partner",
+          "text": "AND—",
+          "side": "right",
+          "until": 527
+        }
+      ]
+    },
+    {
+      "frame": 506,
+      "word": "I",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "ALSO—",
+          "side": "left",
+          "until": 527
+        }
+      ]
+    },
+    {
+      "frame": 527,
+      "word": "We're",
+      "note": "Three topics deep",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "open"
+        },
+        {
+          "id": "partner",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 536,
+      "word": "three",
+      "props": [
+        {
+          "id": "t1",
+          "type": "card",
+          "x": 430,
+          "y": 330,
+          "rotate": -5,
+          "text": "Dog names",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 546,
+      "word": "topics",
+      "props": [
+        {
+          "id": "t2",
+          "type": "card",
+          "x": 640,
+          "y": 440,
+          "rotate": 4,
+          "text": "Black holes",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 556,
+      "word": "deep,",
+      "props": [
+        {
+          "id": "t3",
+          "type": "card",
+          "x": 500,
+          "y": 550,
+          "rotate": -2,
+          "text": "Your aunt's wedding",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 562,
+      "word": "nobody",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        },
+        {
+          "id": "partner",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "So then I—",
+          "side": "left",
+          "until": 622
+        },
+        {
+          "type": "SpeechBubble",
+          "target": "partner",
+          "text": "Wait, did—",
+          "side": "right",
+          "until": 622
+        }
+      ]
+    },
+    {
+      "frame": 593,
+      "word": "single",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "0 FINISHED",
+          "x": 540,
+          "y": 1460,
+          "until": 622
+        }
+      ]
+    },
+    {
+      "frame": 624,
+      "word": "somehow",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        },
+        {
+          "id": "partner",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 648,
+      "word": "understood",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "smile"
+        },
+        {
+          "id": "partner",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 684
+        },
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "partner",
+          "until": 684
+        }
+      ]
+    },
+    {
+      "frame": 668,
+      "word": "everything.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "GOT IT ALL",
+          "x": 540,
+          "y": 1460,
+          "color": "#2E8B57",
+          "until": 684
+        }
+      ]
+    },
+    {
+      "frame": 684,
+      "word": "Other",
+      "note": "Other people",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed",
+          "x": 200,
+          "slide": true
+        },
+        {
+          "id": "partner",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed",
+          "x": 500,
+          "slide": true
+        },
+        {
+          "id": "friend",
+          "x": 880,
+          "flip": true,
+          "pose": "armsCrossed",
+          "eyes": "normal",
+          "mouth": "frown",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "t1",
+          "exit": "pop"
+        },
+        {
+          "id": "t2",
+          "exit": "pop"
+        },
+        {
+          "id": "t3",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "host",
+          "until": 751
+        },
+        {
+          "type": "GreyOut",
+          "target": "partner",
+          "until": 751
+        }
+      ]
+    },
+    {
+      "frame": 711,
+      "word": "call",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "pointing",
+          "eyes": "angry",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 723,
+      "word": "rude,",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "RUDE.",
+          "x": 540,
+          "y": 520,
+          "until": 743
+        }
+      ]
+    },
+    {
+      "frame": 745,
+      "word": "nice.",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "armsCrossed",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "Not very nice.",
+          "side": "left",
+          "until": 760
+        }
+      ]
+    },
+    {
+      "frame": 751,
+      "word": "To",
+      "note": "To me",
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "smile",
+          "x": 300,
+          "slide": true
+        },
+        {
+          "id": "partner",
+          "eyes": "normal",
+          "mouth": "smile",
+          "x": 780,
+          "slide": true
+        }
+      ]
+    },
+    {
+      "frame": 768,
+      "word": "that's",
+      "props": [
+        {
+          "id": "heart2",
+          "type": "heart",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "heart2",
+          "until": 831
+        }
+      ]
+    },
+    {
+      "frame": 782,
+      "word": "best",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts"
+        },
+        {
+          "id": "partner",
+          "pose": "celebrate",
+          "eyes": "hearts"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "partner",
+          "until": 810
+        }
+      ]
+    },
+    {
+      "frame": 803,
+      "word": "conversation",
+      "props": [
+        {
+          "id": "best",
+          "type": "card",
+          "x": 540,
+          "y": 330,
+          "text": "Best. Convo. Ever.",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 831,
+      "word": "Those",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "closed",
+          "mouth": "smile"
+        },
+        {
+          "id": "partner",
+          "pose": "celebrate",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "heart2",
+          "exit": "pop"
+        },
+        {
+          "id": "best",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "box": {
+            "x": 90,
+            "y": 830,
+            "w": 900,
+            "h": 860
+          },
+          "label": "my people",
+          "labelAt": {
+            "x": 540,
+            "y": 740
+          },
+          "until": 860
+        }
+      ]
+    },
+    {
+      "frame": 855,
+      "word": "people.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 880
+        }
+      ]
+    },
+    {
+      "frame": 860,
+      "word": "Send",
+      "note": "CTA",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "holdPhone",
+          "eyes": "normal",
+          "mouth": "smile"
+        },
+        {
+          "id": "partner",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "phone",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "phone",
+          "until": 949
+        }
+      ]
+    },
+    {
+      "frame": 885,
+      "word": "friend",
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "wave",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 893,
+      "word": "who",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "partner",
+          "label": "talks over you",
+          "labelAt": {
+            "x": 780,
+            "y": 740
+          },
+          "until": 949
+        }
+      ]
+    },
+    {
+      "frame": 924,
+      "word": "love",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts"
+        },
+        {
+          "id": "partner",
+          "pose": "celebrate",
+          "eyes": "hearts"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 949
+        }
+      ]
+    }
+  ]
+}

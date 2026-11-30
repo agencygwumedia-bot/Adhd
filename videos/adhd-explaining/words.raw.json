@@ -1,0 +1,587 @@
+[
+ {
+  "word": "Uncool",
+  "start": 0.04,
+  "end": 0.57
+ },
+ {
+  "word": "things",
+  "start": 0.57,
+  "end": 1.02
+ },
+ {
+  "word": "ADHD",
+  "start": 1.02,
+  "end": 1.35
+ },
+ {
+  "word": "people",
+  "start": 1.35,
+  "end": 1.87
+ },
+ {
+  "word": "do.",
+  "start": 1.87,
+  "end": 2.96
+ },
+ {
+  "word": "Sometimes",
+  "start": 2.96,
+  "end": 3.05
+ },
+ {
+  "word": "we",
+  "start": 3.05,
+  "end": 3.22
+ },
+ {
+  "word": "explain",
+  "start": 3.22,
+  "end": 3.81
+ },
+ {
+  "word": "ourselves",
+  "start": 3.81,
+  "end": 4.57
+ },
+ {
+  "word": "so",
+  "start": 4.57,
+  "end": 4.74
+ },
+ {
+  "word": "much,",
+  "start": 4.74,
+  "end": 5.4
+ },
+ {
+  "word": "it",
+  "start": 5.4,
+  "end": 5.44
+ },
+ {
+  "word": "sounds",
+  "start": 5.44,
+  "end": 5.75
+ },
+ {
+  "word": "like",
+  "start": 5.75,
+  "end": 6.06
+ },
+ {
+  "word": "we're",
+  "start": 6.06,
+  "end": 6.16
+ },
+ {
+  "word": "trying",
+  "start": 6.16,
+  "end": 6.57
+ },
+ {
+  "word": "to",
+  "start": 6.57,
+  "end": 6.63
+ },
+ {
+  "word": "win",
+  "start": 6.63,
+  "end": 6.81
+ },
+ {
+  "word": "an",
+  "start": 6.81,
+  "end": 6.93
+ },
+ {
+  "word": "argument.",
+  "start": 6.93,
+  "end": 7.49
+ },
+ {
+  "word": "But",
+  "start": 7.49,
+  "end": 7.82
+ },
+ {
+  "word": "we",
+  "start": 7.82,
+  "end": 8.12
+ },
+ {
+  "word": "don't",
+  "start": 8.12,
+  "end": 8.32
+ },
+ {
+  "word": "need",
+  "start": 8.32,
+  "end": 8.61
+ },
+ {
+  "word": "to",
+  "start": 8.61,
+  "end": 8.8
+ },
+ {
+  "word": "be",
+  "start": 8.8,
+  "end": 8.89
+ },
+ {
+  "word": "right,",
+  "start": 8.89,
+  "end": 9.38
+ },
+ {
+  "word": "we",
+  "start": 9.38,
+  "end": 9.82
+ },
+ {
+  "word": "need",
+  "start": 9.82,
+  "end": 9.83
+ },
+ {
+  "word": "to",
+  "start": 9.83,
+  "end": 9.96
+ },
+ {
+  "word": "be",
+  "start": 9.96,
+  "end": 10.11
+ },
+ {
+  "word": "accurate.",
+  "start": 10.11,
+  "end": 10.92
+ },
+ {
+  "word": "So",
+  "start": 10.92,
+  "end": 11.4
+ },
+ {
+  "word": "when",
+  "start": 11.4,
+  "end": 11.46
+ },
+ {
+  "word": "I",
+  "start": 11.46,
+  "end": 11.53
+ },
+ {
+  "word": "repeat",
+  "start": 11.53,
+  "end": 11.87
+ },
+ {
+  "word": "back",
+  "start": 11.87,
+  "end": 12.14
+ },
+ {
+  "word": "what",
+  "start": 12.14,
+  "end": 12.41
+ },
+ {
+  "word": "you",
+  "start": 12.41,
+  "end": 12.61
+ },
+ {
+  "word": "said",
+  "start": 12.61,
+  "end": 12.88
+ },
+ {
+  "word": "and",
+  "start": 12.88,
+  "end": 13.08
+ },
+ {
+  "word": "add",
+  "start": 13.08,
+  "end": 13.49
+ },
+ {
+  "word": "everything",
+  "start": 13.49,
+  "end": 13.97
+ },
+ {
+  "word": "that's",
+  "start": 13.97,
+  "end": 14.37
+ },
+ {
+  "word": "running",
+  "start": 14.37,
+  "end": 14.85
+ },
+ {
+  "word": "through",
+  "start": 14.85,
+  "end": 15.33
+ },
+ {
+  "word": "my",
+  "start": 15.33,
+  "end": 15.46
+ },
+ {
+  "word": "head,",
+  "start": 15.46,
+  "end": 16
+ },
+ {
+  "word": "I'm",
+  "start": 16,
+  "end": 16.25
+ },
+ {
+  "word": "not",
+  "start": 16.25,
+  "end": 16.57
+ },
+ {
+  "word": "challenging",
+  "start": 16.57,
+  "end": 17.46
+ },
+ {
+  "word": "you.",
+  "start": 17.46,
+  "end": 18.01
+ },
+ {
+  "word": "I'm",
+  "start": 18.01,
+  "end": 18.21
+ },
+ {
+  "word": "showing",
+  "start": 18.21,
+  "end": 18.65
+ },
+ {
+  "word": "you",
+  "start": 18.65,
+  "end": 18.85
+ },
+ {
+  "word": "what",
+  "start": 18.85,
+  "end": 19.11
+ },
+ {
+  "word": "I",
+  "start": 19.11,
+  "end": 19.16
+ },
+ {
+  "word": "heard",
+  "start": 19.16,
+  "end": 19.49
+ },
+ {
+  "word": "and",
+  "start": 19.49,
+  "end": 19.7
+ },
+ {
+  "word": "how",
+  "start": 19.7,
+  "end": 19.9
+ },
+ {
+  "word": "I",
+  "start": 19.9,
+  "end": 20.07
+ },
+ {
+  "word": "got",
+  "start": 20.07,
+  "end": 20.16
+ },
+ {
+  "word": "there,",
+  "start": 20.16,
+  "end": 20.62
+ },
+ {
+  "word": "so",
+  "start": 20.62,
+  "end": 20.75
+ },
+ {
+  "word": "I",
+  "start": 20.75,
+  "end": 20.99
+ },
+ {
+  "word": "can",
+  "start": 20.99,
+  "end": 21.02
+ },
+ {
+  "word": "check",
+  "start": 21.02,
+  "end": 21.34
+ },
+ {
+  "word": "whether",
+  "start": 21.34,
+  "end": 21.8
+ },
+ {
+  "word": "what",
+  "start": 21.8,
+  "end": 22.06
+ },
+ {
+  "word": "I",
+  "start": 22.06,
+  "end": 22.12
+ },
+ {
+  "word": "think",
+  "start": 22.12,
+  "end": 22.45
+ },
+ {
+  "word": "I",
+  "start": 22.45,
+  "end": 22.51
+ },
+ {
+  "word": "know",
+  "start": 22.51,
+  "end": 22.77
+ },
+ {
+  "word": "is",
+  "start": 22.77,
+  "end": 22.9
+ },
+ {
+  "word": "actually",
+  "start": 22.9,
+  "end": 23.43
+ },
+ {
+  "word": "true.",
+  "start": 23.43,
+  "end": 24
+ },
+ {
+  "word": "If",
+  "start": 24,
+  "end": 24.03
+ },
+ {
+  "word": "we",
+  "start": 24.03,
+  "end": 24.18
+ },
+ {
+  "word": "still",
+  "start": 24.18,
+  "end": 24.18
+ },
+ {
+  "word": "end",
+  "start": 24.18,
+  "end": 24.28
+ },
+ {
+  "word": "up",
+  "start": 24.28,
+  "end": 24.4
+ },
+ {
+  "word": "seeing",
+  "start": 24.4,
+  "end": 24.4
+ },
+ {
+  "word": "it",
+  "start": 24.4,
+  "end": 24.44
+ },
+ {
+  "word": "differently,",
+  "start": 24.44,
+  "end": 24.7
+ },
+ {
+  "word": "that's",
+  "start": 24.7,
+  "end": 24.9
+ },
+ {
+  "word": "okay.",
+  "start": 24.9,
+  "end": 25
+ },
+ {
+  "word": "I",
+  "start": 25.06,
+  "end": 25.09
+ },
+ {
+  "word": "can",
+  "start": 25.09,
+  "end": 25.36
+ },
+ {
+  "word": "even",
+  "start": 25.36,
+  "end": 25.79
+ },
+ {
+  "word": "handle",
+  "start": 25.79,
+  "end": 26.27
+ },
+ {
+  "word": "finding",
+  "start": 26.27,
+  "end": 27.08
+ },
+ {
+  "word": "out",
+  "start": 27.08,
+  "end": 27.18
+ },
+ {
+  "word": "I'm",
+  "start": 27.18,
+  "end": 27.44
+ },
+ {
+  "word": "wrong,",
+  "start": 27.44,
+  "end": 28.55
+ },
+ {
+  "word": "because",
+  "start": 28.55,
+  "end": 28.73
+ },
+ {
+  "word": "what",
+  "start": 28.73,
+  "end": 29.09
+ },
+ {
+  "word": "matters",
+  "start": 29.09,
+  "end": 29.73
+ },
+ {
+  "word": "most",
+  "start": 29.73,
+  "end": 30.09
+ },
+ {
+  "word": "to",
+  "start": 30.09,
+  "end": 30.27
+ },
+ {
+  "word": "me",
+  "start": 30.27,
+  "end": 30.44
+ },
+ {
+  "word": "is",
+  "start": 30.44,
+  "end": 30.97
+ },
+ {
+  "word": "that",
+  "start": 30.97,
+  "end": 30.99
+ },
+ {
+  "word": "you",
+  "start": 30.99,
+  "end": 31.26
+ },
+ {
+  "word": "understand",
+  "start": 31.26,
+  "end": 32.18
+ },
+ {
+  "word": "where",
+  "start": 32.18,
+  "end": 32.67
+ },
+ {
+  "word": "I'm",
+  "start": 32.67,
+  "end": 32.91
+ },
+ {
+  "word": "coming",
+  "start": 32.91,
+  "end": 33.46
+ },
+ {
+  "word": "from,",
+  "start": 33.46,
+  "end": 34
+ },
+ {
+  "word": "and",
+  "start": 34,
+  "end": 34.27
+ },
+ {
+  "word": "that's",
+  "start": 34.27,
+  "end": 34.79
+ },
+ {
+  "word": "why",
+  "start": 34.79,
+  "end": 35.17
+ },
+ {
+  "word": "I",
+  "start": 35.17,
+  "end": 35.24
+ },
+ {
+  "word": "say",
+  "start": 35.24,
+  "end": 35.44
+ },
+ {
+  "word": "it",
+  "start": 35.44,
+  "end": 35.62
+ },
+ {
+  "word": "all",
+  "start": 35.62,
+  "end": 35.89
+ },
+ {
+  "word": "out",
+  "start": 35.89,
+  "end": 36.16
+ },
+ {
+  "word": "loud.",
+  "start": 36.16,
+  "end": 37
+ }
+]

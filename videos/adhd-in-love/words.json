@@ -1,0 +1,647 @@
+[
+ {
+  "word": "A",
+  "start": 0.08,
+  "end": 0.1
+ },
+ {
+  "word": "D.H.D.",
+  "start": 0.1,
+  "end": 1.25
+ },
+ {
+  "word": "in",
+  "start": 1.25,
+  "end": 1.54
+ },
+ {
+  "word": "love",
+  "start": 1.54,
+  "end": 1.85
+ },
+ {
+  "word": "is",
+  "start": 1.85,
+  "end": 2.036
+ },
+ {
+  "word": "a",
+  "start": 2.036,
+  "end": 2.036
+ },
+ {
+  "word": "lot.",
+  "start": 2.036,
+  "end": 2.087
+ },
+ {
+  "word": "They'll",
+  "start": 2.087,
+  "end": 2.437
+ },
+ {
+  "word": "memorize",
+  "start": 2.437,
+  "end": 2.847
+ },
+ {
+  "word": "how",
+  "start": 2.847,
+  "end": 3.007
+ },
+ {
+  "word": "you",
+  "start": 3.007,
+  "end": 3.167
+ },
+ {
+  "word": "breathe,",
+  "start": 3.167,
+  "end": 3.452
+ },
+ {
+  "word": "but",
+  "start": 3.452,
+  "end": 3.512
+ },
+ {
+  "word": "forget",
+  "start": 3.512,
+  "end": 3.882
+ },
+ {
+  "word": "your",
+  "start": 3.882,
+  "end": 4.012
+ },
+ {
+  "word": "birthday",
+  "start": 4.012,
+  "end": 4.392
+ },
+ {
+  "word": "three",
+  "start": 4.392,
+  "end": 4.802
+ },
+ {
+  "word": "years",
+  "start": 4.802,
+  "end": 5.212
+ },
+ {
+  "word": "in",
+  "start": 5.212,
+  "end": 5.372
+ },
+ {
+  "word": "a",
+  "start": 5.372,
+  "end": 5.442
+ },
+ {
+  "word": "row.",
+  "start": 5.442,
+  "end": 5.523
+ },
+ {
+  "word": "In",
+  "start": 5.523,
+  "end": 5.523
+ },
+ {
+  "word": "the",
+  "start": 5.523,
+  "end": 5.553
+ },
+ {
+  "word": "beginning,",
+  "start": 5.553,
+  "end": 6.305
+ },
+ {
+  "word": "they",
+  "start": 6.305,
+  "end": 6.355
+ },
+ {
+  "word": "hyper-focus",
+  "start": 6.355,
+  "end": 7.125
+ },
+ {
+  "word": "on",
+  "start": 7.125,
+  "end": 7.265
+ },
+ {
+  "word": "you",
+  "start": 7.265,
+  "end": 7.485
+ },
+ {
+  "word": "so",
+  "start": 7.485,
+  "end": 7.615
+ },
+ {
+  "word": "hard",
+  "start": 7.615,
+  "end": 7.895
+ },
+ {
+  "word": "it",
+  "start": 7.895,
+  "end": 8.185
+ },
+ {
+  "word": "feels",
+  "start": 8.185,
+  "end": 8.395
+ },
+ {
+  "word": "like",
+  "start": 8.395,
+  "end": 8.665
+ },
+ {
+  "word": "nobody",
+  "start": 8.665,
+  "end": 9.085
+ },
+ {
+  "word": "ever",
+  "start": 9.085,
+  "end": 9.365
+ },
+ {
+  "word": "really",
+  "start": 9.365,
+  "end": 9.785
+ },
+ {
+  "word": "saw",
+  "start": 9.785,
+  "end": 10.055
+ },
+ {
+  "word": "you",
+  "start": 10.055,
+  "end": 10.205
+ },
+ {
+  "word": "before.",
+  "start": 10.205,
+  "end": 10.352
+ },
+ {
+  "word": "Then",
+  "start": 10.352,
+  "end": 10.388
+ },
+ {
+  "word": "one",
+  "start": 10.388,
+  "end": 10.528
+ },
+ {
+  "word": "Tuesday,",
+  "start": 10.528,
+  "end": 11.218
+ },
+ {
+  "word": "they",
+  "start": 11.218,
+  "end": 11.438
+ },
+ {
+  "word": "forget",
+  "start": 11.438,
+  "end": 11.708
+ },
+ {
+  "word": "to",
+  "start": 11.708,
+  "end": 11.858
+ },
+ {
+  "word": "text",
+  "start": 11.858,
+  "end": 12.248
+ },
+ {
+  "word": "back",
+  "start": 12.248,
+  "end": 12.568
+ },
+ {
+  "word": "for",
+  "start": 12.568,
+  "end": 12.708
+ },
+ {
+  "word": "nine",
+  "start": 12.708,
+  "end": 13.018
+ },
+ {
+  "word": "hours",
+  "start": 13.018,
+  "end": 13.43
+ },
+ {
+  "word": "and",
+  "start": 13.43,
+  "end": 13.55
+ },
+ {
+  "word": "you",
+  "start": 13.55,
+  "end": 13.78
+ },
+ {
+  "word": "wonder",
+  "start": 13.78,
+  "end": 14.24
+ },
+ {
+  "word": "if",
+  "start": 14.24,
+  "end": 14.46
+ },
+ {
+  "word": "it",
+  "start": 14.46,
+  "end": 14.54
+ },
+ {
+  "word": "was",
+  "start": 14.54,
+  "end": 14.718
+ },
+ {
+  "word": "all",
+  "start": 14.718,
+  "end": 14.718
+ },
+ {
+  "word": "fake.",
+  "start": 14.718,
+  "end": 14.874
+ },
+ {
+  "word": "Novelty",
+  "start": 14.874,
+  "end": 15.334
+ },
+ {
+  "word": "feels",
+  "start": 15.334,
+  "end": 15.674
+ },
+ {
+  "word": "like",
+  "start": 15.674,
+  "end": 15.914
+ },
+ {
+  "word": "electricity.",
+  "start": 15.914,
+  "end": 16.345
+ },
+ {
+  "word": "Routine",
+  "start": 16.345,
+  "end": 16.735
+ },
+ {
+  "word": "feels",
+  "start": 16.735,
+  "end": 17.075
+ },
+ {
+  "word": "like",
+  "start": 17.075,
+  "end": 17.325
+ },
+ {
+  "word": "suffocation.",
+  "start": 17.325,
+  "end": 17.93
+ },
+ {
+  "word": "A",
+  "start": 17.93,
+  "end": 17.954
+ },
+ {
+  "word": "small",
+  "start": 17.954,
+  "end": 18.074
+ },
+ {
+  "word": "\"you",
+  "start": 18.074,
+  "end": 18.374
+ },
+ {
+  "word": "forgot",
+  "start": 18.374,
+  "end": 18.678
+ },
+ {
+  "word": "the",
+  "start": 18.678,
+  "end": 18.878
+ },
+ {
+  "word": "dishes\"",
+  "start": 18.878,
+  "end": 19.408
+ },
+ {
+  "word": "hits",
+  "start": 19.408,
+  "end": 19.728
+ },
+ {
+  "word": "like",
+  "start": 19.728,
+  "end": 19.916
+ },
+ {
+  "word": "you're",
+  "start": 19.916,
+  "end": 20.156
+ },
+ {
+  "word": "failing",
+  "start": 20.156,
+  "end": 20.696
+ },
+ {
+  "word": "at",
+  "start": 20.696,
+  "end": 20.946
+ },
+ {
+  "word": "being",
+  "start": 20.946,
+  "end": 21.226
+ },
+ {
+  "word": "a",
+  "start": 21.226,
+  "end": 21.276
+ },
+ {
+  "word": "person.",
+  "start": 21.276,
+  "end": 21.338
+ },
+ {
+  "word": "They'll",
+  "start": 21.375,
+  "end": 21.735
+ },
+ {
+  "word": "plan",
+  "start": 21.735,
+  "end": 22.155
+ },
+ {
+  "word": "the",
+  "start": 22.155,
+  "end": 22.155
+ },
+ {
+  "word": "most",
+  "start": 22.155,
+  "end": 22.405
+ },
+ {
+  "word": "thoughtful",
+  "start": 22.405,
+  "end": 22.985
+ },
+ {
+  "word": "surprise",
+  "start": 22.985,
+  "end": 23.455
+ },
+ {
+  "word": "you've",
+  "start": 23.455,
+  "end": 23.805
+ },
+ {
+  "word": "ever",
+  "start": 23.805,
+  "end": 23.957
+ },
+ {
+  "word": "seen",
+  "start": 23.957,
+  "end": 23.962
+ },
+ {
+  "word": "and",
+  "start": 23.962,
+  "end": 24.002
+ },
+ {
+  "word": "get",
+  "start": 24.002,
+  "end": 24.172
+ },
+ {
+  "word": "the",
+  "start": 24.172,
+  "end": 24.382
+ },
+ {
+  "word": "anniversary",
+  "start": 24.382,
+  "end": 25.132
+ },
+ {
+  "word": "wrong.",
+  "start": 25.132,
+  "end": 25.266
+ },
+ {
+  "word": "They",
+  "start": 25.266,
+  "end": 25.307
+ },
+ {
+  "word": "love",
+  "start": 25.307,
+  "end": 25.577
+ },
+ {
+  "word": "you",
+  "start": 25.577,
+  "end": 25.907
+ },
+ {
+  "word": "at",
+  "start": 25.907,
+  "end": 25.977
+ },
+ {
+  "word": "full",
+  "start": 25.977,
+  "end": 26.287
+ },
+ {
+  "word": "volume,",
+  "start": 26.287,
+  "end": 26.5
+ },
+ {
+  "word": "then",
+  "start": 26.5,
+  "end": 26.72
+ },
+ {
+  "word": "go",
+  "start": 26.72,
+  "end": 26.9
+ },
+ {
+  "word": "silent",
+  "start": 26.9,
+  "end": 27.44
+ },
+ {
+  "word": "for",
+  "start": 27.44,
+  "end": 27.71
+ },
+ {
+  "word": "two",
+  "start": 27.71,
+  "end": 27.984
+ },
+ {
+  "word": "days,",
+  "start": 27.984,
+  "end": 28.022
+ },
+ {
+  "word": "because",
+  "start": 28.022,
+  "end": 28.412
+ },
+ {
+  "word": "feeling",
+  "start": 28.412,
+  "end": 28.992
+ },
+ {
+  "word": "that",
+  "start": 28.992,
+  "end": 29.146
+ },
+ {
+  "word": "much",
+  "start": 29.146,
+  "end": 29.326
+ },
+ {
+  "word": "wore",
+  "start": 29.326,
+  "end": 29.626
+ },
+ {
+  "word": "them",
+  "start": 29.626,
+  "end": 29.833
+ },
+ {
+  "word": "out.",
+  "start": 29.833,
+  "end": 29.833
+ },
+ {
+  "word": "It's",
+  "start": 29.833,
+  "end": 29.861
+ },
+ {
+  "word": "not",
+  "start": 29.861,
+  "end": 30.081
+ },
+ {
+  "word": "that",
+  "start": 30.081,
+  "end": 30.331
+ },
+ {
+  "word": "they",
+  "start": 30.331,
+  "end": 30.581
+ },
+ {
+  "word": "love",
+  "start": 30.581,
+  "end": 30.851
+ },
+ {
+  "word": "you",
+  "start": 30.851,
+  "end": 31.051
+ },
+ {
+  "word": "less.",
+  "start": 31.051,
+  "end": 31.514
+ },
+ {
+  "word": "They",
+  "start": 31.514,
+  "end": 31.564
+ },
+ {
+  "word": "just",
+  "start": 31.564,
+  "end": 31.614
+ },
+ {
+  "word": "love",
+  "start": 31.614,
+  "end": 31.874
+ },
+ {
+  "word": "deeply,",
+  "start": 31.874,
+  "end": 32.494
+ },
+ {
+  "word": "chaotically,",
+  "start": 32.494,
+  "end": 33.284
+ },
+ {
+  "word": "and",
+  "start": 33.284,
+  "end": 33.514
+ },
+ {
+  "word": "with",
+  "start": 33.514,
+  "end": 33.608
+ },
+ {
+  "word": "no",
+  "start": 33.608,
+  "end": 33.758
+ },
+ {
+  "word": "middle.",
+  "start": 33.758,
+  "end": 34.528
+ }
+]

@@ -1,0 +1,422 @@
+[
+ {
+  "word": "A",
+  "start": 0.08,
+  "end": 0.08
+ },
+ {
+  "word": "D.H.D.",
+  "start": 0.08,
+  "end": 1.04
+ },
+ {
+  "word": "nightmares.",
+  "start": 1.04,
+  "end": 1.816
+ },
+ {
+  "word": "No",
+  "start": 1.816,
+  "end": 1.976
+ },
+ {
+  "word": "monsters,",
+  "start": 1.976,
+  "end": 2.776
+ },
+ {
+  "word": "just",
+  "start": 2.776,
+  "end": 3.163
+ },
+ {
+  "word": "this.",
+  "start": 3.163,
+  "end": 3.163
+ },
+ {
+  "word": "1.",
+  "start": 3.163,
+  "end": 3.69
+ },
+ {
+  "word": "Someone",
+  "start": 3.69,
+  "end": 3.76
+ },
+ {
+  "word": "standing",
+  "start": 3.76,
+  "end": 4.34
+ },
+ {
+  "word": "behind",
+  "start": 4.34,
+  "end": 4.77
+ },
+ {
+  "word": "you",
+  "start": 4.77,
+  "end": 5.094
+ },
+ {
+  "word": "while",
+  "start": 5.094,
+  "end": 5.324
+ },
+ {
+  "word": "you",
+  "start": 5.324,
+  "end": 5.614
+ },
+ {
+  "word": "type",
+  "start": 5.614,
+  "end": 5.834
+ },
+ {
+  "word": "your",
+  "start": 5.834,
+  "end": 6.094
+ },
+ {
+  "word": "password.",
+  "start": 6.094,
+  "end": 6.316
+ },
+ {
+  "word": "2.",
+  "start": 6.316,
+  "end": 6.672
+ },
+ {
+  "word": "A",
+  "start": 6.672,
+  "end": 6.772
+ },
+ {
+  "word": "group",
+  "start": 6.772,
+  "end": 6.828
+ },
+ {
+  "word": "conversation,",
+  "start": 6.828,
+  "end": 7.688
+ },
+ {
+  "word": "where",
+  "start": 7.688,
+  "end": 7.948
+ },
+ {
+  "word": "you",
+  "start": 7.948,
+  "end": 7.983
+ },
+ {
+  "word": "finally",
+  "start": 7.983,
+  "end": 8.293
+ },
+ {
+  "word": "find",
+  "start": 8.293,
+  "end": 8.523
+ },
+ {
+  "word": "the",
+  "start": 8.523,
+  "end": 8.723
+ },
+ {
+  "word": "gap",
+  "start": 8.723,
+  "end": 8.923
+ },
+ {
+  "word": "to",
+  "start": 8.923,
+  "end": 9.053
+ },
+ {
+  "word": "speak",
+  "start": 9.053,
+  "end": 9.613
+ },
+ {
+  "word": "and",
+  "start": 9.613,
+  "end": 9.696
+ },
+ {
+  "word": "they've",
+  "start": 9.696,
+  "end": 9.866
+ },
+ {
+  "word": "already",
+  "start": 9.866,
+  "end": 10.246
+ },
+ {
+  "word": "changed",
+  "start": 10.246,
+  "end": 10.646
+ },
+ {
+  "word": "the",
+  "start": 10.646,
+  "end": 10.816
+ },
+ {
+  "word": "topic.",
+  "start": 10.816,
+  "end": 11.224
+ },
+ {
+  "word": "3.",
+  "start": 11.224,
+  "end": 11.304
+ },
+ {
+  "word": "Someone",
+  "start": 11.304,
+  "end": 11.745
+ },
+ {
+  "word": "watching",
+  "start": 11.745,
+  "end": 11.955
+ },
+ {
+  "word": "you",
+  "start": 11.955,
+  "end": 12.185
+ },
+ {
+  "word": "parallel",
+  "start": 12.185,
+  "end": 12.795
+ },
+ {
+  "word": "park.",
+  "start": 12.795,
+  "end": 13.325
+ },
+ {
+  "word": "3",
+  "start": 13.325,
+  "end": 13.405
+ },
+ {
+  "word": "tries,",
+  "start": 13.405,
+  "end": 13.474
+ },
+ {
+  "word": "then",
+  "start": 13.474,
+  "end": 13.704
+ },
+ {
+  "word": "you",
+  "start": 13.704,
+  "end": 13.894
+ },
+ {
+  "word": "just",
+  "start": 13.894,
+  "end": 14.127
+ },
+ {
+  "word": "go",
+  "start": 14.127,
+  "end": 14.177
+ },
+ {
+  "word": "park",
+  "start": 14.177,
+  "end": 14.447
+ },
+ {
+  "word": "somewhere",
+  "start": 14.447,
+  "end": 15.067
+ },
+ {
+  "word": "else.",
+  "start": 15.067,
+  "end": 15.533
+ },
+ {
+  "word": "4.",
+  "start": 15.533,
+  "end": 15.743
+ },
+ {
+  "word": "Small",
+  "start": 15.743,
+  "end": 15.998
+ },
+ {
+  "word": "talk",
+  "start": 15.998,
+  "end": 16.068
+ },
+ {
+  "word": "with",
+  "start": 16.068,
+  "end": 16.488
+ },
+ {
+  "word": "a",
+  "start": 16.488,
+  "end": 16.508
+ },
+ {
+  "word": "stranger.",
+  "start": 16.508,
+  "end": 17.286
+ },
+ {
+  "word": "How",
+  "start": 17.286,
+  "end": 17.316
+ },
+ {
+  "word": "are",
+  "start": 17.316,
+  "end": 17.536
+ },
+ {
+  "word": "you?",
+  "start": 17.536,
+  "end": 17.88
+ },
+ {
+  "word": "You",
+  "start": 17.88,
+  "end": 17.91
+ },
+ {
+  "word": "too.",
+  "start": 17.91,
+  "end": 18.408
+ },
+ {
+  "word": "5.",
+  "start": 18.439,
+  "end": 18.709
+ },
+ {
+  "word": "Someone",
+  "start": 18.709,
+  "end": 19
+ },
+ {
+  "word": "shows",
+  "start": 19,
+  "end": 19.29
+ },
+ {
+  "word": "up",
+  "start": 19.29,
+  "end": 19.47
+ },
+ {
+  "word": "at",
+  "start": 19.47,
+  "end": 19.65
+ },
+ {
+  "word": "your",
+  "start": 19.65,
+  "end": 20.02
+ },
+ {
+  "word": "house",
+  "start": 20.02,
+  "end": 20.49
+ },
+ {
+  "word": "without",
+  "start": 20.49,
+  "end": 21.214
+ },
+ {
+  "word": "texting",
+  "start": 21.214,
+  "end": 21.254
+ },
+ {
+  "word": "first.",
+  "start": 21.254,
+  "end": 21.887
+ },
+ {
+  "word": "Lights",
+  "start": 21.887,
+  "end": 21.967
+ },
+ {
+  "word": "off.",
+  "start": 21.967,
+  "end": 22.207
+ },
+ {
+  "word": "Don't",
+  "start": 22.207,
+  "end": 22.407
+ },
+ {
+  "word": "move.",
+  "start": 22.407,
+  "end": 22.477
+ },
+ {
+  "word": "You're",
+  "start": 22.477,
+  "end": 22.707
+ },
+ {
+  "word": "not",
+  "start": 22.707,
+  "end": 22.887
+ },
+ {
+  "word": "home.",
+  "start": 22.887,
+  "end": 23.207
+ },
+ {
+  "word": "Follow",
+  "start": 23.207,
+  "end": 23.622
+ },
+ {
+  "word": "the",
+  "start": 23.622,
+  "end": 23.982
+ },
+ {
+  "word": "ADHD",
+  "start": 23.982,
+  "end": 24.462
+ },
+ {
+  "word": "brain",
+  "start": 24.462,
+  "end": 25.052
+ },
+ {
+  "word": "for",
+  "start": 25.052,
+  "end": 25.498
+ },
+ {
+  "word": "more.",
+  "start": 25.498,
+  "end": 25.808
+ }
+]

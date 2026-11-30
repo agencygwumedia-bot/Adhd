@@ -1,0 +1,28 @@
+{
+  "name": "adhd-explainers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "sheet": "remotion still src/index.ts CharacterSheet out/character-sheet.png",
+    "typecheck": "tsc --noEmit",
+    "transcribe": "node scripts/transcribe.mjs",
+    "render": "node scripts/render.mjs",
+    "check": "node scripts/check.mjs",
+    "tighten": "node scripts/tighten.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.541",
+    "@remotion/google-fonts": "4.0.541",
+    "@remotion/install-whisper-cpp": "4.0.541",
+    "@remotion/media-utils": "4.0.541",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.541"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

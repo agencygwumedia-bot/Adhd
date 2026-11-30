@@ -1,0 +1,859 @@
+{
+ "fps": 30,
+ "durationInFrames": 765,
+ "audio": "voiceover.tight.wav",
+ "headerCrossfade": 4,
+ "sections": [
+  {
+   "start": 0,
+   "header": "ADHD {Nightmares}",
+   "subtitle": "(no monsters, just this)"
+  },
+  {
+   "start": 94,
+   "header": "{1.} Watched while typing"
+  },
+  {
+   "start": 190,
+   "header": "{2.} The gap that's gone"
+  },
+  {
+   "start": 337,
+   "header": "{3.} Parking with an audience"
+  },
+  {
+   "start": 466,
+   "header": "{4.} Small talk"
+  },
+  {
+   "start": 552,
+   "header": "{5.} Surprise visitor"
+  },
+  {
+   "start": 694
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "A",
+   "speaker": "host",
+   "note": "Hook",
+   "characters": [
+    {
+     "id": "host",
+     "x": 300,
+     "pose": "handsOnHead",
+     "eyes": "wide",
+     "mouth": "wobbly"
+    }
+   ]
+  },
+  {
+   "frame": 29,
+   "word": "nightmares.",
+   "props": [
+    {
+     "id": "moon",
+     "x": 780,
+     "y": 520,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 60
+    }
+   ]
+  },
+  {
+   "frame": 52,
+   "word": "No",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "normal",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 57,
+   "word": "monsters,",
+   "props": [
+    {
+     "id": "mon",
+     "type": "card",
+     "x": 540,
+     "y": 780,
+     "text": "monsters",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 81,
+   "word": "just",
+   "props": [
+    {
+     "id": "mon",
+     "exit": "pop"
+    },
+    {
+     "id": "moon",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 93,
+   "word": "this.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 109,
+   "word": "Someone",
+   "note": "1. Watched typing",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "sitDesk",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "x": 780,
+     "flip": true,
+     "pose": "armsCrossed",
+     "eyes": "side",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ],
+   "props": [
+    {
+     "id": "lap",
+     "type": "laptop",
+     "x": 300,
+     "y": 1370,
+     "scale": 0.8,
+     "text": "Password:",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 128,
+   "word": "behind",
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 141,
+   "word": "you",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "friend",
+     "label": "behind you",
+     "labelAt": {
+      "x": 780,
+      "y": 560
+     },
+     "until": 165
+    }
+   ]
+  },
+  {
+   "frame": 151,
+   "word": "while",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "side",
+     "mouth": "wobbly"
+    }
+   ]
+  },
+  {
+   "frame": 166,
+   "word": "type",
+   "props": [
+    {
+     "id": "lap",
+     "text": "••••••"
+    }
+   ]
+  },
+  {
+   "frame": 181,
+   "word": "password.",
+   "props": [
+    {
+     "id": "lap",
+     "text": "blank!"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 190
+    }
+   ]
+  },
+  {
+   "frame": 187,
+   "word": "2.",
+   "note": "2. Group convo gap",
+   "props": [
+    {
+     "id": "lap",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "friend",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 198,
+   "word": "A",
+   "characters": [
+    {
+     "id": "partner",
+     "x": 780,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "open",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 201,
+   "word": "group",
+   "props": [
+    {
+     "id": "chats",
+     "x": 540,
+     "y": 640,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 237,
+   "word": "finally",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 260,
+   "word": "gap",
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "Oh! I—",
+     "side": "right",
+     "until": 286
+    }
+   ]
+  },
+  {
+   "frame": 286,
+   "word": "and",
+   "props": [
+    {
+     "id": "chats",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "pointing",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 305,
+   "word": "changed",
+   "props": [
+    {
+     "id": "topic",
+     "type": "card",
+     "x": 720,
+     "y": 640,
+     "text": "New topic!",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "teary",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 322,
+   "word": "topic.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "TOO LATE",
+     "x": 540,
+     "y": 900,
+     "color": "#D7263D",
+     "size": 100,
+     "until": 335
+    }
+   ]
+  },
+  {
+   "frame": 335,
+   "word": "3.",
+   "note": "3. Parallel park",
+   "props": [
+    {
+     "id": "topic",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "partner",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "x": 860,
+     "flip": true,
+     "pose": "armsCrossed",
+     "eyes": "side",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 350,
+   "word": "watching",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "friend",
+     "label": "watching",
+     "labelAt": {
+      "x": 860,
+      "y": 560
+     },
+     "until": 366
+    }
+   ]
+  },
+  {
+   "frame": 364,
+   "word": "parallel",
+   "props": [
+    {
+     "id": "car",
+     "x": 520,
+     "y": 1480,
+     "layer": "back",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "frame": 382,
+   "word": "park.",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide",
+     "mouth": "wobbly"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 398
+    }
+   ]
+  },
+  {
+   "frame": 398,
+   "word": "3",
+   "props": [
+    {
+     "id": "tries",
+     "type": "card",
+     "x": 540,
+     "y": 700,
+     "text": "3 tries…",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral"
+    }
+   ]
+  },
+  {
+   "frame": 422,
+   "word": "go",
+   "props": [
+    {
+     "id": "tries",
+     "exit": "pop"
+    },
+    {
+     "id": "car",
+     "exit": "right"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 431,
+   "word": "somewhere",
+   "props": [
+    {
+     "id": "car2",
+     "type": "car",
+     "x": 420,
+     "y": 1480,
+     "layer": "back",
+     "enter": "left"
+    }
+   ],
+   "characters": [
+    {
+     "id": "friend",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 450,
+   "word": "else.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 464,
+   "word": "4.",
+   "note": "4. Small talk",
+   "props": [
+    {
+     "id": "car2",
+     "exit": "right"
+    }
+   ],
+   "characters": [
+    {
+     "id": "friend",
+     "x": 780,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 470,
+   "word": "Small",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "wave",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 478,
+   "word": "talk",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 493,
+   "word": "stranger.",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "friend",
+     "label": "stranger",
+     "labelAt": {
+      "x": 780,
+      "y": 560
+     },
+     "until": 515
+    }
+   ]
+  },
+  {
+   "frame": 517,
+   "word": "How",
+   "speaker": "friend",
+   "characters": [
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "friend",
+     "text": "How are you?",
+     "side": "left",
+     "until": 534
+    }
+   ]
+  },
+  {
+   "frame": 524,
+   "word": "you?",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide",
+     "mouth": "wobbly"
+    }
+   ]
+  },
+  {
+   "frame": 534,
+   "word": "You",
+   "speaker": "host",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "mouth": "open"
+    },
+    {
+     "id": "friend",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "You too.",
+     "side": "right",
+     "until": 550
+    }
+   ]
+  },
+  {
+   "frame": 548,
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "host",
+     "until": 560
+    }
+   ]
+  },
+  {
+   "frame": 551,
+   "word": "5.",
+   "note": "5. Surprise visitor",
+   "props": [
+    {
+     "id": "door",
+     "x": 540,
+     "y": 1330,
+     "layer": "back",
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "friend",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 568,
+   "word": "shows",
+   "characters": [
+    {
+     "id": "friend",
+     "x": 780,
+     "flip": true,
+     "pose": "wave",
+     "eyes": "normal",
+     "mouth": "smile",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 613,
+   "word": "without",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 634,
+   "word": "texting",
+   "props": [
+    {
+     "id": "phone",
+     "x": 540,
+     "y": 780,
+     "enter": "pop"
+    },
+    {
+     "id": "nt",
+     "type": "card",
+     "x": 540,
+     "y": 560,
+     "text": "no text",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "frame": 655,
+   "word": "Lights",
+   "props": [
+    {
+     "id": "phone",
+     "exit": "pop"
+    },
+    {
+     "id": "nt",
+     "exit": "pop"
+    },
+    {
+     "id": "dark",
+     "x": 540,
+     "y": 960,
+     "enter": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 664,
+   "word": "Don't",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "wide",
+     "mouth": "closed"
+    },
+    {
+     "id": "friend",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 672,
+   "word": "move.",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 685,
+   "word": "home.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "Not home.",
+     "x": 540,
+     "y": 900,
+     "color": "#FFFFFF",
+     "size": 100,
+     "until": 694
+    }
+   ]
+  },
+  {
+   "frame": 694,
+   "word": "Follow",
+   "note": "CTA",
+   "props": [
+    {
+     "id": "dark",
+     "exit": "fade"
+    },
+    {
+     "id": "door",
+     "exit": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "friend",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "pose": "wave",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 717,
+   "word": "ADHD",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "@the.adhdbrain",
+     "x": 540,
+     "y": 620,
+     "color": "#D7263D",
+     "size": 76,
+     "until": 765
+    }
+   ]
+  },
+  {
+   "frame": 750,
+   "word": "for",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "host",
+     "until": 765
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "word": "Why",
+  "start": 0.11,
+  "end": 0.26
+ },
+ {
+  "word": "do",
+  "start": 0.26,
+  "end": 0.43
+ },
+ {
+  "word": "I",
+  "start": 0.43,
+  "end": 0.51
+ },
+ {
+  "word": "love",
+  "start": 0.51,
+  "end": 0.86
+ },
+ {
+  "word": "talking",
+  "start": 0.86,
+  "end": 1.47
+ },
+ {
+  "word": "to",
+  "start": 1.47,
+  "end": 1.64
+ },
+ {
+  "word": "ADHD",
+  "start": 1.64,
+  "end": 1.99
+ },
+ {
+  "word": "people",
+  "start": 1.99,
+  "end": 2.51
+ },
+ {
+  "word": "more",
+  "start": 2.51,
+  "end": 2.86
+ },
+ {
+  "word": "than",
+  "start": 2.86,
+  "end": 3.21
+ },
+ {
+  "word": "anyone?",
+  "start": 3.21,
+  "end": 3.575
+ },
+ {
+  "word": "Because",
+  "start": 3.575,
+  "end": 4.005
+ },
+ {
+  "word": "with",
+  "start": 4.005,
+  "end": 4.207
+ },
+ {
+  "word": "us,",
+  "start": 4.207,
+  "end": 4.282
+ },
+ {
+  "word": "there's",
+  "start": 4.282,
+  "end": 4.732
+ },
+ {
+  "word": "no",
+  "start": 4.732,
+  "end": 4.902
+ },
+ {
+  "word": "such",
+  "start": 4.902,
+  "end": 5.122
+ },
+ {
+  "word": "thing",
+  "start": 5.122,
+  "end": 5.442
+ },
+ {
+  "word": "as",
+  "start": 5.442,
+  "end": 5.632
+ },
+ {
+  "word": "interrupting.",
+  "start": 5.632,
+  "end": 6.116
+ },
+ {
+  "word": "It's",
+  "start": 6.116,
+  "end": 6.496
+ },
+ {
+  "word": "just",
+  "start": 6.496,
+  "end": 6.746
+ },
+ {
+  "word": "called",
+  "start": 6.746,
+  "end": 7.116
+ },
+ {
+  "word": "conversation.",
+  "start": 7.116,
+  "end": 7.759
+ },
+ {
+  "word": "If",
+  "start": 7.759,
+  "end": 7.879
+ },
+ {
+  "word": "I'm",
+  "start": 7.879,
+  "end": 8.059
+ },
+ {
+  "word": "mid-thought",
+  "start": 8.059,
+  "end": 8.729
+ },
+ {
+  "word": "and",
+  "start": 8.729,
+  "end": 8.909
+ },
+ {
+  "word": "you",
+  "start": 8.909,
+  "end": 9.189
+ },
+ {
+  "word": "have",
+  "start": 9.189,
+  "end": 9.329
+ },
+ {
+  "word": "a",
+  "start": 9.329,
+  "end": 9.389
+ },
+ {
+  "word": "thought",
+  "start": 9.389,
+  "end": 9.899
+ },
+ {
+  "word": "about",
+  "start": 9.899,
+  "end": 10.137
+ },
+ {
+  "word": "my",
+  "start": 10.137,
+  "end": 10.18
+ },
+ {
+  "word": "thought,",
+  "start": 10.18,
+  "end": 10.53
+ },
+ {
+  "word": "you",
+  "start": 10.53,
+  "end": 10.71
+ },
+ {
+  "word": "can",
+  "start": 10.71,
+  "end": 10.89
+ },
+ {
+  "word": "absolutely",
+  "start": 10.89,
+  "end": 11.49
+ },
+ {
+  "word": "cut",
+  "start": 11.49,
+  "end": 11.634
+ },
+ {
+  "word": "in.",
+  "start": 11.634,
+  "end": 11.634
+ },
+ {
+  "word": "And",
+  "start": 11.634,
+  "end": 11.747
+ },
+ {
+  "word": "if",
+  "start": 11.747,
+  "end": 11.867
+ },
+ {
+  "word": "I",
+  "start": 11.867,
+  "end": 11.897
+ },
+ {
+  "word": "have",
+  "start": 11.897,
+  "end": 12.097
+ },
+ {
+  "word": "a",
+  "start": 12.097,
+  "end": 12.147
+ },
+ {
+  "word": "thought",
+  "start": 12.147,
+  "end": 12.507
+ },
+ {
+  "word": "about",
+  "start": 12.507,
+  "end": 12.757
+ },
+ {
+  "word": "your",
+  "start": 12.757,
+  "end": 12.957
+ },
+ {
+  "word": "thought,",
+  "start": 12.957,
+  "end": 13.383
+ },
+ {
+  "word": "in",
+  "start": 13.383,
+  "end": 13.455
+ },
+ {
+  "word": "the",
+  "start": 13.455,
+  "end": 13.505
+ },
+ {
+  "word": "middle",
+  "start": 13.505,
+  "end": 13.815
+ },
+ {
+  "word": "of",
+  "start": 13.815,
+  "end": 13.915
+ },
+ {
+  "word": "your",
+  "start": 13.915,
+  "end": 14.115
+ },
+ {
+  "word": "thought,",
+  "start": 14.115,
+  "end": 14.522
+ },
+ {
+  "word": "I'll",
+  "start": 14.522,
+  "end": 14.629
+ },
+ {
+  "word": "just",
+  "start": 14.629,
+  "end": 14.869
+ },
+ {
+  "word": "say",
+  "start": 14.869,
+  "end": 14.989
+ },
+ {
+  "word": "it.",
+  "start": 14.989,
+  "end": 15.513
+ },
+ {
+  "word": "Then",
+  "start": 15.513,
+  "end": 15.813
+ },
+ {
+  "word": "you",
+  "start": 15.813,
+  "end": 16.023
+ },
+ {
+  "word": "add",
+  "start": 16.023,
+  "end": 16.243
+ },
+ {
+  "word": "to",
+  "start": 16.243,
+  "end": 16.374
+ },
+ {
+  "word": "that.",
+  "start": 16.374,
+  "end": 16.469
+ },
+ {
+  "word": "Then",
+  "start": 16.469,
+  "end": 16.919
+ },
+ {
+  "word": "I",
+  "start": 16.919,
+  "end": 16.999
+ },
+ {
+  "word": "add",
+  "start": 16.999,
+  "end": 17.299
+ },
+ {
+  "word": "to",
+  "start": 17.299,
+  "end": 17.563
+ },
+ {
+  "word": "yours.",
+  "start": 17.563,
+  "end": 17.626
+ },
+ {
+  "word": "We're",
+  "start": 17.626,
+  "end": 17.926
+ },
+ {
+  "word": "three",
+  "start": 17.926,
+  "end": 18.276
+ },
+ {
+  "word": "topics",
+  "start": 18.276,
+  "end": 18.586
+ },
+ {
+  "word": "deep,",
+  "start": 18.586,
+  "end": 18.797
+ },
+ {
+  "word": "nobody",
+  "start": 18.797,
+  "end": 19.127
+ },
+ {
+  "word": "has",
+  "start": 19.127,
+  "end": 19.347
+ },
+ {
+  "word": "finished",
+  "start": 19.347,
+  "end": 19.787
+ },
+ {
+  "word": "a",
+  "start": 19.787,
+  "end": 19.847
+ },
+ {
+  "word": "single",
+  "start": 19.847,
+  "end": 20.207
+ },
+ {
+  "word": "sentence,",
+  "start": 20.207,
+  "end": 20.73
+ },
+ {
+  "word": "and",
+  "start": 20.73,
+  "end": 20.85
+ },
+ {
+  "word": "somehow",
+  "start": 20.85,
+  "end": 21.27
+ },
+ {
+  "word": "we",
+  "start": 21.27,
+  "end": 21.39
+ },
+ {
+  "word": "both",
+  "start": 21.39,
+  "end": 21.68
+ },
+ {
+  "word": "understood",
+  "start": 21.68,
+  "end": 22.33
+ },
+ {
+  "word": "everything.",
+  "start": 22.33,
+  "end": 22.875
+ },
+ {
+  "word": "Other",
+  "start": 22.875,
+  "end": 23.315
+ },
+ {
+  "word": "people",
+  "start": 23.315,
+  "end": 23.765
+ },
+ {
+  "word": "call",
+  "start": 23.765,
+  "end": 24.121
+ },
+ {
+  "word": "that",
+  "start": 24.121,
+  "end": 24.171
+ },
+ {
+  "word": "rude,",
+  "start": 24.171,
+  "end": 24.361
+ },
+ {
+  "word": "not",
+  "start": 24.361,
+  "end": 24.601
+ },
+ {
+  "word": "very",
+  "start": 24.601,
+  "end": 24.901
+ },
+ {
+  "word": "nice.",
+  "start": 24.901,
+  "end": 25.11
+ },
+ {
+  "word": "To",
+  "start": 25.11,
+  "end": 25.25
+ },
+ {
+  "word": "me,",
+  "start": 25.25,
+  "end": 25.657
+ },
+ {
+  "word": "that's",
+  "start": 25.657,
+  "end": 25.907
+ },
+ {
+  "word": "the",
+  "start": 25.907,
+  "end": 26.127
+ },
+ {
+  "word": "best",
+  "start": 26.127,
+  "end": 26.407
+ },
+ {
+  "word": "kind",
+  "start": 26.407,
+  "end": 26.687
+ },
+ {
+  "word": "of",
+  "start": 26.687,
+  "end": 26.817
+ },
+ {
+  "word": "conversation",
+  "start": 26.817,
+  "end": 27.647
+ },
+ {
+  "word": "there",
+  "start": 27.647,
+  "end": 27.754
+ },
+ {
+  "word": "is.",
+  "start": 27.754,
+  "end": 27.754
+ },
+ {
+  "word": "Those",
+  "start": 27.754,
+  "end": 28.141
+ },
+ {
+  "word": "are",
+  "start": 28.141,
+  "end": 28.391
+ },
+ {
+  "word": "my",
+  "start": 28.391,
+  "end": 28.551
+ },
+ {
+  "word": "people.",
+  "start": 28.551,
+  "end": 28.737
+ },
+ {
+  "word": "Send",
+  "start": 28.737,
+  "end": 28.967
+ },
+ {
+  "word": "this",
+  "start": 28.967,
+  "end": 29.197
+ },
+ {
+  "word": "to",
+  "start": 29.197,
+  "end": 29.307
+ },
+ {
+  "word": "the",
+  "start": 29.307,
+  "end": 29.567
+ },
+ {
+  "word": "friend",
+  "start": 29.567,
+  "end": 29.817
+ },
+ {
+  "word": "who",
+  "start": 29.817,
+  "end": 29.987
+ },
+ {
+  "word": "talks",
+  "start": 29.987,
+  "end": 30.277
+ },
+ {
+  "word": "over",
+  "start": 30.277,
+  "end": 30.507
+ },
+ {
+  "word": "you,",
+  "start": 30.507,
+  "end": 30.723
+ },
+ {
+  "word": "and",
+  "start": 30.723,
+  "end": 30.81
+ },
+ {
+  "word": "you",
+  "start": 30.81,
+  "end": 30.87
+ },
+ {
+  "word": "love",
+  "start": 30.87,
+  "end": 31.1
+ },
+ {
+  "word": "it.",
+  "start": 31.1,
+  "end": 31.44
+ }
+]
