@@ -1,0 +1,1349 @@
+{
+  "fps": 30,
+  "durationInFrames": 1055,
+  "audio": "voiceover.tight.wav",
+  "headerCrossfade": 4,
+  "endCard": {
+    "coverFrames": 60,
+    "recordingFrames": 78
+  },
+  "sections": [
+    {
+      "start": 0,
+      "header": "Uncool thing: we {dolphin}",
+      "subtitle": "(ADHD people do this)"
+    },
+    {
+      "start": 99,
+      "header": "Situation: {Pasta} talk"
+    },
+    {
+      "start": 321,
+      "header": "{Your} side",
+      "subtitle": "(what was in that pasta?)"
+    },
+    {
+      "start": 394,
+      "header": "In {my} head",
+      "subtitle": "(the chain)"
+    },
+    {
+      "start": 669,
+      "header": "How it {works}:",
+      "subtitle": "(Dolphining)"
+    },
+    {
+      "start": 805,
+      "header": "Words can't {keep up}"
+    },
+    {
+      "start": 973,
+      "header": "Looks like I wasn't {listening}"
+    },
+    {
+      "start": 1022,
+      "header": "The {uncool} part"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "Uncool",
+      "note": "Hook: host presents the claim",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 18,
+      "word": "thing",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 35,
+      "word": "ADHD",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 48,
+      "word": "people",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 69,
+      "word": "do.",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 80,
+      "word": "We",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 85,
+      "word": "dolphin.",
+      "note": "Dolphin jumps in",
+      "props": [
+        {
+          "id": "dol",
+          "type": "dolphin",
+          "x": 600,
+          "y": 640,
+          "scale": 1.3,
+          "variant": "jump",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "dol",
+          "until": 112
+        }
+      ]
+    },
+    {
+      "frame": 99,
+      "word": "Picture",
+      "note": "Section: friend slides in",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 780,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 112,
+      "word": "this.",
+      "note": "",
+      "props": [
+        {
+          "id": "dol",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "word": "We're",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "mouth": "open",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 124,
+      "word": "talking",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "handOnChin",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 149,
+      "word": "pasta",
+      "note": "Pasta pops in",
+      "props": [
+        {
+          "id": "pasta",
+          "x": 540,
+          "y": 760,
+          "scale": 1.1,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 166,
+      "word": "dinner.",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile",
+          "pose": "neutral"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "pasta",
+          "until": 178
+        }
+      ]
+    },
+    {
+      "frame": 178,
+      "word": "I",
+      "note": "Host goes quiet",
+      "props": [
+        {
+          "id": "pasta",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 186,
+      "word": "quiet,",
+      "note": "silent stare",
+      "speaker": null,
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 204,
+      "word": "still",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 216,
+      "word": "looking",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "pose": "armsCrossed"
+        }
+      ]
+    },
+    {
+      "frame": 231,
+      "word": "right",
+      "note": "",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "friend",
+          "until": 250
+        }
+      ]
+    },
+    {
+      "frame": 241,
+      "word": "you.",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "wide",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 250,
+      "word": "Then",
+      "note": "Host asks",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 261,
+      "word": "Do",
+      "note": "Karaoke question",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "Do you want to do karaoke on Friday?",
+          "side": "right",
+          "until": 321
+        }
+      ]
+    },
+    {
+      "frame": 266,
+      "word": "want",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "side",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 286,
+      "word": "karaoke",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "mouth": "wide",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 309,
+      "word": "Friday",
+      "note": "calendar",
+      "props": [
+        {
+          "id": "cal",
+          "type": "calendar",
+          "x": 540,
+          "y": 560,
+          "scale": 0.8,
+          "text": "Friday",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 321,
+      "word": "Now",
+      "note": "Section: friend confused",
+      "props": [
+        {
+          "id": "cal",
+          "exit": "pop"
+        }
+      ],
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "smile"
+        },
+        {
+          "id": "friend",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 339,
+      "word": "wondering",
+      "note": "",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "friend",
+          "text": "?",
+          "side": "left",
+          "until": 357
+        }
+      ]
+    },
+    {
+      "frame": 357,
+      "word": "what",
+      "note": "",
+      "props": [
+        {
+          "id": "pasta",
+          "x": 540,
+          "y": 760,
+          "scale": 1,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 371,
+      "word": "hell",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "shrug",
+          "eyes": "wide",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 389,
+      "word": "pasta.",
+      "note": "",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "pasta",
+          "until": 400
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 394,
+      "word": "But",
+      "note": "Section: into host's head",
+      "props": [
+        {
+          "id": "pasta",
+          "x": 150,
+          "y": 540,
+          "scale": 0.58,
+          "text": "Pasta"
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "sink"
+        },
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 400,
+      "word": "in",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 410,
+      "word": "head,",
+      "note": "",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "…",
+          "side": "right",
+          "until": 440
+        }
+      ]
+    },
+    {
+      "frame": 420,
+      "word": "pasta",
+      "note": "",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "pasta",
+          "until": 438
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 440,
+      "word": "Italy.",
+      "note": "Italy",
+      "props": [
+        {
+          "id": "italy",
+          "x": 370,
+          "y": 540,
+          "scale": 0.58,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 449,
+      "word": "Italy",
+      "note": "",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "italy",
+          "until": 466
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 468,
+      "word": "Venice.",
+      "note": "Venice",
+      "props": [
+        {
+          "id": "venice",
+          "x": 640,
+          "y": 540,
+          "scale": 0.58,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 483,
+      "word": "Venice",
+      "note": "",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "venice",
+          "until": 498
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 500,
+      "word": "boats.",
+      "note": "label becomes Boats",
+      "props": [
+        {
+          "id": "venice",
+          "text": "Boats"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 512,
+      "word": "Boats",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 536,
+      "word": "Titanic,",
+      "note": "Titanic",
+      "props": [
+        {
+          "id": "ship",
+          "x": 900,
+          "y": 540,
+          "scale": 0.55,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 560,
+      "word": "Celine",
+      "note": "Mic + hearts",
+      "props": [
+        {
+          "id": "mic",
+          "x": 650,
+          "y": 800,
+          "scale": 0.75,
+          "text": "Celine",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "mic",
+          "until": 603
+        }
+      ]
+    },
+    {
+      "frame": 574,
+      "word": "Dion",
+      "note": "",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "mic",
+          "until": 591
+        }
+      ]
+    },
+    {
+      "frame": 591,
+      "word": "singing.",
+      "note": "",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "mic",
+          "until": 603
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 602,
+      "word": "So",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 607,
+      "word": "karaoke",
+      "note": "mic becomes Karaoke",
+      "props": [
+        {
+          "id": "mic",
+          "text": "Karaoke"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 632,
+      "word": "completely",
+      "note": "",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "mic",
+          "until": 651
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 651,
+      "word": "reasonable.",
+      "note": "",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "Reasonable",
+          "x": 770,
+          "y": 1000,
+          "color": "#D7263D",
+          "size": 92,
+          "until": 669
+        }
+      ]
+    },
+    {
+      "frame": 669,
+      "word": "That's",
+      "note": "Section: brain explains",
+      "speaker": "brain",
+      "props": [
+        {
+          "id": "pasta",
+          "exit": "pop"
+        },
+        {
+          "id": "italy",
+          "exit": "pop"
+        },
+        {
+          "id": "venice",
+          "exit": "pop"
+        },
+        {
+          "id": "ship",
+          "exit": "pop"
+        },
+        {
+          "id": "mic",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brain",
+          "x": 780,
+          "flip": true,
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "open",
+          "enter": "float"
+        },
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 682,
+      "word": "dolphin-ing.",
+      "note": "",
+      "props": [
+        {
+          "id": "dol",
+          "type": "dolphin",
+          "x": 540,
+          "y": 640,
+          "scale": 1.2,
+          "variant": "jump",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "dol",
+          "label": "Dolphining",
+          "labelAt": {
+            "x": 540,
+            "y": 500
+          },
+          "until": 695
+        }
+      ]
+    },
+    {
+      "frame": 695,
+      "word": "One",
+      "note": "",
+      "props": [
+        {
+          "id": "dol",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "brain",
+          "text": "!",
+          "side": "left",
+          "until": 712
+        }
+      ]
+    },
+    {
+      "frame": 712,
+      "word": "surfaces,",
+      "note": "surfaces",
+      "props": [
+        {
+          "id": "dol",
+          "type": "dolphin",
+          "x": 300,
+          "y": 560,
+          "scale": 0.9,
+          "variant": "jump",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 733,
+      "word": "dives",
+      "note": "dives",
+      "props": [
+        {
+          "id": "dol",
+          "exit": "sink"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "handOnChin"
+        }
+      ]
+    },
+    {
+      "frame": 748,
+      "word": "pops",
+      "note": "pops up elsewhere",
+      "props": [
+        {
+          "id": "dol",
+          "type": "dolphin",
+          "x": 800,
+          "y": 520,
+          "scale": 0.9,
+          "variant": "jump left",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 760,
+      "word": "somewhere",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 792,
+      "word": "different.",
+      "note": "",
+      "props": [
+        {
+          "id": "dol",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 805,
+      "word": "It",
+      "note": "Section: speed",
+      "props": [
+        {
+          "id": "clk",
+          "type": "clock",
+          "x": 540,
+          "y": 640,
+          "scale": 0.9,
+          "variant": "skip",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "pointing",
+          "eyes": "wide"
+        },
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 810,
+      "word": "happens",
+      "note": "",
+      "characters": [
+        {
+          "id": "brain",
+          "eyes": "normal",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 827,
+      "word": "So",
+      "note": "",
+      "speaker": "brain",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 831,
+      "word": "fast,",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 841,
+      "word": "and",
+      "note": "",
+      "props": [
+        {
+          "id": "clk",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "neutral",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 848,
+      "word": "I",
+      "note": "",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 868,
+      "word": "clearly,",
+      "note": "see it clearly",
+      "props": [
+        {
+          "id": "mag",
+          "type": "magnifier",
+          "x": 540,
+          "y": 640,
+          "text": "clear",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "mag",
+          "until": 883
+        }
+      ]
+    },
+    {
+      "frame": 884,
+      "word": "words",
+      "note": "words stuck",
+      "props": [
+        {
+          "id": "mag",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "side",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "…uh… karaoke?",
+          "side": "right",
+          "until": 913
+        }
+      ]
+    },
+    {
+      "frame": 913,
+      "word": "keep",
+      "note": "",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary"
+        },
+        {
+          "id": "brain",
+          "pose": "shrug",
+          "eyes": "side",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 940
+        }
+      ]
+    },
+    {
+      "frame": 937,
+      "word": "blurt",
+      "note": "Blurt out the last stop",
+      "props": [
+        {
+          "id": "route",
+          "x": 540,
+          "y": 560,
+          "text": "Pasta;Titanic;Karaoke",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 963,
+      "word": "last",
+      "note": "",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "route",
+          "label": "last stop",
+          "labelAt": {
+            "x": 540,
+            "y": 340
+          },
+          "until": 973
+        }
+      ]
+    },
+    {
+      "frame": 973,
+      "word": "And",
+      "note": "Section: friend unimpressed",
+      "speaker": "host",
+      "props": [
+        {
+          "id": "route",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "brain",
+          "exit": "sink"
+        },
+        {
+          "id": "friend",
+          "x": 780,
+          "flip": true,
+          "pose": "armsCrossed",
+          "eyes": "side",
+          "mouth": "frown",
+          "enter": "right"
+        },
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "normal",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 983,
+      "word": "like",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "shrug"
+        }
+      ]
+    },
+    {
+      "frame": 991,
+      "word": "wasn't",
+      "note": "",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "friend",
+          "text": "?",
+          "side": "left",
+          "until": 1002
+        }
+      ]
+    },
+    {
+      "frame": 1002,
+      "word": "listening.",
+      "note": "",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "angry",
+          "mouth": "frown",
+          "pose": "armsCrossed"
+        },
+        {
+          "id": "host",
+          "eyes": "teary"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "Not listening?",
+          "x": 540,
+          "y": 740,
+          "color": "#D7263D",
+          "size": 86,
+          "until": 1022
+        }
+      ]
+    },
+    {
+      "frame": 1022,
+      "word": "That's",
+      "note": "Section: owning it",
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "sink"
+        },
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 1036,
+      "word": "uncool",
+      "note": "",
+      "props": [
+        {
+          "id": "dol",
+          "type": "dolphin",
+          "x": 540,
+          "y": 760,
+          "scale": 1.1,
+          "variant": "jump",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "wave",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 1042,
+      "word": "part.",
+      "note": "",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "dol",
+          "until": 1055
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts"
+        }
+      ]
+    }
+  ]
+}

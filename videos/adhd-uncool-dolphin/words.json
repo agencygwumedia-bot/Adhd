@@ -1,0 +1,597 @@
+[
+ {
+  "word": "Uncool",
+  "start": 0.05,
+  "end": 0.67
+ },
+ {
+  "word": "thing",
+  "start": 0.67,
+  "end": 1.22
+ },
+ {
+  "word": "ADHD",
+  "start": 1.22,
+  "end": 1.68
+ },
+ {
+  "word": "people",
+  "start": 1.68,
+  "end": 2.35
+ },
+ {
+  "word": "do.",
+  "start": 2.35,
+  "end": 2.721
+ },
+ {
+  "word": "We",
+  "start": 2.721,
+  "end": 2.891
+ },
+ {
+  "word": "dolphin.",
+  "start": 2.891,
+  "end": 3.381
+ },
+ {
+  "word": "Picture",
+  "start": 3.381,
+  "end": 3.801
+ },
+ {
+  "word": "this.",
+  "start": 3.801,
+  "end": 4.083
+ },
+ {
+  "word": "We're",
+  "start": 4.083,
+  "end": 4.191
+ },
+ {
+  "word": "talking",
+  "start": 4.191,
+  "end": 4.581
+ },
+ {
+  "word": "about",
+  "start": 4.581,
+  "end": 4.891
+ },
+ {
+  "word": "the",
+  "start": 4.891,
+  "end": 5.031
+ },
+ {
+  "word": "pasta",
+  "start": 5.031,
+  "end": 5.321
+ },
+ {
+  "word": "from",
+  "start": 5.321,
+  "end": 5.591
+ },
+ {
+  "word": "dinner.",
+  "start": 5.591,
+  "end": 6.007
+ },
+ {
+  "word": "I",
+  "start": 6.007,
+  "end": 6.087
+ },
+ {
+  "word": "go",
+  "start": 6.087,
+  "end": 6.257
+ },
+ {
+  "word": "quiet,",
+  "start": 6.257,
+  "end": 6.88
+ },
+ {
+  "word": "still",
+  "start": 6.88,
+  "end": 7.27
+ },
+ {
+  "word": "looking",
+  "start": 7.27,
+  "end": 7.78
+ },
+ {
+  "word": "right",
+  "start": 7.78,
+  "end": 8.028
+ },
+ {
+  "word": "at",
+  "start": 8.028,
+  "end": 8.088
+ },
+ {
+  "word": "you.",
+  "start": 8.088,
+  "end": 8.408
+ },
+ {
+  "word": "Then",
+  "start": 8.408,
+  "end": 8.763
+ },
+ {
+  "word": "I",
+  "start": 8.763,
+  "end": 8.763
+ },
+ {
+  "word": "ask,",
+  "start": 8.763,
+  "end": 8.763
+ },
+ {
+  "word": "\"Do",
+  "start": 8.763,
+  "end": 8.831
+ },
+ {
+  "word": "you",
+  "start": 8.831,
+  "end": 8.921
+ },
+ {
+  "word": "want",
+  "start": 8.921,
+  "end": 9.271
+ },
+ {
+  "word": "to",
+  "start": 9.271,
+  "end": 9.441
+ },
+ {
+  "word": "do",
+  "start": 9.441,
+  "end": 9.611
+ },
+ {
+  "word": "karaoke",
+  "start": 9.611,
+  "end": 10.301
+ },
+ {
+  "word": "on",
+  "start": 10.301,
+  "end": 10.381
+ },
+ {
+  "word": "Friday?\"",
+  "start": 10.381,
+  "end": 10.777
+ },
+ {
+  "word": "Now",
+  "start": 10.777,
+  "end": 10.977
+ },
+ {
+  "word": "you're",
+  "start": 10.977,
+  "end": 11.377
+ },
+ {
+  "word": "wondering",
+  "start": 11.377,
+  "end": 11.977
+ },
+ {
+  "word": "what",
+  "start": 11.977,
+  "end": 12.237
+ },
+ {
+  "word": "the",
+  "start": 12.237,
+  "end": 12.437
+ },
+ {
+  "word": "hell",
+  "start": 12.437,
+  "end": 12.697
+ },
+ {
+  "word": "was",
+  "start": 12.697,
+  "end": 12.907
+ },
+ {
+  "word": "in",
+  "start": 12.907,
+  "end": 13.027
+ },
+ {
+  "word": "that",
+  "start": 13.027,
+  "end": 13.037
+ },
+ {
+  "word": "pasta.",
+  "start": 13.037,
+  "end": 13.193
+ },
+ {
+  "word": "But",
+  "start": 13.193,
+  "end": 13.403
+ },
+ {
+  "word": "in",
+  "start": 13.403,
+  "end": 13.653
+ },
+ {
+  "word": "my",
+  "start": 13.653,
+  "end": 13.743
+ },
+ {
+  "word": "head,",
+  "start": 13.743,
+  "end": 14.051
+ },
+ {
+  "word": "pasta",
+  "start": 14.051,
+  "end": 14.461
+ },
+ {
+  "word": "was",
+  "start": 14.461,
+  "end": 14.721
+ },
+ {
+  "word": "Italy.",
+  "start": 14.721,
+  "end": 15.033
+ },
+ {
+  "word": "Italy",
+  "start": 15.033,
+  "end": 15.433
+ },
+ {
+  "word": "was",
+  "start": 15.433,
+  "end": 15.673
+ },
+ {
+  "word": "Venice.",
+  "start": 15.673,
+  "end": 16.172
+ },
+ {
+  "word": "Venice",
+  "start": 16.172,
+  "end": 16.492
+ },
+ {
+  "word": "was",
+  "start": 16.492,
+  "end": 16.732
+ },
+ {
+  "word": "boats.",
+  "start": 16.732,
+  "end": 17.125
+ },
+ {
+  "word": "Boats",
+  "start": 17.125,
+  "end": 17.405
+ },
+ {
+  "word": "were",
+  "start": 17.405,
+  "end": 17.685
+ },
+ {
+  "word": "the",
+  "start": 17.685,
+  "end": 17.925
+ },
+ {
+  "word": "Titanic,",
+  "start": 17.925,
+  "end": 18.502
+ },
+ {
+  "word": "and",
+  "start": 18.502,
+  "end": 18.722
+ },
+ {
+  "word": "Celine",
+  "start": 18.722,
+  "end": 19.202
+ },
+ {
+  "word": "Dion",
+  "start": 19.202,
+  "end": 19.522
+ },
+ {
+  "word": "was",
+  "start": 19.522,
+  "end": 19.762
+ },
+ {
+  "word": "singing.",
+  "start": 19.762,
+  "end": 20.149
+ },
+ {
+  "word": "So",
+  "start": 20.149,
+  "end": 20.309
+ },
+ {
+  "word": "karaoke",
+  "start": 20.309,
+  "end": 20.779
+ },
+ {
+  "word": "felt",
+  "start": 20.779,
+  "end": 21.129
+ },
+ {
+  "word": "completely",
+  "start": 21.129,
+  "end": 21.769
+ },
+ {
+  "word": "reasonable.",
+  "start": 21.769,
+  "end": 22.35
+ },
+ {
+  "word": "That's",
+  "start": 22.35,
+  "end": 22.81
+ },
+ {
+  "word": "dolphin-ing.",
+  "start": 22.81,
+  "end": 23.227
+ },
+ {
+  "word": "One",
+  "start": 23.227,
+  "end": 23.407
+ },
+ {
+  "word": "thought",
+  "start": 23.407,
+  "end": 23.807
+ },
+ {
+  "word": "surfaces,",
+  "start": 23.807,
+  "end": 24.487
+ },
+ {
+  "word": "dives",
+  "start": 24.487,
+  "end": 24.757
+ },
+ {
+  "word": "and",
+  "start": 24.757,
+  "end": 24.987
+ },
+ {
+  "word": "pops",
+  "start": 24.987,
+  "end": 25.297
+ },
+ {
+  "word": "up",
+  "start": 25.297,
+  "end": 25.387
+ },
+ {
+  "word": "somewhere",
+  "start": 25.387,
+  "end": 26.027
+ },
+ {
+  "word": "totally",
+  "start": 26.027,
+  "end": 26.477
+ },
+ {
+  "word": "different.",
+  "start": 26.477,
+  "end": 26.905
+ },
+ {
+  "word": "It",
+  "start": 26.905,
+  "end": 27.065
+ },
+ {
+  "word": "happens",
+  "start": 27.065,
+  "end": 27.625
+ },
+ {
+  "word": "so",
+  "start": 27.625,
+  "end": 27.775
+ },
+ {
+  "word": "fast,",
+  "start": 27.775,
+  "end": 28.115
+ },
+ {
+  "word": "and",
+  "start": 28.115,
+  "end": 28.345
+ },
+ {
+  "word": "I",
+  "start": 28.345,
+  "end": 28.425
+ },
+ {
+  "word": "see",
+  "start": 28.425,
+  "end": 28.665
+ },
+ {
+  "word": "it",
+  "start": 28.665,
+  "end": 28.915
+ },
+ {
+  "word": "so",
+  "start": 28.915,
+  "end": 28.985
+ },
+ {
+  "word": "clearly,",
+  "start": 28.985,
+  "end": 29.425
+ },
+ {
+  "word": "that",
+  "start": 29.425,
+  "end": 29.485
+ },
+ {
+  "word": "my",
+  "start": 29.485,
+  "end": 29.525
+ },
+ {
+  "word": "words",
+  "start": 29.525,
+  "end": 30.035
+ },
+ {
+  "word": "can't",
+  "start": 30.035,
+  "end": 30.515
+ },
+ {
+  "word": "keep",
+  "start": 30.515,
+  "end": 30.608
+ },
+ {
+  "word": "up.",
+  "start": 30.608,
+  "end": 30.741
+ },
+ {
+  "word": "So",
+  "start": 30.741,
+  "end": 30.901
+ },
+ {
+  "word": "I",
+  "start": 30.901,
+  "end": 30.981
+ },
+ {
+  "word": "just",
+  "start": 30.981,
+  "end": 31.301
+ },
+ {
+  "word": "blurt",
+  "start": 31.301,
+  "end": 31.701
+ },
+ {
+  "word": "out",
+  "start": 31.701,
+  "end": 31.941
+ },
+ {
+  "word": "the",
+  "start": 31.941,
+  "end": 32.181
+ },
+ {
+  "word": "last",
+  "start": 32.181,
+  "end": 32.363
+ },
+ {
+  "word": "stop.",
+  "start": 32.363,
+  "end": 32.5
+ },
+ {
+  "word": "And",
+  "start": 32.5,
+  "end": 32.52
+ },
+ {
+  "word": "it",
+  "start": 32.52,
+  "end": 32.54
+ },
+ {
+  "word": "looks",
+  "start": 32.54,
+  "end": 32.84
+ },
+ {
+  "word": "like",
+  "start": 32.84,
+  "end": 33.05
+ },
+ {
+  "word": "I",
+  "start": 33.05,
+  "end": 33.1
+ },
+ {
+  "word": "wasn't",
+  "start": 33.1,
+  "end": 33.46
+ },
+ {
+  "word": "listening.",
+  "start": 33.46,
+  "end": 34.125
+ },
+ {
+  "word": "That's",
+  "start": 34.125,
+  "end": 34.365
+ },
+ {
+  "word": "the",
+  "start": 34.365,
+  "end": 34.585
+ },
+ {
+  "word": "uncool",
+  "start": 34.585,
+  "end": 34.795
+ },
+ {
+  "word": "part.",
+  "start": 34.795,
+  "end": 35.045
+ }
+]
