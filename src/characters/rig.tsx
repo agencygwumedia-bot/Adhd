@@ -169,6 +169,8 @@ export type Look = {
   /** Head drawn centred at (250,190); receives the skin colour. */
   head: (skin: string) => React.ReactNode;
   hair: React.ReactNode;
+  /** Drawn over the legs, under the torso (skirt / dress hem). */
+  skirt?: React.ReactNode;
   /** Torso details drawn over the torso (pocket, collar, hood…). */
   torsoDetails?: React.ReactNode;
   /** Drawn between torso and head (hood/collar around neck). */
@@ -234,6 +236,8 @@ export const Rig: React.FC<CharacterProps & { look: Look }> = ({
           {/* legs stay on the ground */}
           <Leg hip={legs.l[0]} ankle={legs.l[1]} side={-1} pants={look.pants} sock={look.socks[0]} shoe={look.shoe} />
           <Leg hip={legs.r[0]} ankle={legs.r[1]} side={1} pants={look.pants} sock={look.socks[1]} shoe={look.shoe} />
+
+          {look.skirt}
 
           <g transform={`translate(0 ${dy})`}>
             {p.l.back ? <Arm arm={p.l} sleeve={look.top} skin={look.skin} /> : null}

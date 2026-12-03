@@ -1,0 +1,1019 @@
+{
+ "fps": 30,
+ "durationInFrames": 792,
+ "audio": "voiceover.tight.wav",
+ "headerCrossfade": 4,
+ "sections": [
+  {
+   "start": 0,
+   "header": "{Smarter} and dumber"
+  },
+  {
+   "start": 101,
+   "header": "Only {two} settings",
+   "subtitle": "(Nobody can estimate them)"
+  },
+  {
+   "start": 207,
+   "header": "Setting 1: {Genius}"
+  },
+  {
+   "start": 428,
+   "header": "Setting 2: {Offline}"
+  },
+  {
+   "start": 483,
+   "header": "Same {person}",
+   "subtitle": "(same brain, both days)"
+  },
+  {
+   "start": 606,
+   "header": "High {risk}, high reward"
+  },
+  {
+   "start": 648,
+   "header": "Some days: {genius}"
+  },
+  {
+   "start": 716,
+   "header": "Other days: {chaos}"
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "People",
+   "note": "Hook: open tight, pull back",
+   "speaker": "host",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1150
+    },
+    "scale": 1.25,
+    "to": {
+     "x": 540,
+     "y": 1150
+    },
+    "frames": 1
+   },
+   "characters": [
+    {
+     "id": "host",
+     "x": 540,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 13,
+   "word": "with",
+   "camera": {
+    "reset": true,
+    "frames": 40
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 22,
+   "word": "ADHD",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ],
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "host",
+     "label": "ADHD",
+     "until": 47
+    }
+   ]
+  },
+  {
+   "frame": 47,
+   "word": "smarter",
+   "note": "Smarter",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "bulb",
+     "x": 850,
+     "y": 520,
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "bulb",
+     "until": 69
+    }
+   ]
+  },
+  {
+   "frame": 69,
+   "word": "dumber",
+   "note": "Dumber",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ],
+   "props": [
+    {
+     "id": "bulb",
+     "exit": "fade"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "host",
+     "text": "?",
+     "side": "right",
+     "until": 101
+    }
+   ]
+  },
+  {
+   "frame": 91,
+   "word": "they",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 101,
+   "word": "Nobody",
+   "note": "Nobody can estimate them",
+   "characters": [
+    {
+     "id": "host",
+     "x": 300,
+     "slide": true,
+     "slideFrames": 14,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "partner",
+     "x": 810,
+     "flip": true,
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 122,
+   "word": "estimate",
+   "characters": [
+    {
+     "id": "partner",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ],
+   "props": [
+    {
+     "id": "guess",
+     "type": "magnifier",
+     "x": 540,
+     "y": 520,
+     "text": "guess?",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 138,
+   "word": "them,",
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "shrug",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ],
+   "props": [
+    {
+     "id": "guess",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 150,
+   "word": "because",
+   "camera": {
+    "focus": {
+     "x": 300,
+     "y": 1060
+    },
+    "scale": 1.4,
+    "frames": 12
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 170,
+   "word": "brain",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 188
+    }
+   ]
+  },
+  {
+   "frame": 188,
+   "word": "on",
+   "camera": {
+    "reset": true,
+    "frames": 8
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 197,
+   "word": "settings.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "2 SETTINGS",
+     "x": 540,
+     "y": 640,
+     "until": 207
+    }
+   ]
+  },
+  {
+   "frame": 207,
+   "word": "One",
+   "note": "Setting 1: genius",
+   "characters": [
+    {
+     "id": "partner",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "x": 540,
+     "slide": true,
+     "slideFrames": 12,
+     "pose": "slumped",
+     "eyes": "closed",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 225,
+   "word": "wake",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 236,
+   "word": "up",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 800,
+     "y": 560,
+     "scale": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "bolt",
+     "until": 277
+    }
+   ]
+  },
+  {
+   "frame": 251,
+   "word": "make",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 266,
+   "word": "decision.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "armsCrossed",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "NO MISTAKES",
+     "x": 540,
+     "y": 800,
+     "color": "#2E8B57",
+     "until": 277
+    }
+   ]
+  },
+  {
+   "frame": 277,
+   "word": "Everything",
+   "props": [
+    {
+     "id": "bolt",
+     "exit": "fade"
+    },
+    {
+     "id": "target",
+     "x": 800,
+     "y": 560,
+     "text": "PRECISE",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 315,
+   "word": "effortless,",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "armsCrossed",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 341
+    }
+   ]
+  },
+  {
+   "frame": 341,
+   "word": "and",
+   "props": [
+    {
+     "id": "target",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 371,
+   "word": "advice",
+   "props": [
+    {
+     "id": "lifenote",
+     "type": "note",
+     "x": 820,
+     "y": 520,
+     "rotate": 4,
+     "text": "Life advice",
+     "enter": "drop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 400,
+   "word": "figured",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "wide"
+    }
+   ],
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1100
+    },
+    "scale": 1.2,
+    "frames": 8
+   },
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "I figured it out!",
+     "side": "left",
+     "until": 428
+    }
+   ]
+  },
+  {
+   "frame": 421,
+   "word": "universe.",
+   "camera": {
+    "reset": true,
+    "frames": 8
+   },
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 428
+    }
+   ]
+  },
+  {
+   "frame": 428,
+   "word": "The",
+   "note": "Setting 2: offline",
+   "props": [
+    {
+     "id": "lifenote",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "closed",
+     "mouth": "frown"
+    }
+   ]
+  },
+  {
+   "frame": 441,
+   "word": "day,",
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "host",
+     "until": 483
+    }
+   ]
+  },
+  {
+   "frame": 455,
+   "word": "forget",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ],
+   "props": [
+    {
+     "id": "battery",
+     "x": 290,
+     "y": 580,
+     "text": "3%",
+     "enter": "float"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "host",
+     "text": "?",
+     "side": "right",
+     "until": 478
+    }
+   ]
+  },
+  {
+   "frame": 470,
+   "word": "how",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "spiral"
+    }
+   ]
+  },
+  {
+   "frame": 478,
+   "word": "function.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "ERROR",
+     "x": 540,
+     "y": 700,
+     "color": "#D7263D",
+     "until": 483
+    }
+   ]
+  },
+  {
+   "frame": 483,
+   "word": "These",
+   "note": "Same person",
+   "props": [
+    {
+     "id": "battery",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 498,
+   "word": "same",
+   "fx": [
+    {
+     "type": "GhostTwin",
+     "target": "host",
+     "color": "red",
+     "dx": -150,
+     "dy": -10,
+     "until": 514
+    },
+    {
+     "type": "GhostTwin",
+     "target": "host",
+     "color": "blue",
+     "dx": 150,
+     "dy": -10,
+     "until": 514
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 518,
+   "word": "spend",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "walk",
+     "eyes": "side",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 526,
+   "word": "30",
+   "props": [
+    {
+     "id": "clock",
+     "x": 820,
+     "y": 520,
+     "scale": 0.8,
+     "variant": "skip",
+     "enter": "float"
+    }
+   ]
+  },
+  {
+   "frame": 546,
+   "word": "searching",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "find",
+     "type": "magnifier",
+     "x": 250,
+     "y": 520,
+     "text": "phone?",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 567,
+   "word": "house",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "walk",
+     "eyes": "side"
+    }
+   ]
+  },
+  {
+   "frame": 577,
+   "word": "their",
+   "props": [
+    {
+     "id": "clock",
+     "exit": "fade"
+    },
+    {
+     "id": "find",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "holdPhone",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 592,
+   "word": "while",
+   "fx": [
+    {
+     "type": "DashedLabel",
+     "target": "host",
+     "part": "body",
+     "label": "it's in your hand",
+     "labelAt": {
+      "x": 540,
+      "y": 760
+     },
+     "until": 606
+    }
+   ]
+  },
+  {
+   "frame": 600,
+   "word": "holding",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    }
+   ]
+  },
+  {
+   "frame": 606,
+   "word": "High",
+   "note": "High risk, high reward",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "angry",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "HIGH RISK",
+     "x": 540,
+     "y": 640,
+     "color": "#D7263D",
+     "until": 620
+    }
+   ]
+  },
+  {
+   "frame": 629,
+   "word": "high",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "wide",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 637,
+   "word": "reward.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "HIGH REWARD",
+     "x": 540,
+     "y": 640,
+     "color": "#2E8B57",
+     "until": 648
+    },
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 648
+    }
+   ]
+  },
+  {
+   "frame": 648,
+   "word": "Some",
+   "note": "Some days: solves the room",
+   "characters": [
+    {
+     "id": "host",
+     "x": 320,
+     "slide": true,
+     "slideFrames": 14,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "partner",
+     "x": 810,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 668,
+   "word": "solve",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide"
+    }
+   ],
+   "props": [
+    {
+     "id": "problem",
+     "type": "card",
+     "x": 540,
+     "y": 470,
+     "rotate": -3,
+     "text": "Biggest problem",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 678,
+   "word": "biggest",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "SOLVED",
+     "x": 540,
+     "y": 700,
+     "color": "#2E8B57",
+     "until": 692
+    }
+   ]
+  },
+  {
+   "frame": 701,
+   "word": "in",
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "partner",
+     "until": 716
+    }
+   ]
+  },
+  {
+   "frame": 716,
+   "word": "Other",
+   "note": "Other days: emergency exits",
+   "props": [
+    {
+     "id": "problem",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    },
+    {
+     "id": "partner",
+     "pose": "handsOnHead",
+     "eyes": "wide",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 732,
+   "word": "they're",
+   "props": [
+    {
+     "id": "siren",
+     "x": 540,
+     "y": 520,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "siren",
+     "until": 792
+    }
+   ]
+  },
+  {
+   "frame": 745,
+   "word": "the",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile",
+     "x": 440,
+     "slide": true,
+     "slideFrames": 12
+    }
+   ]
+  },
+  {
+   "frame": 762,
+   "word": "emergency",
+   "props": [
+    {
+     "id": "exitL",
+     "type": "door",
+     "x": 90,
+     "y": 1520,
+     "text": "EXIT",
+     "layer": "back",
+     "enter": "pop",
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "frame": 776,
+   "word": "exits.",
+   "props": [
+    {
+     "id": "exitR",
+     "type": "door",
+     "x": 990,
+     "y": 1520,
+     "text": "EXIT",
+     "layer": "back",
+     "enter": "pop",
+     "scale": 0.8
+    }
+   ],
+   "characters": [
+    {
+     "id": "partner",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "wobbly",
+     "x": 790,
+     "slide": true,
+     "slideFrames": 10
+    }
+   ]
+  }
+ ]
+}

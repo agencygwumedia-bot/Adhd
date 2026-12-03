@@ -1,0 +1,507 @@
+[
+ {
+  "word": "People",
+  "start": 0.14,
+  "end": 0.44
+ },
+ {
+  "word": "with",
+  "start": 0.44,
+  "end": 0.74
+ },
+ {
+  "word": "ADHD",
+  "start": 0.74,
+  "end": 1.05
+ },
+ {
+  "word": "are",
+  "start": 1.05,
+  "end": 1.26
+ },
+ {
+  "word": "both",
+  "start": 1.26,
+  "end": 1.56
+ },
+ {
+  "word": "smarter",
+  "start": 1.56,
+  "end": 2.08
+ },
+ {
+  "word": "and",
+  "start": 2.08,
+  "end": 2.3
+ },
+ {
+  "word": "dumber",
+  "start": 2.3,
+  "end": 2.74
+ },
+ {
+  "word": "than",
+  "start": 2.74,
+  "end": 3.04
+ },
+ {
+  "word": "they",
+  "start": 3.04,
+  "end": 3.363
+ },
+ {
+  "word": "look.",
+  "start": 3.363,
+  "end": 3.363
+ },
+ {
+  "word": "Nobody",
+  "start": 3.363,
+  "end": 3.682
+ },
+ {
+  "word": "can",
+  "start": 3.682,
+  "end": 3.852
+ },
+ {
+  "word": "ever",
+  "start": 3.852,
+  "end": 4.072
+ },
+ {
+  "word": "estimate",
+  "start": 4.072,
+  "end": 4.602
+ },
+ {
+  "word": "them,",
+  "start": 4.602,
+  "end": 4.992
+ },
+ {
+  "word": "because",
+  "start": 4.992,
+  "end": 5.342
+ },
+ {
+  "word": "their",
+  "start": 5.342,
+  "end": 5.672
+ },
+ {
+  "word": "brain",
+  "start": 5.672,
+  "end": 6.002
+ },
+ {
+  "word": "runs",
+  "start": 6.002,
+  "end": 6.262
+ },
+ {
+  "word": "on",
+  "start": 6.262,
+  "end": 6.392
+ },
+ {
+  "word": "two",
+  "start": 6.392,
+  "end": 6.562
+ },
+ {
+  "word": "settings.",
+  "start": 6.562,
+  "end": 6.9
+ },
+ {
+  "word": "One",
+  "start": 6.9,
+  "end": 7.067
+ },
+ {
+  "word": "day",
+  "start": 7.067,
+  "end": 7.257
+ },
+ {
+  "word": "they",
+  "start": 7.257,
+  "end": 7.507
+ },
+ {
+  "word": "wake",
+  "start": 7.507,
+  "end": 7.877
+ },
+ {
+  "word": "up",
+  "start": 7.877,
+  "end": 7.877
+ },
+ {
+  "word": "and",
+  "start": 7.877,
+  "end": 8.067
+ },
+ {
+  "word": "can't",
+  "start": 8.067,
+  "end": 8.377
+ },
+ {
+  "word": "make",
+  "start": 8.377,
+  "end": 8.627
+ },
+ {
+  "word": "a",
+  "start": 8.627,
+  "end": 8.697
+ },
+ {
+  "word": "wrong",
+  "start": 8.697,
+  "end": 8.997
+ },
+ {
+  "word": "decision.",
+  "start": 8.997,
+  "end": 9.233
+ },
+ {
+  "word": "Everything",
+  "start": 9.233,
+  "end": 9.923
+ },
+ {
+  "word": "is",
+  "start": 9.923,
+  "end": 9.963
+ },
+ {
+  "word": "precise",
+  "start": 9.963,
+  "end": 10.403
+ },
+ {
+  "word": "and",
+  "start": 10.403,
+  "end": 10.573
+ },
+ {
+  "word": "effortless,",
+  "start": 10.573,
+  "end": 11.375
+ },
+ {
+  "word": "and",
+  "start": 11.375,
+  "end": 11.375
+ },
+ {
+  "word": "they",
+  "start": 11.375,
+  "end": 11.585
+ },
+ {
+  "word": "start",
+  "start": 11.585,
+  "end": 11.845
+ },
+ {
+  "word": "giving",
+  "start": 11.845,
+  "end": 12.165
+ },
+ {
+  "word": "life",
+  "start": 12.165,
+  "end": 12.375
+ },
+ {
+  "word": "advice",
+  "start": 12.375,
+  "end": 12.805
+ },
+ {
+  "word": "like",
+  "start": 12.805,
+  "end": 12.935
+ },
+ {
+  "word": "they've",
+  "start": 12.935,
+  "end": 13.325
+ },
+ {
+  "word": "figured",
+  "start": 13.325,
+  "end": 13.705
+ },
+ {
+  "word": "out",
+  "start": 13.705,
+  "end": 13.875
+ },
+ {
+  "word": "the",
+  "start": 13.875,
+  "end": 14.025
+ },
+ {
+  "word": "universe.",
+  "start": 14.025,
+  "end": 14.265
+ },
+ {
+  "word": "The",
+  "start": 14.265,
+  "end": 14.409
+ },
+ {
+  "word": "next",
+  "start": 14.409,
+  "end": 14.699
+ },
+ {
+  "word": "day,",
+  "start": 14.699,
+  "end": 15.021
+ },
+ {
+  "word": "they",
+  "start": 15.021,
+  "end": 15.171
+ },
+ {
+  "word": "forget",
+  "start": 15.171,
+  "end": 15.661
+ },
+ {
+  "word": "how",
+  "start": 15.661,
+  "end": 15.791
+ },
+ {
+  "word": "to",
+  "start": 15.791,
+  "end": 15.921
+ },
+ {
+  "word": "function.",
+  "start": 15.921,
+  "end": 16.106
+ },
+ {
+  "word": "These",
+  "start": 16.106,
+  "end": 16.297
+ },
+ {
+  "word": "are",
+  "start": 16.297,
+  "end": 16.477
+ },
+ {
+  "word": "the",
+  "start": 16.477,
+  "end": 16.597
+ },
+ {
+  "word": "same",
+  "start": 16.597,
+  "end": 16.807
+ },
+ {
+  "word": "people",
+  "start": 16.807,
+  "end": 17.117
+ },
+ {
+  "word": "who",
+  "start": 17.117,
+  "end": 17.267
+ },
+ {
+  "word": "spend",
+  "start": 17.267,
+  "end": 17.527
+ },
+ {
+  "word": "30",
+  "start": 17.527,
+  "end": 17.837
+ },
+ {
+  "word": "minutes",
+  "start": 17.837,
+  "end": 18.197
+ },
+ {
+  "word": "searching",
+  "start": 18.197,
+  "end": 18.667
+ },
+ {
+  "word": "the",
+  "start": 18.667,
+  "end": 18.887
+ },
+ {
+  "word": "house",
+  "start": 18.887,
+  "end": 19.077
+ },
+ {
+  "word": "for",
+  "start": 19.077,
+  "end": 19.227
+ },
+ {
+  "word": "their",
+  "start": 19.227,
+  "end": 19.547
+ },
+ {
+  "word": "phone",
+  "start": 19.547,
+  "end": 19.747
+ },
+ {
+  "word": "while",
+  "start": 19.747,
+  "end": 19.987
+ },
+ {
+  "word": "holding",
+  "start": 19.987,
+  "end": 20.188
+ },
+ {
+  "word": "it.",
+  "start": 20.188,
+  "end": 20.188
+ },
+ {
+  "word": "High",
+  "start": 20.188,
+  "end": 20.501
+ },
+ {
+  "word": "risk,",
+  "start": 20.501,
+  "end": 20.957
+ },
+ {
+  "word": "high",
+  "start": 20.957,
+  "end": 21.237
+ },
+ {
+  "word": "reward.",
+  "start": 21.237,
+  "end": 21.601
+ },
+ {
+  "word": "Some",
+  "start": 21.601,
+  "end": 21.784
+ },
+ {
+  "word": "days,",
+  "start": 21.784,
+  "end": 22.124
+ },
+ {
+  "word": "they",
+  "start": 22.124,
+  "end": 22.273
+ },
+ {
+  "word": "solve",
+  "start": 22.273,
+  "end": 22.443
+ },
+ {
+  "word": "the",
+  "start": 22.443,
+  "end": 22.603
+ },
+ {
+  "word": "biggest",
+  "start": 22.603,
+  "end": 23.003
+ },
+ {
+  "word": "problem",
+  "start": 23.003,
+  "end": 23.383
+ },
+ {
+  "word": "in",
+  "start": 23.383,
+  "end": 23.493
+ },
+ {
+  "word": "the",
+  "start": 23.493,
+  "end": 23.653
+ },
+ {
+  "word": "room.",
+  "start": 23.653,
+  "end": 23.794
+ },
+ {
+  "word": "Other",
+  "start": 23.872,
+  "end": 24.042
+ },
+ {
+  "word": "days,",
+  "start": 24.042,
+  "end": 24.414
+ },
+ {
+  "word": "they're",
+  "start": 24.414,
+  "end": 24.453
+ },
+ {
+  "word": "the",
+  "start": 24.453,
+  "end": 24.513
+ },
+ {
+  "word": "reason",
+  "start": 24.513,
+  "end": 24.823
+ },
+ {
+  "word": "the",
+  "start": 24.823,
+  "end": 24.973
+ },
+ {
+  "word": "room",
+  "start": 24.973,
+  "end": 25.233
+ },
+ {
+  "word": "has",
+  "start": 25.233,
+  "end": 25.393
+ },
+ {
+  "word": "emergency",
+  "start": 25.393,
+  "end": 25.883
+ },
+ {
+  "word": "exits.",
+  "start": 25.883,
+  "end": 26.333
+ }
+]
