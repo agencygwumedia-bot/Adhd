@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { CharacterSheet, SHEET_H, SHEET_W } from "./compositions/CharacterSheet";
 import { Lineup } from "./compositions/Lineup";
+import { HostAvatar } from "./compositions/HostAvatar";
 import { BeatsVideo, BeatsVideoProps } from "./beats/BeatsVideo";
 import type { VideoData } from "./beats/types";
 import { resolveEndCard } from "./endcard/EndCard";
@@ -33,6 +34,7 @@ export const RemotionRoot: React.FC = () => (
     />
     <Composition id="CharacterSheet" component={CharacterSheet} width={SHEET_W} height={SHEET_H} fps={30} durationInFrames={1} />
     <Composition id="Lineup" component={Lineup} width={1080} height={1920} fps={30} durationInFrames={1} />
+    <Composition id="HostAvatar" component={HostAvatar} width={1000} height={1720} fps={30} durationInFrames={1} />
     <Composition id="FxDemo" component={FxDemo} width={1080} height={1920} fps={30} durationInFrames={FX_DEMO_FRAMES} />
     <Composition
       id="Video"
