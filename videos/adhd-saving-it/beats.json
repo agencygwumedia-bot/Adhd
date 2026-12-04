@@ -1,0 +1,957 @@
+{
+ "fps": 30,
+ "durationInFrames": 772,
+ "audio": "voiceover.tight.wav",
+ "headerCrossfade": 4,
+ "sections": [
+  {
+   "start": 0,
+   "header": "Not taking it {seriously}"
+  },
+  {
+   "start": 125,
+   "header": "Until they {are}"
+  },
+  {
+   "start": 149,
+   "header": "In the {meeting}"
+  },
+  {
+   "start": 299,
+   "header": "Then it {clicks}"
+  },
+  {
+   "start": 390,
+   "header": "Spots the {mistake}"
+  },
+  {
+   "start": 485,
+   "header": "Stays {calm}",
+   "subtitle": "(while everyone panics)"
+  },
+  {
+   "start": 545,
+   "header": "Knows the {answer}"
+  },
+  {
+   "start": 610,
+   "header": "Then it flips {off}"
+  },
+  {
+   "start": 685,
+   "header": "Not {careless}",
+   "subtitle": "(saving it for something worth it)"
+  }
+ ],
+ "beats": [
+  {
+   "frame": 0,
+   "word": "Some",
+   "note": "Hook: open tight, pull back",
+   "speaker": "host",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1150
+    },
+    "scale": 1.25,
+    "to": {
+     "x": 540,
+     "y": 1150
+    },
+    "frames": 1
+   },
+   "characters": [
+    {
+     "id": "host",
+     "x": 540,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 11,
+   "word": "ADHD",
+   "camera": {
+    "reset": true,
+    "frames": 36
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal"
+    }
+   ]
+  },
+  {
+   "frame": 34,
+   "word": "seem",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 68,
+   "word": "not",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handsOnHead",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 88,
+   "word": "anything",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "open"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ThoughtBubble",
+     "target": "host",
+     "text": "lol",
+     "side": "right",
+     "until": 96
+    }
+   ]
+  },
+  {
+   "frame": 99,
+   "word": "seriously.",
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "NOT SERIOUS",
+     "x": 540,
+     "y": 640,
+     "color": "#D7263D",
+     "until": 125
+    }
+   ]
+  },
+  {
+   "frame": 125,
+   "word": "Until",
+   "note": "Until they are",
+   "camera": {
+    "focus": {
+     "x": 540,
+     "y": 1060
+    },
+    "scale": 1.5,
+    "frames": 10
+   },
+   "characters": [
+    {
+     "id": "host",
+     "pose": "armsCrossed",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 147,
+   "word": "are.",
+   "camera": {
+    "reset": true,
+    "frames": 8
+   },
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "SERIOUS",
+     "x": 540,
+     "y": 640,
+     "color": "#2E8B57",
+     "until": 160
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 149,
+   "word": "They're",
+   "note": "In the meeting",
+   "characters": [
+    {
+     "id": "host",
+     "x": 540,
+     "pose": "sitDesk",
+     "eyes": "side",
+     "mouth": "smile"
+    },
+    {
+     "id": "boss",
+     "x": 205,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed",
+     "enter": "left"
+    },
+    {
+     "id": "partner",
+     "x": 880,
+     "flip": true,
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed",
+     "enter": "right"
+    }
+   ]
+  },
+  {
+   "frame": 168,
+   "word": "ones",
+   "characters": [
+    {
+     "id": "boss",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 173,
+   "word": "doodling",
+   "props": [
+    {
+     "id": "doodle",
+     "type": "note",
+     "x": 540,
+     "y": 560,
+     "rotate": -3,
+     "text": "*doodles*",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 201,
+   "word": "laughing",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "closed",
+     "mouth": "wide"
+    },
+    {
+     "id": "boss",
+     "pose": "neutral",
+     "eyes": "side",
+     "mouth": "frown"
+    },
+    {
+     "id": "partner",
+     "eyes": "side",
+     "mouth": "frown"
+    }
+   ],
+   "props": [
+    {
+     "id": "doodle",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 226,
+   "word": "wrong",
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "partner",
+     "text": "...?",
+     "side": "left",
+     "until": 243
+    }
+   ]
+  },
+  {
+   "frame": 241,
+   "word": "asking",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "wide",
+     "mouth": "open"
+    },
+    {
+     "id": "boss",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "partner",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "Anyone bring snacks?",
+     "side": "right",
+     "until": 299
+    }
+   ]
+  },
+  {
+   "frame": 287,
+   "word": "snacks.",
+   "props": [
+    {
+     "id": "snacks",
+     "type": "cake",
+     "x": 540,
+     "y": 560,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "snacks",
+     "until": 299
+    }
+   ]
+  },
+  {
+   "frame": 299,
+   "word": "Then",
+   "note": "Then it clicks",
+   "props": [
+    {
+     "id": "snacks",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "boss",
+     "pose": "neutral"
+    },
+    {
+     "id": "partner",
+     "pose": "neutral"
+    }
+   ]
+  },
+  {
+   "frame": 323,
+   "word": "finally",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 337,
+   "word": "clicks,",
+   "props": [
+    {
+     "id": "bulb",
+     "x": 540,
+     "y": 470,
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "bulb",
+     "until": 392
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 351,
+   "word": "and",
+   "characters": [
+    {
+     "id": "boss",
+     "eyes": "wide",
+     "mouth": "open"
+    },
+    {
+     "id": "partner",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 377,
+   "word": "lights",
+   "props": [
+    {
+     "id": "spot",
+     "type": "spotlight",
+     "x": 540,
+     "y": 1150,
+     "layer": "back",
+     "enter": "fade"
+    }
+   ]
+  },
+  {
+   "frame": 390,
+   "word": "They",
+   "note": "Spots the mistake",
+   "props": [
+    {
+     "id": "bulb",
+     "exit": "fade"
+    },
+    {
+     "id": "spot",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 429,
+   "word": "spreadsheet",
+   "props": [
+    {
+     "id": "sheet",
+     "type": "card",
+     "x": 540,
+     "y": 470,
+     "rotate": -2,
+     "text": "Spreadsheet",
+     "enter": "drop"
+    }
+   ]
+  },
+  {
+   "frame": 448,
+   "word": "three",
+   "characters": [
+    {
+     "id": "boss",
+     "pose": "celebrate",
+     "eyes": "closed",
+     "mouth": "smile"
+    },
+    {
+     "id": "partner",
+     "pose": "celebrate",
+     "eyes": "closed",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Stamp",
+     "text": "APPROVED x3",
+     "x": 540,
+     "y": 800,
+     "color": "#2E8B57",
+     "until": 482
+    }
+   ]
+  },
+  {
+   "frame": 467,
+   "word": "already",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ],
+   "props": [
+    {
+     "id": "typo",
+     "type": "magnifier",
+     "x": 790,
+     "y": 560,
+     "text": "typo!",
+     "enter": "drop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "typo",
+     "until": 487
+    }
+   ]
+  },
+  {
+   "frame": 482,
+   "word": "approved.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "normal",
+     "mouth": "smile"
+    },
+    {
+     "id": "boss",
+     "pose": "neutral",
+     "eyes": "wide"
+    },
+    {
+     "id": "partner",
+     "pose": "neutral",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 485,
+   "word": "They",
+   "note": "Stays calm",
+   "props": [
+    {
+     "id": "sheet",
+     "exit": "fade"
+    },
+    {
+     "id": "typo",
+     "exit": "fade"
+    },
+    {
+     "id": "alarm",
+     "type": "siren",
+     "x": 540,
+     "y": 500,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "alarm",
+     "until": 547
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "armsCrossed",
+     "eyes": "closed",
+     "mouth": "smile"
+    },
+    {
+     "id": "boss",
+     "pose": "handsOnHead",
+     "eyes": "wide",
+     "mouth": "wide"
+    },
+    {
+     "id": "partner",
+     "pose": "handsOnHead",
+     "eyes": "wide",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 502,
+   "word": "calm",
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "boss",
+     "until": 547
+    }
+   ]
+  },
+  {
+   "frame": 520,
+   "word": "everyone",
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sweat",
+     "target": "partner",
+     "until": 547
+    }
+   ]
+  },
+  {
+   "frame": 545,
+   "word": "They",
+   "note": "Knows the answer",
+   "props": [
+    {
+     "id": "alarm",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "open"
+    },
+    {
+     "id": "boss",
+     "pose": "pointing",
+     "eyes": "normal",
+     "mouth": "open"
+    },
+    {
+     "id": "partner",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "boss",
+     "text": "So what's the...",
+     "side": "right",
+     "until": 564
+    }
+   ]
+  },
+  {
+   "frame": 564,
+   "word": "answer",
+   "props": [
+    {
+     "id": "ans",
+     "type": "trophy",
+     "x": 540,
+     "y": 520,
+     "text": "ANSWER",
+     "enter": "grow"
+    }
+   ],
+   "fx": [
+    {
+     "type": "SpeechBubble",
+     "target": "host",
+     "text": "Got it.",
+     "side": "left",
+     "until": 612
+    }
+   ]
+  },
+  {
+   "frame": 603,
+   "word": "is",
+   "characters": [
+    {
+     "id": "boss",
+     "pose": "shrug",
+     "eyes": "spiral",
+     "mouth": "wobbly"
+    },
+    {
+     "id": "partner",
+     "pose": "shrug",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 610,
+   "word": "Then",
+   "note": "Switch flips off",
+   "props": [
+    {
+     "id": "ans",
+     "exit": "fade"
+    },
+    {
+     "id": "meter",
+     "type": "gauge",
+     "x": 540,
+     "y": 500,
+     "variant": "full",
+     "enter": "pop",
+     "text": "FOCUS"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "boss",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    },
+    {
+     "id": "partner",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 635,
+   "word": "flips",
+   "props": [
+    {
+     "id": "meter",
+     "variant": "empty"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "slumped",
+     "eyes": "closed",
+     "mouth": "closed"
+    }
+   ],
+   "fx": [
+    {
+     "type": "GreyOut",
+     "target": "host",
+     "until": 666
+    }
+   ]
+  },
+  {
+   "frame": 666,
+   "word": "back",
+   "props": [
+    {
+     "id": "meter",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 674,
+   "word": "to",
+   "props": [
+    {
+     "id": "snacks2",
+     "type": "cake",
+     "x": 540,
+     "y": 560,
+     "enter": "pop"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "eyes": "hearts",
+     "mouth": "wide"
+    }
+   ]
+  },
+  {
+   "frame": 683,
+   "word": "snacks.",
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "hearts",
+     "target": "host",
+     "until": 685
+    }
+   ]
+  },
+  {
+   "frame": 685,
+   "word": "They're",
+   "note": "Not careless",
+   "props": [
+    {
+     "id": "snacks2",
+     "exit": "fade"
+    }
+   ],
+   "characters": [
+    {
+     "id": "boss",
+     "exit": "left"
+    },
+    {
+     "id": "partner",
+     "exit": "right"
+    },
+    {
+     "id": "host",
+     "pose": "armsCrossed",
+     "eyes": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 695,
+   "word": "not",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "shrug",
+     "eyes": "side",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 700,
+   "word": "careless.",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "neutral",
+     "eyes": "normal",
+     "mouth": "smile"
+    }
+   ]
+  },
+  {
+   "frame": 710,
+   "word": "They're",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "handOnChin",
+     "eyes": "side",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "frame": 721,
+   "word": "saving",
+   "props": [
+    {
+     "id": "full",
+     "type": "battery",
+     "x": 290,
+     "y": 580,
+     "text": "100%",
+     "enter": "float"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Glow",
+     "target": "full",
+     "until": 772
+    }
+   ]
+  },
+  {
+   "frame": 740,
+   "word": "something",
+   "props": [
+    {
+     "id": "prize",
+     "type": "trophy",
+     "x": 800,
+     "y": 560,
+     "text": "WORTH",
+     "enter": "grow"
+    }
+   ],
+   "characters": [
+    {
+     "id": "host",
+     "pose": "pointing",
+     "eyes": "wide",
+     "mouth": "open"
+    }
+   ]
+  },
+  {
+   "frame": 751,
+   "word": "worth",
+   "characters": [
+    {
+     "id": "host",
+     "pose": "celebrate",
+     "eyes": "hearts",
+     "mouth": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "type": "Particles",
+     "kind": "sparkles",
+     "target": "host",
+     "until": 772
+    }
+   ]
+  }
+ ]
+}
