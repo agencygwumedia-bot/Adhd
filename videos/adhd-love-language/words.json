@@ -1,0 +1,677 @@
+[
+ {
+  "word": "a",
+  "start": 0.06,
+  "end": 0.08
+ },
+ {
+  "word": "D.H.D.",
+  "start": 0.08,
+  "end": 1.24
+ },
+ {
+  "word": "love",
+  "start": 1.24,
+  "end": 1.45
+ },
+ {
+  "word": "language.",
+  "start": 1.45,
+  "end": 2.049
+ },
+ {
+  "word": "They",
+  "start": 2.049,
+  "end": 2.179
+ },
+ {
+  "word": "interrupt",
+  "start": 2.179,
+  "end": 2.619
+ },
+ {
+  "word": "you",
+  "start": 2.619,
+  "end": 2.769
+ },
+ {
+  "word": "mid-sentence,",
+  "start": 2.769,
+  "end": 3.509
+ },
+ {
+  "word": "not",
+  "start": 3.509,
+  "end": 3.719
+ },
+ {
+  "word": "because",
+  "start": 3.719,
+  "end": 4.239
+ },
+ {
+  "word": "they",
+  "start": 4.239,
+  "end": 4.429
+ },
+ {
+  "word": "don't",
+  "start": 4.429,
+  "end": 4.644
+ },
+ {
+  "word": "care,",
+  "start": 4.644,
+  "end": 4.739
+ },
+ {
+  "word": "but",
+  "start": 4.739,
+  "end": 4.939
+ },
+ {
+  "word": "because",
+  "start": 4.939,
+  "end": 5.279
+ },
+ {
+  "word": "they",
+  "start": 5.279,
+  "end": 5.499
+ },
+ {
+  "word": "just",
+  "start": 5.499,
+  "end": 5.719
+ },
+ {
+  "word": "remembered",
+  "start": 5.719,
+  "end": 6.269
+ },
+ {
+  "word": "something",
+  "start": 6.269,
+  "end": 6.759
+ },
+ {
+  "word": "they",
+  "start": 6.759,
+  "end": 6.979
+ },
+ {
+  "word": "want",
+  "start": 6.979,
+  "end": 7.219
+ },
+ {
+  "word": "to",
+  "start": 7.219,
+  "end": 7.309
+ },
+ {
+  "word": "tell",
+  "start": 7.309,
+  "end": 7.519
+ },
+ {
+  "word": "you",
+  "start": 7.519,
+  "end": 7.709
+ },
+ {
+  "word": "before",
+  "start": 7.709,
+  "end": 8.009
+ },
+ {
+  "word": "it",
+  "start": 8.009,
+  "end": 8.149
+ },
+ {
+  "word": "disappears.",
+  "start": 8.149,
+  "end": 8.254
+ },
+ {
+  "word": "They",
+  "start": 8.254,
+  "end": 8.494
+ },
+ {
+  "word": "forget",
+  "start": 8.494,
+  "end": 8.884
+ },
+ {
+  "word": "to",
+  "start": 8.884,
+  "end": 8.974
+ },
+ {
+  "word": "reply",
+  "start": 8.974,
+  "end": 9.344
+ },
+ {
+  "word": "for",
+  "start": 9.344,
+  "end": 9.454
+ },
+ {
+  "word": "three",
+  "start": 9.454,
+  "end": 9.724
+ },
+ {
+  "word": "days,",
+  "start": 9.724,
+  "end": 9.986
+ },
+ {
+  "word": "then",
+  "start": 9.986,
+  "end": 10.036
+ },
+ {
+  "word": "come",
+  "start": 10.036,
+  "end": 10.276
+ },
+ {
+  "word": "back",
+  "start": 10.276,
+  "end": 10.526
+ },
+ {
+  "word": "with",
+  "start": 10.526,
+  "end": 10.756
+ },
+ {
+  "word": "five",
+  "start": 10.756,
+  "end": 10.996
+ },
+ {
+  "word": "messages",
+  "start": 10.996,
+  "end": 11.476
+ },
+ {
+  "word": "at",
+  "start": 11.476,
+  "end": 11.596
+ },
+ {
+  "word": "once",
+  "start": 11.596,
+  "end": 11.929
+ },
+ {
+  "word": "because",
+  "start": 11.929,
+  "end": 12.119
+ },
+ {
+  "word": "they",
+  "start": 12.119,
+  "end": 12.389
+ },
+ {
+  "word": "were",
+  "start": 12.389,
+  "end": 12.719
+ },
+ {
+  "word": "thinking",
+  "start": 12.719,
+  "end": 13.209
+ },
+ {
+  "word": "about",
+  "start": 13.209,
+  "end": 13.569
+ },
+ {
+  "word": "you",
+  "start": 13.569,
+  "end": 13.749
+ },
+ {
+  "word": "the",
+  "start": 13.749,
+  "end": 13.839
+ },
+ {
+  "word": "whole",
+  "start": 13.839,
+  "end": 14.003
+ },
+ {
+  "word": "time.",
+  "start": 14.003,
+  "end": 14.084
+ },
+ {
+  "word": "They",
+  "start": 14.084,
+  "end": 14.294
+ },
+ {
+  "word": "see",
+  "start": 14.294,
+  "end": 14.454
+ },
+ {
+  "word": "something",
+  "start": 14.454,
+  "end": 14.944
+ },
+ {
+  "word": "random",
+  "start": 14.944,
+  "end": 15.264
+ },
+ {
+  "word": "and",
+  "start": 15.264,
+  "end": 15.426
+ },
+ {
+  "word": "think,",
+  "start": 15.426,
+  "end": 15.432
+ },
+ {
+  "word": "\"You'd",
+  "start": 15.432,
+  "end": 15.752
+ },
+ {
+  "word": "love",
+  "start": 15.752,
+  "end": 15.962
+ },
+ {
+  "word": "this.\"",
+  "start": 15.962,
+  "end": 16.143
+ },
+ {
+  "word": "Their",
+  "start": 16.143,
+  "end": 16.24
+ },
+ {
+  "word": "brain",
+  "start": 16.24,
+  "end": 16.27
+ },
+ {
+  "word": "connects",
+  "start": 16.27,
+  "end": 16.7
+ },
+ {
+  "word": "everything",
+  "start": 16.7,
+  "end": 17.23
+ },
+ {
+  "word": "back",
+  "start": 17.23,
+  "end": 17.44
+ },
+ {
+  "word": "to",
+  "start": 17.44,
+  "end": 17.59
+ },
+ {
+  "word": "the",
+  "start": 17.59,
+  "end": 17.7
+ },
+ {
+  "word": "people",
+  "start": 17.7,
+  "end": 18.02
+ },
+ {
+  "word": "they",
+  "start": 18.02,
+  "end": 18.25
+ },
+ {
+  "word": "care",
+  "start": 18.25,
+  "end": 18.44
+ },
+ {
+  "word": "about.",
+  "start": 18.44,
+  "end": 18.742
+ },
+ {
+  "word": "They",
+  "start": 18.742,
+  "end": 18.828
+ },
+ {
+  "word": "forget",
+  "start": 18.828,
+  "end": 19.128
+ },
+ {
+  "word": "to",
+  "start": 19.128,
+  "end": 19.228
+ },
+ {
+  "word": "eat",
+  "start": 19.228,
+  "end": 19.428
+ },
+ {
+  "word": "and",
+  "start": 19.428,
+  "end": 19.528
+ },
+ {
+  "word": "drink",
+  "start": 19.528,
+  "end": 19.778
+ },
+ {
+  "word": "water,",
+  "start": 19.778,
+  "end": 20.149
+ },
+ {
+  "word": "but",
+  "start": 20.149,
+  "end": 20.19
+ },
+ {
+  "word": "somehow",
+  "start": 20.19,
+  "end": 20.27
+ },
+ {
+  "word": "remember",
+  "start": 20.27,
+  "end": 20.68
+ },
+ {
+  "word": "when",
+  "start": 20.68,
+  "end": 20.88
+ },
+ {
+  "word": "you",
+  "start": 20.88,
+  "end": 21.03
+ },
+ {
+  "word": "haven't",
+  "start": 21.03,
+  "end": 21.38
+ },
+ {
+  "word": "eaten",
+  "start": 21.38,
+  "end": 21.63
+ },
+ {
+  "word": "or",
+  "start": 21.63,
+  "end": 21.73
+ },
+ {
+  "word": "when",
+  "start": 21.73,
+  "end": 21.93
+ },
+ {
+  "word": "you're",
+  "start": 21.93,
+  "end": 22.34
+ },
+ {
+  "word": "having",
+  "start": 22.34,
+  "end": 22.42
+ },
+ {
+  "word": "a",
+  "start": 22.42,
+  "end": 22.48
+ },
+ {
+  "word": "bad",
+  "start": 22.48,
+  "end": 22.66
+ },
+ {
+  "word": "day?",
+  "start": 22.66,
+  "end": 23.02
+ },
+ {
+  "word": "Sometimes",
+  "start": 23.02,
+  "end": 23.16
+ },
+ {
+  "word": "they",
+  "start": 23.16,
+  "end": 23.34
+ },
+ {
+  "word": "don't",
+  "start": 23.34,
+  "end": 23.64
+ },
+ {
+  "word": "even",
+  "start": 23.64,
+  "end": 23.88
+ },
+ {
+  "word": "need",
+  "start": 23.88,
+  "end": 24.15
+ },
+ {
+  "word": "to",
+  "start": 24.15,
+  "end": 24.26
+ },
+ {
+  "word": "talk.",
+  "start": 24.26,
+  "end": 24.641
+ },
+ {
+  "word": "Just",
+  "start": 24.641,
+  "end": 24.769
+ },
+ {
+  "word": "having",
+  "start": 24.769,
+  "end": 24.929
+ },
+ {
+  "word": "you",
+  "start": 24.929,
+  "end": 25.089
+ },
+ {
+  "word": "nearby",
+  "start": 25.089,
+  "end": 25.539
+ },
+ {
+  "word": "while",
+  "start": 25.539,
+  "end": 25.749
+ },
+ {
+  "word": "they",
+  "start": 25.749,
+  "end": 26.009
+ },
+ {
+  "word": "do",
+  "start": 26.009,
+  "end": 26.149
+ },
+ {
+  "word": "their",
+  "start": 26.149,
+  "end": 26.569
+ },
+ {
+  "word": "own",
+  "start": 26.569,
+  "end": 26.739
+ },
+ {
+  "word": "thing",
+  "start": 26.739,
+  "end": 27.161
+ },
+ {
+  "word": "is",
+  "start": 27.161,
+  "end": 27.161
+ },
+ {
+  "word": "enough.",
+  "start": 27.161,
+  "end": 27.289
+ },
+ {
+  "word": "They",
+  "start": 27.289,
+  "end": 27.479
+ },
+ {
+  "word": "spend",
+  "start": 27.479,
+  "end": 27.709
+ },
+ {
+  "word": "years",
+  "start": 27.709,
+  "end": 27.929
+ },
+ {
+  "word": "thinking",
+  "start": 27.929,
+  "end": 28.409
+ },
+ {
+  "word": "they're",
+  "start": 28.409,
+  "end": 28.729
+ },
+ {
+  "word": "forgetful,",
+  "start": 28.729,
+  "end": 29.022
+ },
+ {
+  "word": "too",
+  "start": 29.022,
+  "end": 29.292
+ },
+ {
+  "word": "much,",
+  "start": 29.292,
+  "end": 29.503
+ },
+ {
+  "word": "or",
+  "start": 29.503,
+  "end": 29.603
+ },
+ {
+  "word": "bad",
+  "start": 29.603,
+  "end": 29.843
+ },
+ {
+  "word": "at",
+  "start": 29.843,
+  "end": 30.003
+ },
+ {
+  "word": "showing",
+  "start": 30.003,
+  "end": 30.5
+ },
+ {
+  "word": "love.",
+  "start": 30.5,
+  "end": 30.646
+ },
+ {
+  "word": "But",
+  "start": 30.646,
+  "end": 30.746
+ },
+ {
+  "word": "their",
+  "start": 30.746,
+  "end": 30.976
+ },
+ {
+  "word": "love",
+  "start": 30.976,
+  "end": 31.196
+ },
+ {
+  "word": "looks",
+  "start": 31.196,
+  "end": 31.416
+ },
+ {
+  "word": "chaotic",
+  "start": 31.416,
+  "end": 31.756
+ },
+ {
+  "word": "on",
+  "start": 31.756,
+  "end": 31.846
+ },
+ {
+  "word": "the",
+  "start": 31.846,
+  "end": 31.986
+ },
+ {
+  "word": "outside",
+  "start": 31.986,
+  "end": 32.296
+ },
+ {
+  "word": "and",
+  "start": 32.296,
+  "end": 32.444
+ },
+ {
+  "word": "means",
+  "start": 32.444,
+  "end": 32.544
+ },
+ {
+  "word": "everything",
+  "start": 32.544,
+  "end": 33.104
+ }
+]
