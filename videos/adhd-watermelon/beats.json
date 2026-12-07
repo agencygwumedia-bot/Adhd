@@ -1,0 +1,1170 @@
+{
+  "fps": 30,
+  "durationInFrames": 1087,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "The {Watermelon} Theory",
+      "subtitle": "(executive function, explained)"
+    },
+    {
+      "start": 139,
+      "header": "One big juicy {watermelon}"
+    },
+    {
+      "start": 206,
+      "header": "Most people: {snack}"
+    },
+    {
+      "start": 326,
+      "header": "ADHD: {obstacle course}",
+      "subtitle": "(Executive function)"
+    },
+    {
+      "start": 448,
+      "header": "Step 1: lift the {heavy} thing"
+    },
+    {
+      "start": 539,
+      "header": "Everything gets {sticky}"
+    },
+    {
+      "start": 622,
+      "header": "Decisions, {decisions}"
+    },
+    {
+      "start": 753,
+      "header": "Then comes {cleanup}"
+    },
+    {
+      "start": 868,
+      "header": "Wait... {trash bags}?"
+    },
+    {
+      "start": 920,
+      "header": "Now I'm {exhausted}"
+    },
+    {
+      "start": 1001,
+      "header": "Still {want} it..."
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "explaining",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "x": 760,
+          "y": 1480,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 21,
+      "word": "ADHD",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 52,
+      "word": "function",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "melon",
+          "until": 139
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 82,
+      "word": "you're",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 94,
+      "word": "five",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 112
+        }
+      ]
+    },
+    {
+      "frame": 110,
+      "word": "watermelon",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "WATERMELON",
+          "x": 540,
+          "y": 700,
+          "size": 96,
+          "until": 137
+        }
+      ]
+    },
+    {
+      "frame": 133,
+      "word": "theory",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 139,
+      "word": "There's",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        },
+        {
+          "id": "friend",
+          "x": 780,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 155,
+      "word": "a",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "x": 540,
+          "scale": 1.1,
+          "y": 1500
+        }
+      ]
+    },
+    {
+      "frame": 166,
+      "word": "juicy",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "melon",
+          "until": 190
+        },
+        {
+          "type": "Glow",
+          "target": "melon",
+          "until": 206
+        }
+      ]
+    },
+    {
+      "frame": 176,
+      "word": "watermelon",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "melon",
+          "label": "watermelon",
+          "labelAt": {
+            "x": 540,
+            "y": 1100
+          },
+          "until": 206
+        }
+      ]
+    },
+    {
+      "frame": 197,
+      "word": "on",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 206,
+      "word": "Most",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "hearts",
+          "mouth": "smile"
+        },
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 223,
+      "word": "look",
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 242,
+      "word": "think,",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "handOnChin",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 249,
+      "word": "Ooh,",
+      "speaker": "friend",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "Ooh, a snack!",
+          "side": "left",
+          "until": 285
+        }
+      ]
+    },
+    {
+      "frame": 285,
+      "word": "So",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "mouth": "smile"
+        }
+      ],
+      "speaker": "host"
+    },
+    {
+      "frame": 300,
+      "word": "cut",
+      "props": [
+        {
+          "id": "knife",
+          "x": 540,
+          "y": 1250,
+          "rotate": -18,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 311,
+      "word": "up",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "variant": "slice",
+          "scale": 0.9,
+          "y": 1560
+        }
+      ]
+    },
+    {
+      "frame": 323,
+      "word": "eat",
+      "props": [
+        {
+          "id": "knife",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "neutral",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "friend",
+          "until": 345
+        }
+      ]
+    },
+    {
+      "frame": 326,
+      "word": "An",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "variant": "",
+          "scale": 1,
+          "x": 540,
+          "y": 1480
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 332,
+      "word": "ADHD",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 341,
+      "word": "brain",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "ADHD brain",
+          "labelAt": {
+            "x": 320,
+            "y": 480
+          },
+          "until": 372
+        }
+      ]
+    },
+    {
+      "frame": 354,
+      "word": "doesn't",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 372,
+      "word": "see",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "melon",
+          "label": "a watermelon?",
+          "labelAt": {
+            "x": 540,
+            "y": 1120
+          },
+          "until": 403
+        }
+      ]
+    },
+    {
+      "frame": 403,
+      "word": "It",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "pose": "handsOnHead",
+          "mouth": "wide"
+        },
+        {
+          "id": "friend",
+          "exit": "right"
+        }
+      ]
+    },
+    {
+      "frame": 407,
+      "word": "sees",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "exit": "pop"
+        },
+        {
+          "id": "hurdles",
+          "x": 700,
+          "y": 1560,
+          "layer": "back",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 421,
+      "word": "obstacle",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "OBSTACLE COURSE",
+          "x": 540,
+          "y": 700,
+          "size": 72,
+          "until": 448
+        }
+      ]
+    },
+    {
+      "frame": 448,
+      "word": "First,",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ],
+      "props": [
+        {
+          "id": "hurdles",
+          "exit": "pop"
+        },
+        {
+          "id": "melon",
+          "type": "melon",
+          "x": 760,
+          "y": 1480,
+          "scale": 1,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 479,
+      "word": "lift",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "y": 1250,
+          "rotate": 6
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "wobbly",
+          "pose": "handsOnHead"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 500
+        }
+      ]
+    },
+    {
+      "frame": 496,
+      "word": "heavy",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "melon",
+          "label": "HEAVY",
+          "labelAt": {
+            "x": 760,
+            "y": 1000
+          },
+          "until": 508
+        }
+      ]
+    },
+    {
+      "frame": 500,
+      "word": "then",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "y": 1480,
+          "rotate": 0
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 508,
+      "word": "find",
+      "props": [
+        {
+          "id": "knife",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 518,
+      "word": "knife",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "knife",
+          "until": 539
+        }
+      ]
+    },
+    {
+      "frame": 527,
+      "word": "big",
+      "props": [
+        {
+          "id": "knife",
+          "scale": 1.4,
+          "rotate": -10
+        }
+      ]
+    },
+    {
+      "frame": 539,
+      "word": "The",
+      "props": [
+        {
+          "id": "knife",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 545,
+      "word": "counter's",
+      "props": [
+        {
+          "id": "sticky",
+          "x": 760,
+          "y": 1620,
+          "layer": "back",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 577,
+      "word": "sticky.",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "sticky",
+          "label": "sticky counter",
+          "labelAt": {
+            "x": 760,
+            "y": 1350
+          },
+          "until": 588
+        }
+      ]
+    },
+    {
+      "frame": 588,
+      "word": "I'm",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 607,
+      "word": "get",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "body",
+          "label": "sticky me",
+          "labelAt": {
+            "x": 540,
+            "y": 850
+          },
+          "until": 622
+        }
+      ]
+    },
+    {
+      "frame": 622,
+      "word": "What",
+      "props": [
+        {
+          "id": "sticky",
+          "exit": "pop"
+        },
+        {
+          "id": "melon",
+          "type": "melon",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 629,
+      "word": "container",
+      "props": [
+        {
+          "id": "box",
+          "type": "container",
+          "text": "?",
+          "x": 760,
+          "y": 900,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 664,
+      "word": "in?",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "side": "right",
+          "until": 672
+        }
+      ]
+    },
+    {
+      "frame": 672,
+      "word": "Slices",
+      "props": [
+        {
+          "id": "box",
+          "exit": "pop"
+        },
+        {
+          "id": "sl",
+          "type": "melon",
+          "variant": "slice",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 693,
+      "word": "cubes?",
+      "props": [
+        {
+          "id": "cu",
+          "type": "container",
+          "text": "CUBES",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        },
+        {
+          "id": "sl",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 712,
+      "word": "Rind",
+      "props": [
+        {
+          "id": "cu",
+          "exit": "pop"
+        },
+        {
+          "id": "rind",
+          "type": "melon",
+          "variant": "rind",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 734,
+      "word": "no",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "RIND? NO RIND?",
+          "x": 540,
+          "y": 720,
+          "size": 68,
+          "until": 753
+        }
+      ]
+    },
+    {
+      "frame": 753,
+      "word": "Then",
+      "props": [
+        {
+          "id": "rind",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 773,
+      "word": "clean",
+      "props": [
+        {
+          "id": "dishes",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 787,
+      "word": "throw",
+      "props": [
+        {
+          "id": "dishes",
+          "exit": "pop"
+        },
+        {
+          "id": "rind",
+          "type": "melon",
+          "variant": "rind",
+          "x": 760,
+          "y": 1100,
+          "enter": "pop"
+        },
+        {
+          "id": "bag",
+          "type": "trashBag",
+          "x": 560,
+          "y": 1400,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 805,
+      "word": "rind,",
+      "props": [
+        {
+          "id": "rind",
+          "x": 560,
+          "y": 1250
+        }
+      ]
+    },
+    {
+      "frame": 814,
+      "word": "and",
+      "props": [
+        {
+          "id": "rind",
+          "exit": "sink"
+        }
+      ]
+    },
+    {
+      "frame": 830,
+      "word": "sit",
+      "props": [
+        {
+          "id": "clk",
+          "type": "clock",
+          "variant": "melting",
+          "x": 540,
+          "y": 700,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 847,
+      "word": "trash",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "bag",
+          "until": 868
+        }
+      ]
+    },
+    {
+      "frame": 862,
+      "word": "too",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "WAY TOO LONG",
+          "x": 540,
+          "y": 460,
+          "color": "#D7263D",
+          "size": 80,
+          "until": 868
+        }
+      ]
+    },
+    {
+      "frame": 868,
+      "word": "Wait,",
+      "props": [
+        {
+          "id": "bag",
+          "exit": "pop"
+        },
+        {
+          "id": "clk",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 880,
+      "word": "do",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 906,
+      "word": "trash",
+      "props": [
+        {
+          "id": "bag",
+          "type": "trashBag",
+          "variant": "none",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 920,
+      "word": "bags?",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "side": "right",
+          "until": 934
+        }
+      ]
+    },
+    {
+      "frame": 920,
+      "word": "Now",
+      "props": [
+        {
+          "id": "bag",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 930,
+      "word": "exhausted,",
+      "props": [
+        {
+          "id": "battery",
+          "x": 540,
+          "y": 620,
+          "text": "5%",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 955,
+      "word": "haven't",
+      "props": [
+        {
+          "id": "melon",
+          "type": "melon",
+          "x": 760,
+          "y": 1480,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary"
+        }
+      ]
+    },
+    {
+      "frame": 971,
+      "word": "touched",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "melon",
+          "label": "untouched",
+          "labelAt": {
+            "x": 760,
+            "y": 1120
+          },
+          "until": 1001
+        }
+      ]
+    },
+    {
+      "frame": 985,
+      "word": "watermelon.",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "melon",
+          "until": 1015
+        }
+      ]
+    },
+    {
+      "frame": 1001,
+      "word": "I",
+      "props": [
+        {
+          "id": "battery",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "normal",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 1015,
+      "word": "want",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 1030
+        }
+      ]
+    },
+    {
+      "frame": 1030,
+      "word": "It",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 1034,
+      "word": "just",
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "melon",
+          "until": 1087
+        }
+      ]
+    },
+    {
+      "frame": 1058,
+      "word": "worth",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NOT WORTH IT",
+          "x": 540,
+          "y": 700,
+          "size": 84,
+          "until": 1087
+        }
+      ]
+    },
+    {
+      "frame": 1069,
+      "word": "anymore.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ]
+    }
+  ]
+}

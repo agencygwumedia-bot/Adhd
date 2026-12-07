@@ -13,6 +13,7 @@ import { OPPOSITE_PROPS, OPPOSITE_SIZES } from "./opposites";
 import { EXPLAIN_PROPS, EXPLAIN_SIZES } from "./explain";
 import { DOLPHIN_PROPS, DOLPHIN_SIZES } from "./dolphin";
 import { NIGHT_PROPS, NIGHT_SIZES } from "./nightmare";
+import { MELON_PROPS, MELON_SIZES } from "./melon";
 
 export type PropProps = { text?: string; variant?: string; at: number };
 
@@ -336,6 +337,7 @@ export const PROPS: Record<string, React.FC<PropProps>> = {
   ...EXPLAIN_PROPS,
   ...DOLPHIN_PROPS,
   ...NIGHT_PROPS,
+  ...MELON_PROPS,
 };
 
 const SIZES: Record<string, [number, number]> = {
@@ -363,6 +365,7 @@ const SIZES: Record<string, [number, number]> = {
   ...EXPLAIN_SIZES,
   ...DOLPHIN_SIZES,
   ...NIGHT_SIZES,
+  ...MELON_SIZES,
 };
 
 export const propSize = (type: string): [number, number] => SIZES[type] ?? [200, 200];

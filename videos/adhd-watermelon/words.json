@@ -1,0 +1,667 @@
+[
+ {
+  "word": "explaining",
+  "start": 0.06,
+  "end": 0.79
+ },
+ {
+  "word": "ADHD",
+  "start": 0.79,
+  "end": 1.1
+ },
+ {
+  "word": "executive",
+  "start": 1.1,
+  "end": 1.81
+ },
+ {
+  "word": "function",
+  "start": 1.81,
+  "end": 2.44
+ },
+ {
+  "word": "like",
+  "start": 2.44,
+  "end": 2.82
+ },
+ {
+  "word": "you're",
+  "start": 2.82,
+  "end": 3.21
+ },
+ {
+  "word": "five,",
+  "start": 3.21,
+  "end": 3.497
+ },
+ {
+  "word": "the",
+  "start": 3.497,
+  "end": 3.737
+ },
+ {
+  "word": "watermelon",
+  "start": 3.737,
+  "end": 4.517
+ },
+ {
+  "word": "theory.",
+  "start": 4.517,
+  "end": 4.705
+ },
+ {
+  "word": "There's",
+  "start": 4.705,
+  "end": 5.175
+ },
+ {
+  "word": "a",
+  "start": 5.175,
+  "end": 5.245
+ },
+ {
+  "word": "big,",
+  "start": 5.245,
+  "end": 5.625
+ },
+ {
+  "word": "juicy",
+  "start": 5.625,
+  "end": 5.945
+ },
+ {
+  "word": "watermelon",
+  "start": 5.945,
+  "end": 6.645
+ },
+ {
+  "word": "on",
+  "start": 6.645,
+  "end": 6.805
+ },
+ {
+  "word": "the",
+  "start": 6.805,
+  "end": 6.957
+ },
+ {
+  "word": "table.",
+  "start": 6.957,
+  "end": 6.957
+ },
+ {
+  "word": "Most",
+  "start": 6.957,
+  "end": 7.235
+ },
+ {
+  "word": "people",
+  "start": 7.235,
+  "end": 7.525
+ },
+ {
+  "word": "look",
+  "start": 7.525,
+  "end": 7.755
+ },
+ {
+  "word": "at",
+  "start": 7.755,
+  "end": 7.865
+ },
+ {
+  "word": "it",
+  "start": 7.865,
+  "end": 7.975
+ },
+ {
+  "word": "and",
+  "start": 7.975,
+  "end": 8.145
+ },
+ {
+  "word": "think,",
+  "start": 8.145,
+  "end": 8.378
+ },
+ {
+  "word": "\"Ooh,",
+  "start": 8.378,
+  "end": 8.898
+ },
+ {
+  "word": "a",
+  "start": 8.898,
+  "end": 8.978
+ },
+ {
+  "word": "snack.\"",
+  "start": 8.978,
+  "end": 9.593
+ },
+ {
+  "word": "So",
+  "start": 9.593,
+  "end": 9.763
+ },
+ {
+  "word": "they",
+  "start": 9.763,
+  "end": 10.093
+ },
+ {
+  "word": "cut",
+  "start": 10.093,
+  "end": 10.451
+ },
+ {
+  "word": "it",
+  "start": 10.451,
+  "end": 10.461
+ },
+ {
+  "word": "up",
+  "start": 10.461,
+  "end": 10.621
+ },
+ {
+  "word": "and",
+  "start": 10.621,
+  "end": 10.841
+ },
+ {
+  "word": "eat",
+  "start": 10.841,
+  "end": 10.952
+ },
+ {
+  "word": "it.",
+  "start": 10.952,
+  "end": 10.952
+ },
+ {
+  "word": "An",
+  "start": 10.952,
+  "end": 11.159
+ },
+ {
+  "word": "ADHD",
+  "start": 11.159,
+  "end": 11.459
+ },
+ {
+  "word": "brain",
+  "start": 11.459,
+  "end": 11.879
+ },
+ {
+  "word": "doesn't",
+  "start": 11.879,
+  "end": 12.469
+ },
+ {
+  "word": "see",
+  "start": 12.469,
+  "end": 12.719
+ },
+ {
+  "word": "a",
+  "start": 12.719,
+  "end": 12.799
+ },
+ {
+  "word": "watermelon.",
+  "start": 12.799,
+  "end": 13.5
+ },
+ {
+  "word": "It",
+  "start": 13.5,
+  "end": 13.652
+ },
+ {
+  "word": "sees",
+  "start": 13.652,
+  "end": 13.972
+ },
+ {
+  "word": "an",
+  "start": 13.972,
+  "end": 14.132
+ },
+ {
+  "word": "obstacle",
+  "start": 14.132,
+  "end": 14.752
+ },
+ {
+  "word": "course.",
+  "start": 14.752,
+  "end": 15.027
+ },
+ {
+  "word": "First,",
+  "start": 15.027,
+  "end": 15.49
+ },
+ {
+  "word": "I",
+  "start": 15.49,
+  "end": 15.54
+ },
+ {
+  "word": "have",
+  "start": 15.54,
+  "end": 15.81
+ },
+ {
+  "word": "to",
+  "start": 15.81,
+  "end": 16.06
+ },
+ {
+  "word": "lift",
+  "start": 16.06,
+  "end": 16.29
+ },
+ {
+  "word": "this",
+  "start": 16.29,
+  "end": 16.6
+ },
+ {
+  "word": "heavy",
+  "start": 16.6,
+  "end": 16.743
+ },
+ {
+  "word": "thing,",
+  "start": 16.743,
+  "end": 16.743
+ },
+ {
+  "word": "then",
+  "start": 16.743,
+  "end": 17.005
+ },
+ {
+  "word": "find",
+  "start": 17.005,
+  "end": 17.275
+ },
+ {
+  "word": "a",
+  "start": 17.275,
+  "end": 17.335
+ },
+ {
+  "word": "knife",
+  "start": 17.335,
+  "end": 17.665
+ },
+ {
+  "word": "big",
+  "start": 17.665,
+  "end": 17.795
+ },
+ {
+  "word": "enough.",
+  "start": 17.795,
+  "end": 18.035
+ },
+ {
+  "word": "The",
+  "start": 18.035,
+  "end": 18.237
+ },
+ {
+  "word": "counter's",
+  "start": 18.237,
+  "end": 18.707
+ },
+ {
+  "word": "going",
+  "start": 18.707,
+  "end": 19.037
+ },
+ {
+  "word": "to",
+  "start": 19.037,
+  "end": 19.107
+ },
+ {
+  "word": "get",
+  "start": 19.107,
+  "end": 19.317
+ },
+ {
+  "word": "sticky.",
+  "start": 19.317,
+  "end": 19.672
+ },
+ {
+  "word": "I'm",
+  "start": 19.672,
+  "end": 19.862
+ },
+ {
+  "word": "going",
+  "start": 19.862,
+  "end": 20.202
+ },
+ {
+  "word": "to",
+  "start": 20.202,
+  "end": 20.332
+ },
+ {
+  "word": "get",
+  "start": 20.332,
+  "end": 20.532
+ },
+ {
+  "word": "sticky.",
+  "start": 20.532,
+  "end": 20.805
+ },
+ {
+  "word": "What",
+  "start": 20.805,
+  "end": 21.045
+ },
+ {
+  "word": "container",
+  "start": 21.045,
+  "end": 21.585
+ },
+ {
+  "word": "is",
+  "start": 21.585,
+  "end": 21.755
+ },
+ {
+  "word": "this",
+  "start": 21.755,
+  "end": 21.945
+ },
+ {
+  "word": "going",
+  "start": 21.945,
+  "end": 22.225
+ },
+ {
+  "word": "in?",
+  "start": 22.225,
+  "end": 22.407
+ },
+ {
+  "word": "Slices",
+  "start": 22.487,
+  "end": 22.987
+ },
+ {
+  "word": "or",
+  "start": 22.987,
+  "end": 23.177
+ },
+ {
+  "word": "cubes?",
+  "start": 23.177,
+  "end": 23.825
+ },
+ {
+  "word": "Rind",
+  "start": 23.825,
+  "end": 24.295
+ },
+ {
+  "word": "or",
+  "start": 24.295,
+  "end": 24.535
+ },
+ {
+  "word": "no",
+  "start": 24.535,
+  "end": 24.755
+ },
+ {
+  "word": "rind?",
+  "start": 24.755,
+  "end": 25.172
+ },
+ {
+  "word": "Then",
+  "start": 25.172,
+  "end": 25.402
+ },
+ {
+  "word": "I",
+  "start": 25.402,
+  "end": 25.452
+ },
+ {
+  "word": "have",
+  "start": 25.452,
+  "end": 25.682
+ },
+ {
+  "word": "to",
+  "start": 25.682,
+  "end": 25.852
+ },
+ {
+  "word": "clean",
+  "start": 25.852,
+  "end": 26.072
+ },
+ {
+  "word": "up,",
+  "start": 26.072,
+  "end": 26.332
+ },
+ {
+  "word": "throw",
+  "start": 26.332,
+  "end": 26.532
+ },
+ {
+  "word": "out",
+  "start": 26.532,
+  "end": 26.732
+ },
+ {
+  "word": "the",
+  "start": 26.732,
+  "end": 26.932
+ },
+ {
+  "word": "rind,",
+  "start": 26.932,
+  "end": 27.232
+ },
+ {
+  "word": "and",
+  "start": 27.232,
+  "end": 27.432
+ },
+ {
+  "word": "it'll",
+  "start": 27.432,
+  "end": 27.762
+ },
+ {
+  "word": "sit",
+  "start": 27.762,
+  "end": 27.972
+ },
+ {
+  "word": "in",
+  "start": 27.972,
+  "end": 28.092
+ },
+ {
+  "word": "the",
+  "start": 28.092,
+  "end": 28.332
+ },
+ {
+  "word": "trash",
+  "start": 28.332,
+  "end": 28.622
+ },
+ {
+  "word": "way",
+  "start": 28.622,
+  "end": 28.822
+ },
+ {
+  "word": "too",
+  "start": 28.822,
+  "end": 29
+ },
+ {
+  "word": "long.",
+  "start": 29,
+  "end": 29
+ },
+ {
+  "word": "Wait,",
+  "start": 29,
+  "end": 29.405
+ },
+ {
+  "word": "do",
+  "start": 29.405,
+  "end": 29.445
+ },
+ {
+  "word": "I",
+  "start": 29.445,
+  "end": 29.535
+ },
+ {
+  "word": "even",
+  "start": 29.535,
+  "end": 29.975
+ },
+ {
+  "word": "have",
+  "start": 29.975,
+  "end": 30.295
+ },
+ {
+  "word": "trash",
+  "start": 30.295,
+  "end": 30.739
+ },
+ {
+  "word": "bags?",
+  "start": 30.739,
+  "end": 30.739
+ },
+ {
+  "word": "Now",
+  "start": 30.739,
+  "end": 30.898
+ },
+ {
+  "word": "I'm",
+  "start": 30.898,
+  "end": 31.078
+ },
+ {
+  "word": "exhausted,",
+  "start": 31.078,
+  "end": 31.838
+ },
+ {
+  "word": "and",
+  "start": 31.838,
+  "end": 31.898
+ },
+ {
+  "word": "I",
+  "start": 31.898,
+  "end": 31.928
+ },
+ {
+  "word": "haven't",
+  "start": 31.928,
+  "end": 32.178
+ },
+ {
+  "word": "even",
+  "start": 32.178,
+  "end": 32.448
+ },
+ {
+  "word": "touched",
+  "start": 32.448,
+  "end": 32.738
+ },
+ {
+  "word": "the",
+  "start": 32.738,
+  "end": 32.918
+ },
+ {
+  "word": "watermelon.",
+  "start": 32.918,
+  "end": 33.463
+ },
+ {
+  "word": "I",
+  "start": 33.463,
+  "end": 33.543
+ },
+ {
+  "word": "still",
+  "start": 33.543,
+  "end": 33.933
+ },
+ {
+  "word": "want",
+  "start": 33.933,
+  "end": 34.153
+ },
+ {
+  "word": "some.",
+  "start": 34.153,
+  "end": 34.428
+ },
+ {
+  "word": "It",
+  "start": 34.428,
+  "end": 34.538
+ },
+ {
+  "word": "just",
+  "start": 34.538,
+  "end": 34.808
+ },
+ {
+  "word": "doesn't",
+  "start": 34.808,
+  "end": 35.138
+ },
+ {
+  "word": "feel",
+  "start": 35.138,
+  "end": 35.358
+ },
+ {
+  "word": "worth",
+  "start": 35.358,
+  "end": 35.618
+ },
+ {
+  "word": "it",
+  "start": 35.618,
+  "end": 35.728
+ },
+ {
+  "word": "anymore.",
+  "start": 35.728,
+  "end": 36.232
+ }
+]
