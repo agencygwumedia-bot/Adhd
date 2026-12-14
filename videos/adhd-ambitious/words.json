@@ -1,0 +1,897 @@
+[
+ {
+  "word": "The",
+  "start": 0.12,
+  "end": 0.38
+ },
+ {
+  "word": "Ambitious",
+  "start": 0.38,
+  "end": 1.49
+ },
+ {
+  "word": "ADHD.",
+  "start": 1.49,
+  "end": 2.199
+ },
+ {
+  "word": "The",
+  "start": 2.199,
+  "end": 2.339
+ },
+ {
+  "word": "weirdest",
+  "start": 2.339,
+  "end": 2.769
+ },
+ {
+  "word": "thing",
+  "start": 2.769,
+  "end": 3.039
+ },
+ {
+  "word": "about",
+  "start": 3.039,
+  "end": 3.309
+ },
+ {
+  "word": "ambitious",
+  "start": 3.309,
+  "end": 3.799
+ },
+ {
+  "word": "people",
+  "start": 3.799,
+  "end": 4.159
+ },
+ {
+  "word": "with",
+  "start": 4.159,
+  "end": 4.349
+ },
+ {
+  "word": "ADHD",
+  "start": 4.349,
+  "end": 4.599
+ },
+ {
+  "word": "is",
+  "start": 4.599,
+  "end": 4.679
+ },
+ {
+  "word": "that",
+  "start": 4.679,
+  "end": 4.899
+ },
+ {
+  "word": "their",
+  "start": 4.899,
+  "end": 5.229
+ },
+ {
+  "word": "biggest",
+  "start": 5.229,
+  "end": 5.619
+ },
+ {
+  "word": "wins",
+  "start": 5.619,
+  "end": 5.859
+ },
+ {
+  "word": "can",
+  "start": 5.859,
+  "end": 6.029
+ },
+ {
+  "word": "feel",
+  "start": 6.029,
+  "end": 6.279
+ },
+ {
+  "word": "like",
+  "start": 6.279,
+  "end": 6.649
+ },
+ {
+  "word": "failures.",
+  "start": 6.649,
+  "end": 7.179
+ },
+ {
+  "word": "They",
+  "start": 7.179,
+  "end": 7.314
+ },
+ {
+  "word": "accomplish",
+  "start": 7.314,
+  "end": 7.504
+ },
+ {
+  "word": "something",
+  "start": 7.504,
+  "end": 8.104
+ },
+ {
+  "word": "everyone",
+  "start": 8.104,
+  "end": 8.544
+ },
+ {
+  "word": "around",
+  "start": 8.544,
+  "end": 8.914
+ },
+ {
+  "word": "them",
+  "start": 8.914,
+  "end": 9.144
+ },
+ {
+  "word": "thinks",
+  "start": 9.144,
+  "end": 9.524
+ },
+ {
+  "word": "is",
+  "start": 9.524,
+  "end": 9.644
+ },
+ {
+  "word": "incredible",
+  "start": 9.644,
+  "end": 10.176
+ },
+ {
+  "word": "and",
+  "start": 10.176,
+  "end": 10.276
+ },
+ {
+  "word": "still",
+  "start": 10.276,
+  "end": 10.546
+ },
+ {
+  "word": "feel",
+  "start": 10.546,
+  "end": 10.756
+ },
+ {
+  "word": "like",
+  "start": 10.756,
+  "end": 11.026
+ },
+ {
+  "word": "they",
+  "start": 11.026,
+  "end": 11.176
+ },
+ {
+  "word": "should",
+  "start": 11.176,
+  "end": 11.536
+ },
+ {
+  "word": "have",
+  "start": 11.536,
+  "end": 11.706
+ },
+ {
+  "word": "done",
+  "start": 11.706,
+  "end": 11.906
+ },
+ {
+  "word": "more.",
+  "start": 11.906,
+  "end": 12.152
+ },
+ {
+  "word": "Because",
+  "start": 12.152,
+  "end": 12.215
+ },
+ {
+  "word": "the",
+  "start": 12.215,
+  "end": 12.265
+ },
+ {
+  "word": "problem",
+  "start": 12.265,
+  "end": 12.645
+ },
+ {
+  "word": "isn't",
+  "start": 12.645,
+  "end": 12.905
+ },
+ {
+  "word": "that",
+  "start": 12.905,
+  "end": 13.115
+ },
+ {
+  "word": "they",
+  "start": 13.115,
+  "end": 13.435
+ },
+ {
+  "word": "don't",
+  "start": 13.435,
+  "end": 13.625
+ },
+ {
+  "word": "know",
+  "start": 13.625,
+  "end": 13.795
+ },
+ {
+  "word": "what",
+  "start": 13.795,
+  "end": 14.105
+ },
+ {
+  "word": "they're",
+  "start": 14.105,
+  "end": 14.485
+ },
+ {
+  "word": "capable",
+  "start": 14.485,
+  "end": 14.915
+ },
+ {
+  "word": "of,",
+  "start": 14.915,
+  "end": 14.934
+ },
+ {
+  "word": "they've",
+  "start": 14.934,
+  "end": 15.124
+ },
+ {
+  "word": "seen",
+  "start": 15.124,
+  "end": 15.374
+ },
+ {
+  "word": "it.",
+  "start": 15.374,
+  "end": 15.524
+ },
+ {
+  "word": "There",
+  "start": 15.524,
+  "end": 15.609
+ },
+ {
+  "word": "are",
+  "start": 15.609,
+  "end": 15.646
+ },
+ {
+  "word": "days",
+  "start": 15.646,
+  "end": 15.826
+ },
+ {
+  "word": "when",
+  "start": 15.826,
+  "end": 16.076
+ },
+ {
+  "word": "their",
+  "start": 16.076,
+  "end": 16.386
+ },
+ {
+  "word": "brain",
+  "start": 16.386,
+  "end": 16.696
+ },
+ {
+  "word": "clicks",
+  "start": 16.696,
+  "end": 17.076
+ },
+ {
+  "word": "and",
+  "start": 17.076,
+  "end": 17.275
+ },
+ {
+  "word": "they",
+  "start": 17.275,
+  "end": 17.285
+ },
+ {
+  "word": "build,",
+  "start": 17.285,
+  "end": 17.835
+ },
+ {
+  "word": "create,",
+  "start": 17.835,
+  "end": 18.365
+ },
+ {
+  "word": "and",
+  "start": 18.365,
+  "end": 18.585
+ },
+ {
+  "word": "finish",
+  "start": 18.585,
+  "end": 18.875
+ },
+ {
+  "word": "in",
+  "start": 18.875,
+  "end": 19.055
+ },
+ {
+  "word": "a",
+  "start": 19.055,
+  "end": 19.085
+ },
+ {
+  "word": "few",
+  "start": 19.085,
+  "end": 19.235
+ },
+ {
+  "word": "hours",
+  "start": 19.235,
+  "end": 19.465
+ },
+ {
+  "word": "what",
+  "start": 19.465,
+  "end": 19.652
+ },
+ {
+  "word": "takes",
+  "start": 19.652,
+  "end": 19.822
+ },
+ {
+  "word": "someone",
+  "start": 19.822,
+  "end": 20.252
+ },
+ {
+  "word": "else",
+  "start": 20.252,
+  "end": 20.492
+ },
+ {
+  "word": "a",
+  "start": 20.492,
+  "end": 20.552
+ },
+ {
+  "word": "week.",
+  "start": 20.552,
+  "end": 20.967
+ },
+ {
+  "word": "And",
+  "start": 20.967,
+  "end": 20.967
+ },
+ {
+  "word": "here's",
+  "start": 20.967,
+  "end": 21.081
+ },
+ {
+  "word": "where",
+  "start": 21.081,
+  "end": 21.411
+ },
+ {
+  "word": "it",
+  "start": 21.411,
+  "end": 21.611
+ },
+ {
+  "word": "gets",
+  "start": 21.611,
+  "end": 21.851
+ },
+ {
+  "word": "strange.",
+  "start": 21.851,
+  "end": 22.431
+ },
+ {
+  "word": "Once",
+  "start": 22.431,
+  "end": 22.558
+ },
+ {
+  "word": "they've",
+  "start": 22.558,
+  "end": 22.606
+ },
+ {
+  "word": "performed",
+  "start": 22.606,
+  "end": 23.236
+ },
+ {
+  "word": "at",
+  "start": 23.236,
+  "end": 23.236
+ },
+ {
+  "word": "that",
+  "start": 23.236,
+  "end": 23.456
+ },
+ {
+  "word": "level,",
+  "start": 23.456,
+  "end": 23.866
+ },
+ {
+  "word": "the",
+  "start": 23.866,
+  "end": 24.036
+ },
+ {
+  "word": "impossible",
+  "start": 24.036,
+  "end": 24.27
+ },
+ {
+  "word": "starts",
+  "start": 24.27,
+  "end": 24.62
+ },
+ {
+  "word": "feeling",
+  "start": 24.62,
+  "end": 25.06
+ },
+ {
+  "word": "normal.",
+  "start": 25.06,
+  "end": 25.65
+ },
+ {
+  "word": "They've",
+  "start": 25.65,
+  "end": 25.931
+ },
+ {
+  "word": "accidentally",
+  "start": 25.931,
+  "end": 26.681
+ },
+ {
+  "word": "set",
+  "start": 26.681,
+  "end": 26.891
+ },
+ {
+  "word": "the",
+  "start": 26.891,
+  "end": 27.041
+ },
+ {
+  "word": "bar",
+  "start": 27.041,
+  "end": 27.301
+ },
+ {
+  "word": "based",
+  "start": 27.301,
+  "end": 27.531
+ },
+ {
+  "word": "on",
+  "start": 27.531,
+  "end": 27.651
+ },
+ {
+  "word": "their",
+  "start": 27.651,
+  "end": 27.961
+ },
+ {
+  "word": "best",
+  "start": 27.961,
+  "end": 28.211
+ },
+ {
+  "word": "days.",
+  "start": 28.211,
+  "end": 28.531
+ },
+ {
+  "word": "So",
+  "start": 28.531,
+  "end": 28.664
+ },
+ {
+  "word": "when",
+  "start": 28.664,
+  "end": 28.714
+ },
+ {
+  "word": "the",
+  "start": 28.714,
+  "end": 28.854
+ },
+ {
+  "word": "next",
+  "start": 28.854,
+  "end": 29.104
+ },
+ {
+  "word": "day",
+  "start": 29.104,
+  "end": 29.284
+ },
+ {
+  "word": "comes",
+  "start": 29.284,
+  "end": 29.594
+ },
+ {
+  "word": "and",
+  "start": 29.594,
+  "end": 29.764
+ },
+ {
+  "word": "they",
+  "start": 29.764,
+  "end": 29.964
+ },
+ {
+  "word": "sit",
+  "start": 29.964,
+  "end": 30.254
+ },
+ {
+  "word": "at",
+  "start": 30.254,
+  "end": 30.334
+ },
+ {
+  "word": "their",
+  "start": 30.334,
+  "end": 30.574
+ },
+ {
+  "word": "desk,",
+  "start": 30.574,
+  "end": 31.163
+ },
+ {
+  "word": "knowing",
+  "start": 31.163,
+  "end": 31.233
+ },
+ {
+  "word": "exactly",
+  "start": 31.233,
+  "end": 31.713
+ },
+ {
+  "word": "what",
+  "start": 31.713,
+  "end": 31.983
+ },
+ {
+  "word": "needs",
+  "start": 31.983,
+  "end": 32.323
+ },
+ {
+  "word": "to",
+  "start": 32.323,
+  "end": 32.513
+ },
+ {
+  "word": "be",
+  "start": 32.513,
+  "end": 32.583
+ },
+ {
+  "word": "done,",
+  "start": 32.583,
+  "end": 32.973
+ },
+ {
+  "word": "but",
+  "start": 32.973,
+  "end": 33.141
+ },
+ {
+  "word": "spend",
+  "start": 33.141,
+  "end": 33.221
+ },
+ {
+  "word": "an",
+  "start": 33.221,
+  "end": 33.321
+ },
+ {
+  "word": "hour",
+  "start": 33.321,
+  "end": 33.591
+ },
+ {
+  "word": "on",
+  "start": 33.591,
+  "end": 33.721
+ },
+ {
+  "word": "their",
+  "start": 33.721,
+  "end": 34.171
+ },
+ {
+  "word": "phone",
+  "start": 34.171,
+  "end": 34.401
+ },
+ {
+  "word": "unable",
+  "start": 34.401,
+  "end": 34.811
+ },
+ {
+  "word": "to",
+  "start": 34.811,
+  "end": 34.991
+ },
+ {
+  "word": "start,",
+  "start": 34.991,
+  "end": 35.263
+ },
+ {
+  "word": "it",
+  "start": 35.263,
+  "end": 35.337
+ },
+ {
+  "word": "doesn't",
+  "start": 35.337,
+  "end": 35.727
+ },
+ {
+  "word": "feel",
+  "start": 35.727,
+  "end": 35.847
+ },
+ {
+  "word": "like",
+  "start": 35.847,
+  "end": 36.067
+ },
+ {
+  "word": "procrastination.",
+  "start": 36.067,
+  "end": 36.926
+ },
+ {
+  "word": "It",
+  "start": 36.926,
+  "end": 37.024
+ },
+ {
+  "word": "feels",
+  "start": 37.024,
+  "end": 37.064
+ },
+ {
+  "word": "like",
+  "start": 37.064,
+  "end": 37.284
+ },
+ {
+  "word": "falling",
+  "start": 37.284,
+  "end": 37.664
+ },
+ {
+  "word": "short",
+  "start": 37.664,
+  "end": 37.954
+ },
+ {
+  "word": "of",
+  "start": 37.954,
+  "end": 38.044
+ },
+ {
+  "word": "a",
+  "start": 38.044,
+  "end": 38.094
+ },
+ {
+  "word": "standard",
+  "start": 38.094,
+  "end": 38.614
+ },
+ {
+  "word": "they've",
+  "start": 38.614,
+  "end": 38.904
+ },
+ {
+  "word": "already",
+  "start": 38.904,
+  "end": 39.174
+ },
+ {
+  "word": "proven",
+  "start": 39.174,
+  "end": 39.634
+ },
+ {
+  "word": "they",
+  "start": 39.634,
+  "end": 39.934
+ },
+ {
+  "word": "can",
+  "start": 39.934,
+  "end": 40.164
+ },
+ {
+  "word": "reach.",
+  "start": 40.164,
+  "end": 40.417
+ },
+ {
+  "word": "That's",
+  "start": 40.417,
+  "end": 40.717
+ },
+ {
+  "word": "the",
+  "start": 40.717,
+  "end": 40.947
+ },
+ {
+  "word": "ADHD",
+  "start": 40.947,
+  "end": 41.247
+ },
+ {
+  "word": "ambition",
+  "start": 41.247,
+  "end": 41.857
+ },
+ {
+  "word": "gap.",
+  "start": 41.857,
+  "end": 42.317
+ },
+ {
+  "word": "Once",
+  "start": 42.317,
+  "end": 42.552
+ },
+ {
+  "word": "they've",
+  "start": 42.552,
+  "end": 42.6
+ },
+ {
+  "word": "seen",
+  "start": 42.6,
+  "end": 42.71
+ },
+ {
+  "word": "what",
+  "start": 42.71,
+  "end": 43.03
+ },
+ {
+  "word": "they",
+  "start": 43.03,
+  "end": 43.31
+ },
+ {
+  "word": "can",
+  "start": 43.31,
+  "end": 43.53
+ },
+ {
+  "word": "do",
+  "start": 43.53,
+  "end": 43.69
+ },
+ {
+  "word": "on",
+  "start": 43.69,
+  "end": 43.93
+ },
+ {
+  "word": "their",
+  "start": 43.93,
+  "end": 44.09
+ },
+ {
+  "word": "their",
+  "start": 44.09,
+  "end": 44.5
+ },
+ {
+  "word": "best",
+  "start": 44.5,
+  "end": 44.68
+ },
+ {
+  "word": "days,",
+  "start": 44.68,
+  "end": 44.971
+ },
+ {
+  "word": "it's",
+  "start": 44.971,
+  "end": 45.131
+ },
+ {
+  "word": "hard",
+  "start": 45.131,
+  "end": 45.321
+ },
+ {
+  "word": "to",
+  "start": 45.321,
+  "end": 45.461
+ },
+ {
+  "word": "accept",
+  "start": 45.461,
+  "end": 45.781
+ },
+ {
+  "word": "what",
+  "start": 45.781,
+  "end": 45.951
+ },
+ {
+  "word": "they",
+  "start": 45.951,
+  "end": 46.101
+ },
+ {
+  "word": "can",
+  "start": 46.101,
+  "end": 46.201
+ },
+ {
+  "word": "do",
+  "start": 46.201,
+  "end": 46.361
+ },
+ {
+  "word": "on",
+  "start": 46.221,
+  "end": 46.401
+ },
+ {
+  "word": "their",
+  "start": 46.401,
+  "end": 46.591
+ },
+ {
+  "word": "worst.",
+  "start": 46.591,
+  "end": 47.041
+ }
+]

@@ -1,0 +1,1569 @@
+{
+  "fps": 30,
+  "durationInFrames": 1416,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "The {Ambitious} ADHD"
+    },
+    {
+      "start": 63,
+      "header": "Big wins feel like {failures}"
+    },
+    {
+      "start": 213,
+      "header": "Everyone says {incredible}"
+    },
+    {
+      "start": 362,
+      "header": "They know what they're {capable} of"
+    },
+    {
+      "start": 463,
+      "header": "Best days: {hours}, not a week"
+    },
+    {
+      "start": 627,
+      "header": "The impossible feels {normal}"
+    },
+    {
+      "start": 767,
+      "header": "The {bar} moves up",
+      "subtitle": "(set by their best days)"
+    },
+    {
+      "start": 853,
+      "header": "{Next} day, same desk"
+    },
+    {
+      "start": 1055,
+      "header": "Not {procrastination}"
+    },
+    {
+      "start": 1105,
+      "header": "Falling short of their {own} standard"
+    },
+    {
+      "start": 1210,
+      "header": "The ADHD {ambition gap}"
+    },
+    {
+      "start": 1267,
+      "header": "Best days vs {worst} days"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 1,
+      "word": "The",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "celebrate",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "drop"
+        }
+      ],
+      "props": [
+        {
+          "id": "trophy",
+          "x": 540,
+          "y": 470,
+          "text": "WIN",
+          "enter": "grow"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "trophy",
+          "until": 63
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "word": "Ambitious",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "AMBITIOUS",
+          "x": 540,
+          "y": 700,
+          "size": 90,
+          "until": 44
+        }
+      ]
+    },
+    {
+      "frame": 42,
+      "word": "ADHD.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "wide"
+        }
+      ],
+      "camera": {
+        "focus": {
+          "x": 540,
+          "y": 1000
+        },
+        "scale": 1.4,
+        "frames": 8
+      }
+    },
+    {
+      "frame": 54,
+      "camera": "reset"
+    },
+    {
+      "frame": 63,
+      "word": "The",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "trophy",
+          "x": 760,
+          "y": 1500,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 68,
+      "word": "weirdest",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 97,
+      "word": "ambitious",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "ambitious",
+          "labelAt": {
+            "x": 300,
+            "y": 560
+          },
+          "until": 128
+        }
+      ]
+    },
+    {
+      "frame": 128,
+      "word": "ADHD",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "normal",
+          "mouth": "smile",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 154,
+      "word": "biggest",
+      "props": [
+        {
+          "id": "trophy",
+          "scale": 1.4
+        }
+      ]
+    },
+    {
+      "frame": 166,
+      "word": "wins",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "trophy",
+          "until": 195
+        }
+      ]
+    },
+    {
+      "frame": 178,
+      "word": "feel",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 197,
+      "word": "failures.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "teary",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "trophy",
+          "until": 213
+        },
+        {
+          "type": "Stamp",
+          "text": "FAILURE?",
+          "x": 540,
+          "y": 700,
+          "size": 90,
+          "color": "#D7263D",
+          "until": 213
+        }
+      ]
+    },
+    {
+      "frame": 213,
+      "word": "They",
+      "props": [
+        {
+          "id": "trophy",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "friend",
+          "x": 140,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "left"
+        },
+        {
+          "id": "partner",
+          "x": 940,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 217,
+      "word": "accomplish",
+      "props": [
+        {
+          "id": "trophy",
+          "x": 540,
+          "y": 520,
+          "text": "WIN",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 241,
+      "word": "everyone",
+      "characters": [
+        {
+          "id": "friend",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        },
+        {
+          "id": "partner",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "friend",
+          "until": 270
+        },
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "partner",
+          "until": 270
+        }
+      ]
+    },
+    {
+      "frame": 254,
+      "word": "around",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "friend",
+          "text": "Amazing!",
+          "side": "right",
+          "until": 285
+        }
+      ]
+    },
+    {
+      "frame": 265,
+      "word": "them",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "partner",
+          "text": "Wow!",
+          "side": "left",
+          "until": 285
+        }
+      ]
+    },
+    {
+      "frame": 287,
+      "word": "incredible",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "INCREDIBLE",
+          "x": 540,
+          "y": 760,
+          "size": 88,
+          "until": 305
+        }
+      ]
+    },
+    {
+      "frame": 306,
+      "word": "still",
+      "props": [
+        {
+          "id": "trophy",
+          "exit": "sink"
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "fade"
+        },
+        {
+          "id": "partner",
+          "exit": "fade"
+        },
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "side",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 320,
+      "word": "like",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "more?",
+          "side": "right",
+          "until": 362
+        }
+      ]
+    },
+    {
+      "frame": 344,
+      "word": "have",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 355,
+      "word": "more.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "MORE.",
+          "x": 540,
+          "y": 740,
+          "size": 100,
+          "until": 362
+        }
+      ]
+    },
+    {
+      "frame": 362,
+      "word": "Because",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ],
+      "speaker": "host"
+    },
+    {
+      "frame": 377,
+      "word": "isn't",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 401,
+      "word": "don't",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 421,
+      "word": "they're",
+      "props": [
+        {
+          "id": "target",
+          "x": 760,
+          "y": 620,
+          "text": "BEST",
+          "enter": "drop"
+        }
+      ]
+    },
+    {
+      "frame": 432,
+      "word": "capable",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "target",
+          "until": 463
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 446,
+      "word": "they've",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 451,
+      "word": "seen",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "seen it",
+          "side": "right",
+          "until": 463
+        }
+      ]
+    },
+    {
+      "frame": 463,
+      "word": "There",
+      "props": [
+        {
+          "id": "target",
+          "exit": "fade"
+        },
+        {
+          "id": "laptop",
+          "x": 300,
+          "y": 1330,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "sitDesk",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 466,
+      "word": "are",
+      "props": [
+        {
+          "id": "cal",
+          "type": "calendar",
+          "x": 760,
+          "y": 560,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 489,
+      "word": "brain",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "host",
+          "until": 625
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 498,
+      "word": "clicks,",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "CLICK!",
+          "x": 540,
+          "y": 700,
+          "size": 110,
+          "until": 515
+        }
+      ]
+    },
+    {
+      "frame": 516,
+      "word": "build,",
+      "props": [
+        {
+          "id": "cal",
+          "exit": "pop"
+        },
+        {
+          "id": "c1",
+          "type": "card",
+          "x": 760,
+          "y": 520,
+          "text": "BUILT",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 533,
+      "word": "create,",
+      "props": [
+        {
+          "id": "c2",
+          "type": "card",
+          "x": 760,
+          "y": 640,
+          "text": "CREATED",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 555,
+      "word": "finish",
+      "props": [
+        {
+          "id": "c3",
+          "type": "card",
+          "x": 760,
+          "y": 760,
+          "text": "FINISHED",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 570,
+      "word": "few",
+      "props": [
+        {
+          "id": "clk",
+          "type": "clock",
+          "variant": "skip",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 575,
+      "word": "hours",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "A FEW HOURS",
+          "x": 540,
+          "y": 760,
+          "size": 76,
+          "until": 589
+        }
+      ]
+    },
+    {
+      "frame": 592,
+      "word": "someone",
+      "props": [
+        {
+          "id": "c1",
+          "exit": "pop"
+        },
+        {
+          "id": "c2",
+          "exit": "pop"
+        },
+        {
+          "id": "c3",
+          "exit": "pop"
+        },
+        {
+          "id": "clk",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "x": 780,
+          "flip": true,
+          "pose": "sitDesk",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 612,
+      "word": "a",
+      "props": [
+        {
+          "id": "wk",
+          "type": "calendar",
+          "x": 540,
+          "y": 560,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 614,
+      "word": "week.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "A WEEK",
+          "x": 540,
+          "y": 760,
+          "size": 90,
+          "until": 627
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 627,
+      "word": "And",
+      "props": [
+        {
+          "id": "wk",
+          "exit": "pop"
+        },
+        {
+          "id": "laptop",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "friend",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "speaker": "host"
+    },
+    {
+      "frame": 630,
+      "word": "where",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "pose": "handOnChin"
+        }
+      ]
+    },
+    {
+      "frame": 653,
+      "word": "strange.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 672
+        }
+      ]
+    },
+    {
+      "frame": 670,
+      "word": "Once",
+      "camera": {
+        "focus": {
+          "x": 300,
+          "y": 930
+        },
+        "scale": 1,
+        "frames": 4
+      },
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 676,
+      "word": "performed",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "host",
+          "until": 715
+        }
+      ]
+    },
+    {
+      "frame": 701,
+      "word": "level,",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "LEVEL UP",
+          "x": 540,
+          "y": 700,
+          "size": 96,
+          "until": 715
+        }
+      ]
+    },
+    {
+      "frame": 719,
+      "word": "impossible",
+      "camera": "reset",
+      "props": [
+        {
+          "id": "boulder",
+          "x": 540,
+          "y": 1470,
+          "layer": "back",
+          "enter": "grow"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 726,
+      "word": "starts",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "boulder",
+          "label": "impossible",
+          "labelAt": {
+            "x": 540,
+            "y": 1040
+          },
+          "until": 738
+        }
+      ]
+    },
+    {
+      "frame": 736,
+      "word": "feeling",
+      "props": [
+        {
+          "id": "boulder",
+          "scale": 0.45,
+          "y": 1580
+        }
+      ]
+    },
+    {
+      "frame": 749,
+      "word": "normal.",
+      "props": [
+        {
+          "id": "boulder",
+          "exit": "sink"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NORMAL",
+          "x": 540,
+          "y": 740,
+          "size": 100,
+          "until": 767
+        }
+      ]
+    },
+    {
+      "frame": 767,
+      "word": "They've",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "shrug",
+          "eyes": "wide",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 775,
+      "word": "accidentally",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 800
+        }
+      ]
+    },
+    {
+      "frame": 798,
+      "word": "set",
+      "props": [
+        {
+          "id": "bars",
+          "text": "90,10",
+          "variant": "Best day,Normal day",
+          "x": 760,
+          "y": 1300,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 809,
+      "word": "bar",
+      "props": [
+        {
+          "id": "bars",
+          "text": "90,90",
+          "variant": "Best day,The bar"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bars",
+          "until": 853
+        }
+      ]
+    },
+    {
+      "frame": 836,
+      "word": "best",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 844,
+      "word": "days.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "BEST DAYS",
+          "x": 540,
+          "y": 760,
+          "size": 90,
+          "until": 853
+        }
+      ]
+    },
+    {
+      "frame": 853,
+      "word": "So",
+      "props": [
+        {
+          "id": "bars",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 863,
+      "word": "next",
+      "props": [
+        {
+          "id": "nd",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "NEXT DAY",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 890,
+      "word": "they",
+      "props": [
+        {
+          "id": "nd",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "sitDesk",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 915,
+      "word": "desk,",
+      "props": [
+        {
+          "id": "laptop",
+          "x": 540,
+          "y": 1330,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 932,
+      "word": "knowing",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 949,
+      "word": "what",
+      "props": [
+        {
+          "id": "plan",
+          "type": "note",
+          "x": 800,
+          "y": 560,
+          "text": "THE PLAN",
+          "rotate": 5,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 975,
+      "word": "done,",
+      "props": [
+        {
+          "id": "chk",
+          "type": "checkbox",
+          "x": 800,
+          "y": 780,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 987,
+      "word": "but",
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "plan",
+          "until": 1055
+        },
+        {
+          "type": "GreyOut",
+          "target": "chk",
+          "until": 1055
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "holdPhone",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 992,
+      "word": "spend",
+      "props": [
+        {
+          "id": "phone",
+          "x": 240,
+          "y": 560,
+          "enter": "float"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "phone",
+          "until": 1055
+        }
+      ]
+    },
+    {
+      "frame": 997,
+      "word": "hour",
+      "props": [
+        {
+          "id": "clk2",
+          "type": "clock",
+          "variant": "skip",
+          "x": 540,
+          "y": 400,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1030,
+      "word": "unable",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "wobbly"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 1050
+        }
+      ]
+    },
+    {
+      "frame": 1047,
+      "word": "start,",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "can't start",
+          "labelAt": {
+            "x": 540,
+            "y": 600
+          },
+          "until": 1055
+        }
+      ]
+    },
+    {
+      "frame": 1055,
+      "word": "it",
+      "props": [
+        {
+          "id": "phone",
+          "exit": "pop"
+        },
+        {
+          "id": "clk2",
+          "exit": "pop"
+        },
+        {
+          "id": "plan",
+          "exit": "pop"
+        },
+        {
+          "id": "chk",
+          "exit": "pop"
+        },
+        {
+          "id": "laptop",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 1069,
+      "word": "feel",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "it's not laziness...",
+          "side": "right",
+          "until": 1105
+        }
+      ]
+    },
+    {
+      "frame": 1080,
+      "word": "procrastination.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 1105,
+      "word": "It",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "slumped",
+          "eyes": "side",
+          "mouth": "frown"
+        }
+      ],
+      "props": [
+        {
+          "id": "std",
+          "type": "bars",
+          "text": "90,30",
+          "variant": "Standard,Today",
+          "x": 760,
+          "y": 1300,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1116,
+      "word": "falling",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary"
+        }
+      ]
+    },
+    {
+      "frame": 1127,
+      "word": "short",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "std",
+          "label": "the gap",
+          "labelAt": {
+            "x": 760,
+            "y": 1010
+          },
+          "until": 1140
+        }
+      ]
+    },
+    {
+      "frame": 1140,
+      "word": "standard",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "std",
+          "until": 1210
+        }
+      ]
+    },
+    {
+      "frame": 1165,
+      "word": "already",
+      "props": [
+        {
+          "id": "trophy",
+          "x": 540,
+          "y": 470,
+          "text": "WIN",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 1173,
+      "word": "proven",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "PROVEN",
+          "x": 540,
+          "y": 700,
+          "size": 96,
+          "until": 1198
+        }
+      ]
+    },
+    {
+      "frame": 1196,
+      "word": "can",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 1202,
+      "word": "reach.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 1210,
+      "word": "That's",
+      "props": [
+        {
+          "id": "trophy",
+          "exit": "pop"
+        },
+        {
+          "id": "std",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 200,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "brain",
+          "x": 830,
+          "flip": true,
+          "pose": "wave",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "pop"
+        }
+      ],
+      "speaker": "brain"
+    },
+    {
+      "frame": 1219,
+      "word": "the",
+      "characters": [
+        {
+          "id": "brain",
+          "pose": "pointing"
+        }
+      ]
+    },
+    {
+      "frame": 1235,
+      "word": "ambition",
+      "props": [
+        {
+          "id": "gap",
+          "type": "bars",
+          "text": "95,20",
+          "variant": "Best,Worst",
+          "x": 540,
+          "y": 1250,
+          "scale": 0.65,
+          "enter": "grow"
+        }
+      ]
+    },
+    {
+      "frame": 1253,
+      "word": "gap.",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "gap",
+          "label": "the ambition gap",
+          "labelAt": {
+            "x": 540,
+            "y": 960
+          },
+          "until": 1267
+        }
+      ]
+    },
+    {
+      "frame": 1267,
+      "word": "Once",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        },
+        {
+          "id": "brain",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 1276,
+      "word": "seen",
+      "camera": {
+        "focus": {
+          "x": 540,
+          "y": 1200
+        },
+        "scale": 1.2,
+        "frames": 18
+      },
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 1297,
+      "word": "can",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "gap",
+          "until": 1340
+        }
+      ]
+    },
+    {
+      "frame": 1333,
+      "word": "best",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 1347,
+      "word": "it's",
+      "camera": "reset",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "side",
+          "mouth": "frown"
+        },
+        {
+          "id": "brain",
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 1361,
+      "word": "accept",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "teary",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 1384,
+      "word": "on",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "worst days",
+          "labelAt": {
+            "x": 200,
+            "y": 600
+          },
+          "until": 1416
+        }
+      ]
+    },
+    {
+      "frame": 1395,
+      "word": "worst.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    }
+  ]
+}
