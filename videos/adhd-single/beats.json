@@ -1,0 +1,1201 @@
+{
+  "fps": 30,
+  "durationInFrames": 1138,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "Single for {years}"
+    },
+    {
+      "start": 94,
+      "header": "Not for lack of {love}"
+    },
+    {
+      "start": 137,
+      "header": "They know {who they are}"
+    },
+    {
+      "start": 180,
+      "header": "Their own {world}",
+      "subtitle": "(routines & priorities)"
+    },
+    {
+      "start": 249,
+      "header": "No one to {complete} them"
+    },
+    {
+      "start": 306,
+      "header": "New people {add}"
+    },
+    {
+      "start": 406,
+      "header": "Still {figuring} it out",
+      "subtitle": "(feels very different)"
+    },
+    {
+      "start": 496,
+      "header": "Smarter. More {alive}."
+    },
+    {
+      "start": 585,
+      "header": "Suddenly {exciting}"
+    },
+    {
+      "start": 721,
+      "header": "A new {version} of themselves"
+    },
+    {
+      "start": 783,
+      "header": "Big changes hit {hard}"
+    },
+    {
+      "start": 971,
+      "header": "Falling for who you {become}"
+    },
+    {
+      "start": 1074,
+      "header": "{Follow} along"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "Some",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed",
+          "enter": "fade"
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "word": "stay",
+      "props": [
+        {
+          "id": "cal",
+          "type": "calendar",
+          "variant": "same",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 33,
+      "word": "years",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "YEARS",
+          "x": 540,
+          "y": 780,
+          "size": 96,
+          "until": 60
+        }
+      ]
+    },
+    {
+      "frame": 60,
+      "word": "no",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 67,
+      "word": "excites",
+      "props": [
+        {
+          "id": "cal",
+          "exit": "pop"
+        },
+        {
+          "id": "bolt",
+          "x": 780,
+          "y": 560,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "bolt",
+          "until": 94
+        }
+      ]
+    },
+    {
+      "frame": 82,
+      "word": "them",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 88,
+      "word": "enough.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "NO SPARK",
+          "x": 540,
+          "y": 740,
+          "size": 90,
+          "until": 94
+        }
+      ]
+    },
+    {
+      "frame": 94,
+      "word": "Not",
+      "props": [
+        {
+          "id": "bolt",
+          "exit": "sink"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 101,
+      "word": "because",
+      "props": [
+        {
+          "id": "heart",
+          "x": 540,
+          "y": 520,
+          "enter": "float"
+        }
+      ]
+    },
+    {
+      "frame": 129,
+      "word": "want",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "heart",
+          "until": 137
+        }
+      ]
+    },
+    {
+      "frame": 136,
+      "word": "love.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 160
+        }
+      ]
+    },
+    {
+      "frame": 137,
+      "word": "They",
+      "props": [
+        {
+          "id": "heart",
+          "exit": "fade"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 150,
+      "word": "already",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "body",
+          "label": "I know who I am",
+          "labelAt": {
+            "x": 540,
+            "y": 760
+          },
+          "until": 180
+        }
+      ]
+    },
+    {
+      "frame": 170,
+      "word": "who",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 175,
+      "word": "They",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 207,
+      "word": "routines,",
+      "props": [
+        {
+          "id": "alarm",
+          "x": 780,
+          "y": 560,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 231,
+      "word": "priorities,",
+      "props": [
+        {
+          "id": "list",
+          "type": "note",
+          "x": 540,
+          "y": 470,
+          "text": "PRIORITIES",
+          "rotate": -4,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 247,
+      "word": "and",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 269,
+      "word": "looking",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 303,
+      "word": "complete",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "ALREADY WHOLE",
+          "x": 540,
+          "y": 780,
+          "size": 70,
+          "until": 308
+        }
+      ]
+    },
+    {
+      "frame": 306,
+      "word": "So",
+      "characters": [
+        {
+          "id": "partner",
+          "x": 780,
+          "flip": true,
+          "pose": "wave",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ],
+      "props": [
+        {
+          "id": "alarm",
+          "exit": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 343,
+      "word": "along,",
+      "characters": [
+        {
+          "id": "partner",
+          "x": 650,
+          "slide": true,
+          "slideFrames": 20,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "frame": 359,
+      "word": "add",
+      "props": [
+        {
+          "id": "plus",
+          "type": "card",
+          "x": 540,
+          "y": 450,
+          "text": "+ one more thing",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 381,
+      "word": "but",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 400,
+      "word": "change",
+      "props": [
+        {
+          "id": "plus",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "body",
+          "label": "still me",
+          "labelAt": {
+            "x": 300,
+            "y": 760
+          },
+          "until": 406
+        }
+      ]
+    },
+    {
+      "frame": 406,
+      "word": "But",
+      "cut": true,
+      "props": [
+        {
+          "id": "list",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "partner",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": false,
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 417,
+      "word": "someone",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "who am I?",
+          "side": "right",
+          "until": 470
+        }
+      ]
+    },
+    {
+      "frame": 440,
+      "word": "figuring",
+      "props": [
+        {
+          "id": "mag",
+          "type": "magnifier",
+          "x": 800,
+          "y": 620,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "pose": "shrug",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 454,
+      "word": "themselves",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "figuring it out",
+          "labelAt": {
+            "x": 540,
+            "y": 600
+          },
+          "until": 483
+        }
+      ]
+    },
+    {
+      "frame": 483,
+      "word": "very",
+      "props": [
+        {
+          "id": "mag",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "partner",
+          "x": 780,
+          "flip": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "left"
+        }
+      ]
+    },
+    {
+      "frame": 488,
+      "word": "different.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "DIFFERENT",
+          "x": 540,
+          "y": 740,
+          "size": 92,
+          "until": 496
+        }
+      ]
+    },
+    {
+      "frame": 496,
+      "word": "Someone",
+      "characters": [
+        {
+          "id": "partner",
+          "pose": "wave",
+          "eyes": "hearts",
+          "mouth": "smile"
+        },
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 541,
+      "word": "smarter,",
+      "props": [
+        {
+          "id": "bulb",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bulb",
+          "until": 556
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 556,
+      "word": "confident,",
+      "props": [
+        {
+          "id": "bulb",
+          "exit": "pop"
+        },
+        {
+          "id": "gauge",
+          "variant": "full",
+          "text": "CONFIDENT",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "armsCrossed"
+        }
+      ]
+    },
+    {
+      "frame": 574,
+      "word": "alive.",
+      "props": [
+        {
+          "id": "gauge",
+          "exit": "pop"
+        },
+        {
+          "id": "bat",
+          "type": "battery",
+          "text": "100%",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 585
+        }
+      ]
+    },
+    {
+      "frame": 585,
+      "word": "And",
+      "props": [
+        {
+          "id": "bat",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 610,
+      "word": "person",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "partner",
+          "part": "head",
+          "label": "that person",
+          "labelAt": {
+            "x": 780,
+            "y": 600
+          },
+          "until": 622
+        }
+      ]
+    },
+    {
+      "frame": 620,
+      "word": "becomes",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "partner",
+          "until": 664
+        }
+      ]
+    },
+    {
+      "frame": 632,
+      "word": "incredibly",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "EXCITING",
+          "x": 540,
+          "y": 740,
+          "size": 96,
+          "until": 649
+        },
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "partner",
+          "until": 664
+        }
+      ]
+    },
+    {
+      "frame": 649,
+      "word": "exciting,",
+      "camera": {
+        "focus": {
+          "x": 540,
+          "y": 1000
+        },
+        "scale": 1.4,
+        "frames": 14
+      },
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "wide"
+        },
+        {
+          "id": "partner",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 662,
+      "word": "because",
+      "camera": "reset",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 690,
+      "word": "getting",
+      "fx": [
+        {
+          "type": "SpeechBubble",
+          "target": "host",
+          "text": "Nice to meet you!",
+          "side": "right",
+          "until": 721
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "wave"
+        }
+      ]
+    },
+    {
+      "frame": 721,
+      "word": "They're",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "wide",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 733,
+      "word": "discovering",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "side": "right",
+          "until": 756
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 754,
+      "word": "a",
+      "fx": [
+        {
+          "type": "GhostTwin",
+          "target": "host",
+          "color": "blue",
+          "dx": -80,
+          "until": 783
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile",
+          "pose": "celebrate"
+        }
+      ]
+    },
+    {
+      "frame": 763,
+      "word": "version",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "new version of me",
+          "labelAt": {
+            "x": 300,
+            "y": 600
+          },
+          "until": 783
+        }
+      ]
+    },
+    {
+      "frame": 778,
+      "word": "themselves.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 783
+        }
+      ]
+    },
+    {
+      "frame": 783,
+      "word": "That's",
+      "characters": [
+        {
+          "id": "partner",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "props": [
+        {
+          "id": "zap",
+          "type": "bolt",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 800,
+      "word": "attraction",
+      "props": [
+        {
+          "id": "zap",
+          "exit": "pop"
+        },
+        {
+          "id": "heart",
+          "x": 540,
+          "y": 520,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 818,
+      "word": "hits",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "HITS HARD",
+          "x": 540,
+          "y": 740,
+          "size": 96,
+          "until": 838
+        }
+      ]
+    },
+    {
+      "frame": 829,
+      "word": "hard",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "spiral",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 847,
+      "word": "big",
+      "props": [
+        {
+          "id": "heart",
+          "exit": "pop"
+        },
+        {
+          "id": "chg",
+          "type": "card",
+          "x": 540,
+          "y": 400,
+          "text": "BIG LIFE CHANGE",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "wide",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 880,
+      "word": "starting",
+      "props": [
+        {
+          "id": "chg",
+          "text": "STARTING COLLEGE"
+        },
+        {
+          "id": "lap",
+          "type": "laptop",
+          "x": 780,
+          "y": 1500,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 902,
+      "word": "moving",
+      "props": [
+        {
+          "id": "chg",
+          "text": "MOVING SOMEWHERE NEW"
+        },
+        {
+          "id": "lap",
+          "exit": "pop"
+        },
+        {
+          "id": "door",
+          "x": 780,
+          "y": 1440,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 400,
+          "slide": true,
+          "slideFrames": 20,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "frame": 941,
+      "word": "coming",
+      "props": [
+        {
+          "id": "chg",
+          "text": "A BREAKUP"
+        },
+        {
+          "id": "door",
+          "exit": "pop"
+        },
+        {
+          "id": "heart2",
+          "type": "heart",
+          "x": 780,
+          "y": 1500,
+          "scale": 0.8,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "slumped",
+          "eyes": "teary",
+          "mouth": "frown"
+        }
+      ],
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "heart2",
+          "until": 971
+        }
+      ]
+    },
+    {
+      "frame": 971,
+      "word": "You're",
+      "props": [
+        {
+          "id": "chg",
+          "exit": "pop"
+        },
+        {
+          "id": "heart2",
+          "exit": "fade"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        },
+        {
+          "id": "partner",
+          "x": 780,
+          "flip": true,
+          "pose": "wave",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "right"
+        }
+      ]
+    },
+    {
+      "frame": 991,
+      "word": "falling",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 1019
+        }
+      ]
+    },
+    {
+      "frame": 1011,
+      "word": "person.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "partner",
+          "until": 1019
+        }
+      ]
+    },
+    {
+      "frame": 1017,
+      "word": "You're",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side"
+        },
+        {
+          "id": "partner",
+          "pose": "neutral"
+        }
+      ]
+    },
+    {
+      "frame": 1045,
+      "word": "who",
+      "fx": [
+        {
+          "type": "GhostTwin",
+          "target": "host",
+          "color": "blue",
+          "dx": -80,
+          "until": 1074
+        }
+      ]
+    },
+    {
+      "frame": 1055,
+      "word": "become",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "host",
+          "until": 1074
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 1065,
+      "word": "around",
+      "characters": [
+        {
+          "id": "partner",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 1074,
+      "word": "If",
+      "characters": [
+        {
+          "id": "partner",
+          "exit": "right"
+        },
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "wave",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 1092,
+      "word": "sense",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 1114,
+      "word": "follow",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "FOLLOW",
+          "x": 540,
+          "y": 720,
+          "size": 110,
+          "until": 1138
+        },
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 1138
+        }
+      ]
+    }
+  ]
+}

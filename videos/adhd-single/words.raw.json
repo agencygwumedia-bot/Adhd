@@ -1,0 +1,737 @@
+[
+ {
+  "word": "Some",
+  "start": 0.09,
+  "end": 0.21
+ },
+ {
+  "word": "people",
+  "start": 0.21,
+  "end": 0.52
+ },
+ {
+  "word": "stay",
+  "start": 0.52,
+  "end": 0.73
+ },
+ {
+  "word": "single",
+  "start": 0.73,
+  "end": 1.12
+ },
+ {
+  "word": "for",
+  "start": 1.12,
+  "end": 1.19
+ },
+ {
+  "word": "years",
+  "start": 1.19,
+  "end": 1.52
+ },
+ {
+  "word": "because",
+  "start": 1.52,
+  "end": 1.8
+ },
+ {
+  "word": "almost",
+  "start": 1.8,
+  "end": 2.07
+ },
+ {
+  "word": "no",
+  "start": 2.07,
+  "end": 2.16
+ },
+ {
+  "word": "one",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "word": "excites",
+  "start": 2.32,
+  "end": 2.81
+ },
+ {
+  "word": "them",
+  "start": 2.81,
+  "end": 3.02
+ },
+ {
+  "word": "enough.",
+  "start": 3.02,
+  "end": 3.76
+ },
+ {
+  "word": "Not",
+  "start": 3.76,
+  "end": 3.98
+ },
+ {
+  "word": "because",
+  "start": 3.98,
+  "end": 4.36
+ },
+ {
+  "word": "they",
+  "start": 4.36,
+  "end": 4.6
+ },
+ {
+  "word": "don't",
+  "start": 4.6,
+  "end": 4.9
+ },
+ {
+  "word": "want",
+  "start": 4.9,
+  "end": 5.14
+ },
+ {
+  "word": "love.",
+  "start": 5.14,
+  "end": 5.6
+ },
+ {
+  "word": "They",
+  "start": 5.6,
+  "end": 5.9
+ },
+ {
+  "word": "just",
+  "start": 5.9,
+  "end": 6.06
+ },
+ {
+  "word": "already",
+  "start": 6.06,
+  "end": 6.47
+ },
+ {
+  "word": "know",
+  "start": 6.47,
+  "end": 6.7
+ },
+ {
+  "word": "who",
+  "start": 6.7,
+  "end": 6.87
+ },
+ {
+  "word": "they",
+  "start": 6.87,
+  "end": 7.1
+ },
+ {
+  "word": "are.",
+  "start": 7.1,
+  "end": 7.5
+ },
+ {
+  "word": "They",
+  "start": 7.5,
+  "end": 7.77
+ },
+ {
+  "word": "have",
+  "start": 7.77,
+  "end": 8.04
+ },
+ {
+  "word": "their",
+  "start": 8.04,
+  "end": 8.38
+ },
+ {
+  "word": "routines,",
+  "start": 8.38,
+  "end": 9.05
+ },
+ {
+  "word": "their",
+  "start": 9.05,
+  "end": 9.39
+ },
+ {
+  "word": "priorities,",
+  "start": 9.39,
+  "end": 10.29
+ },
+ {
+  "word": "and",
+  "start": 10.29,
+  "end": 10.42
+ },
+ {
+  "word": "they're",
+  "start": 10.42,
+  "end": 10.87
+ },
+ {
+  "word": "not",
+  "start": 10.87,
+  "end": 11.02
+ },
+ {
+  "word": "looking",
+  "start": 11.02,
+  "end": 11.46
+ },
+ {
+  "word": "for",
+  "start": 11.46,
+  "end": 11.62
+ },
+ {
+  "word": "someone",
+  "start": 11.62,
+  "end": 12.04
+ },
+ {
+  "word": "to",
+  "start": 12.04,
+  "end": 12.16
+ },
+ {
+  "word": "complete",
+  "start": 12.16,
+  "end": 12.5
+ },
+ {
+  "word": "them.",
+  "start": 12.5,
+  "end": 13.1
+ },
+ {
+  "word": "So",
+  "start": 13.1,
+  "end": 13.22
+ },
+ {
+  "word": "when",
+  "start": 13.22,
+  "end": 13.46
+ },
+ {
+  "word": "someone",
+  "start": 13.46,
+  "end": 13.87
+ },
+ {
+  "word": "new",
+  "start": 13.87,
+  "end": 14.05
+ },
+ {
+  "word": "comes",
+  "start": 14.05,
+  "end": 14.34
+ },
+ {
+  "word": "along,",
+  "start": 14.34,
+  "end": 14.76
+ },
+ {
+  "word": "they",
+  "start": 14.76,
+  "end": 15.04
+ },
+ {
+  "word": "add",
+  "start": 15.04,
+  "end": 15.16
+ },
+ {
+  "word": "to",
+  "start": 15.16,
+  "end": 15.27
+ },
+ {
+  "word": "that",
+  "start": 15.27,
+  "end": 15.52
+ },
+ {
+  "word": "world,",
+  "start": 15.52,
+  "end": 15.92
+ },
+ {
+  "word": "but",
+  "start": 15.92,
+  "end": 16.11
+ },
+ {
+  "word": "they",
+  "start": 16.11,
+  "end": 16.34
+ },
+ {
+  "word": "don't",
+  "start": 16.34,
+  "end": 16.56
+ },
+ {
+  "word": "change",
+  "start": 16.56,
+  "end": 16.87
+ },
+ {
+  "word": "it.",
+  "start": 16.87,
+  "end": 17.36
+ },
+ {
+  "word": "But",
+  "start": 17.36,
+  "end": 17.52
+ },
+ {
+  "word": "when",
+  "start": 17.52,
+  "end": 17.74
+ },
+ {
+  "word": "someone",
+  "start": 17.74,
+  "end": 18.16
+ },
+ {
+  "word": "is",
+  "start": 18.16,
+  "end": 18.24
+ },
+ {
+  "word": "still",
+  "start": 18.24,
+  "end": 18.52
+ },
+ {
+  "word": "figuring",
+  "start": 18.52,
+  "end": 18.97
+ },
+ {
+  "word": "themselves",
+  "start": 18.97,
+  "end": 19.68
+ },
+ {
+  "word": "out,",
+  "start": 19.68,
+  "end": 19.82
+ },
+ {
+  "word": "it",
+  "start": 19.82,
+  "end": 19.91
+ },
+ {
+  "word": "feels",
+  "start": 19.91,
+  "end": 20.19
+ },
+ {
+  "word": "very",
+  "start": 20.19,
+  "end": 20.37
+ },
+ {
+  "word": "different.",
+  "start": 20.37,
+  "end": 21.14
+ },
+ {
+  "word": "Someone",
+  "start": 21.14,
+  "end": 21.58
+ },
+ {
+  "word": "can",
+  "start": 21.58,
+  "end": 21.83
+ },
+ {
+  "word": "make",
+  "start": 21.83,
+  "end": 22.02
+ },
+ {
+  "word": "them",
+  "start": 22.02,
+  "end": 22.27
+ },
+ {
+  "word": "feel",
+  "start": 22.27,
+  "end": 22.82
+ },
+ {
+  "word": "smarter,",
+  "start": 22.82,
+  "end": 23.08
+ },
+ {
+  "word": "more",
+  "start": 23.08,
+  "end": 23.33
+ },
+ {
+  "word": "confident,",
+  "start": 23.33,
+  "end": 24.02
+ },
+ {
+  "word": "more",
+  "start": 24.02,
+  "end": 24.12
+ },
+ {
+  "word": "alive.",
+  "start": 24.12,
+  "end": 24.84
+ },
+ {
+  "word": "And",
+  "start": 24.9,
+  "end": 25.01
+ },
+ {
+  "word": "suddenly,",
+  "start": 25.01,
+  "end": 25.73
+ },
+ {
+  "word": "that",
+  "start": 25.73,
+  "end": 25.81
+ },
+ {
+  "word": "person",
+  "start": 25.81,
+  "end": 26.16
+ },
+ {
+  "word": "becomes",
+  "start": 26.16,
+  "end": 26.56
+ },
+ {
+  "word": "incredibly",
+  "start": 26.56,
+  "end": 27.14
+ },
+ {
+  "word": "exciting,",
+  "start": 27.14,
+  "end": 27.98
+ },
+ {
+  "word": "because",
+  "start": 27.98,
+  "end": 28.11
+ },
+ {
+  "word": "they're",
+  "start": 28.11,
+  "end": 28.51
+ },
+ {
+  "word": "not",
+  "start": 28.51,
+  "end": 28.68
+ },
+ {
+  "word": "just",
+  "start": 28.68,
+  "end": 28.91
+ },
+ {
+  "word": "getting",
+  "start": 28.91,
+  "end": 29.32
+ },
+ {
+  "word": "to",
+  "start": 29.32,
+  "end": 29.42
+ },
+ {
+  "word": "know",
+  "start": 29.42,
+  "end": 29.65
+ },
+ {
+  "word": "someone",
+  "start": 29.65,
+  "end": 30.34
+ },
+ {
+  "word": "new.",
+  "start": 30.34,
+  "end": 30.34
+ },
+ {
+  "word": "They're",
+  "start": 30.34,
+  "end": 30.78
+ },
+ {
+  "word": "discovering",
+  "start": 30.78,
+  "end": 31.48
+ },
+ {
+  "word": "a",
+  "start": 31.48,
+  "end": 31.54
+ },
+ {
+  "word": "new",
+  "start": 31.54,
+  "end": 31.77
+ },
+ {
+  "word": "version",
+  "start": 31.77,
+  "end": 32.26
+ },
+ {
+  "word": "of",
+  "start": 32.26,
+  "end": 32.29
+ },
+ {
+  "word": "themselves.",
+  "start": 32.29,
+  "end": 33.16
+ },
+ {
+  "word": "That's",
+  "start": 33.16,
+  "end": 33.52
+ },
+ {
+  "word": "why",
+  "start": 33.52,
+  "end": 33.72
+ },
+ {
+  "word": "attraction",
+  "start": 33.72,
+  "end": 34.31
+ },
+ {
+  "word": "hits",
+  "start": 34.31,
+  "end": 34.59
+ },
+ {
+  "word": "so",
+  "start": 34.59,
+  "end": 34.67
+ },
+ {
+  "word": "hard",
+  "start": 34.67,
+  "end": 34.91
+ },
+ {
+  "word": "during",
+  "start": 34.91,
+  "end": 35.28
+ },
+ {
+  "word": "big",
+  "start": 35.28,
+  "end": 35.5
+ },
+ {
+  "word": "life",
+  "start": 35.5,
+  "end": 35.7
+ },
+ {
+  "word": "changes,",
+  "start": 35.7,
+  "end": 36.31
+ },
+ {
+  "word": "like",
+  "start": 36.31,
+  "end": 36.54
+ },
+ {
+  "word": "starting",
+  "start": 36.54,
+  "end": 37.01
+ },
+ {
+  "word": "college,",
+  "start": 37.01,
+  "end": 37.64
+ },
+ {
+  "word": "moving",
+  "start": 37.64,
+  "end": 37.86
+ },
+ {
+  "word": "somewhere",
+  "start": 37.86,
+  "end": 38.39
+ },
+ {
+  "word": "new,",
+  "start": 38.39,
+  "end": 38.79
+ },
+ {
+  "word": "or",
+  "start": 38.79,
+  "end": 38.91
+ },
+ {
+  "word": "coming",
+  "start": 38.91,
+  "end": 39.27
+ },
+ {
+  "word": "out",
+  "start": 39.27,
+  "end": 39.49
+ },
+ {
+  "word": "of",
+  "start": 39.49,
+  "end": 39.62
+ },
+ {
+  "word": "a",
+  "start": 39.62,
+  "end": 39.69
+ },
+ {
+  "word": "breakup.",
+  "start": 39.69,
+  "end": 40.46
+ },
+ {
+  "word": "You're",
+  "start": 40.46,
+  "end": 40.78
+ },
+ {
+  "word": "not",
+  "start": 40.78,
+  "end": 40.94
+ },
+ {
+  "word": "just",
+  "start": 40.94,
+  "end": 41.16
+ },
+ {
+  "word": "falling",
+  "start": 41.16,
+  "end": 41.6
+ },
+ {
+  "word": "for",
+  "start": 41.6,
+  "end": 41.71
+ },
+ {
+  "word": "the",
+  "start": 41.71,
+  "end": 41.85
+ },
+ {
+  "word": "person.",
+  "start": 41.85,
+  "end": 42.44
+ },
+ {
+  "word": "You're",
+  "start": 42.44,
+  "end": 42.78
+ },
+ {
+  "word": "falling",
+  "start": 42.78,
+  "end": 43.18
+ },
+ {
+  "word": "for",
+  "start": 43.18,
+  "end": 43.35
+ },
+ {
+  "word": "who",
+  "start": 43.35,
+  "end": 43.55
+ },
+ {
+  "word": "you",
+  "start": 43.55,
+  "end": 43.69
+ },
+ {
+  "word": "become",
+  "start": 43.69,
+  "end": 44.04
+ },
+ {
+  "word": "around",
+  "start": 44.04,
+  "end": 44.37
+ },
+ {
+  "word": "them.",
+  "start": 44.37,
+  "end": 44.84
+ },
+ {
+  "word": "If",
+  "start": 44.84,
+  "end": 44.97
+ },
+ {
+  "word": "this",
+  "start": 44.97,
+  "end": 45.24
+ },
+ {
+  "word": "made",
+  "start": 45.24,
+  "end": 45.49
+ },
+ {
+  "word": "sense",
+  "start": 45.49,
+  "end": 45.82
+ },
+ {
+  "word": "to",
+  "start": 45.82,
+  "end": 45.95
+ },
+ {
+  "word": "you,",
+  "start": 45.95,
+  "end": 46.51
+ },
+ {
+  "word": "follow",
+  "start": 46.51,
+  "end": 46.67
+ },
+ {
+  "word": "along.",
+  "start": 46.67,
+  "end": 47.24
+ }
+]
