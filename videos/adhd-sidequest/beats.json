@@ -1,0 +1,947 @@
+{
+  "fps": 30,
+  "durationInFrames": 783,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "ADHD {Side Quests}"
+    },
+    {
+      "start": 56,
+      "header": "Main quest: {clean the room}"
+    },
+    {
+      "start": 100,
+      "header": "Side quest 1: {laundry}"
+    },
+    {
+      "start": 181,
+      "header": "Side quest 2: {water bottle}"
+    },
+    {
+      "start": 290,
+      "header": "Side quest 3: {the kitchen}"
+    },
+    {
+      "start": 382,
+      "header": "Side quest 4: {that text}"
+    },
+    {
+      "start": 438,
+      "header": "20 minutes later: {whales}"
+    },
+    {
+      "start": 592,
+      "header": "The {weirdest} part"
+    },
+    {
+      "start": 655,
+      "header": "New {emergencies}"
+    },
+    {
+      "start": 717,
+      "header": "Wait... {why}?"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 0,
+      "word": "a",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "fade"
+        }
+      ]
+    },
+    {
+      "frame": 33,
+      "word": "side",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "SIDE QUESTS",
+          "x": 540,
+          "y": 700,
+          "size": 100,
+          "until": 56
+        }
+      ]
+    },
+    {
+      "frame": 43,
+      "word": "questing.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 56
+        }
+      ]
+    },
+    {
+      "frame": 56,
+      "word": "They",
+      "characters": [
+        {
+          "id": "host",
+          "x": 200,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "id": "mq",
+          "type": "card",
+          "x": 540,
+          "y": 300,
+          "text": "MAIN QUEST: CLEAN ROOM",
+          "enter": "pop"
+        },
+        {
+          "id": "mess",
+          "type": "pile",
+          "x": 760,
+          "y": 1560,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 70,
+      "word": "cleaning",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 95
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 100,
+      "word": "notice",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ],
+      "props": [
+        {
+          "id": "shirt",
+          "x": 560,
+          "y": 1520,
+          "scale": 0.8,
+          "enter": "drop"
+        }
+      ]
+    },
+    {
+      "frame": 108,
+      "word": "a",
+      "props": [
+        {
+          "id": "q1",
+          "type": "card",
+          "x": 540,
+          "y": 390,
+          "text": "SIDE QUEST: LAUNDRY",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 119,
+      "word": "shirt,",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "shirt",
+          "label": "dirty shirt",
+          "labelAt": {
+            "x": 560,
+            "y": 1230
+          },
+          "until": 135
+        }
+      ]
+    },
+    {
+      "frame": 135,
+      "word": "carry",
+      "props": [
+        {
+          "id": "shirt",
+          "exit": "fade"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 620,
+          "slide": true,
+          "slideFrames": 34,
+          "pose": "walk",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 152,
+      "word": "toward",
+      "props": [
+        {
+          "id": "basket",
+          "x": 850,
+          "y": 1530,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 170,
+      "word": "laundry.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 181,
+      "word": "On",
+      "props": [
+        {
+          "id": "basket",
+          "exit": "fade"
+        },
+        {
+          "id": "q2",
+          "type": "card",
+          "x": 540,
+          "y": 480,
+          "text": "SIDE QUEST: WATER BOTTLE",
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 400,
+          "slide": true,
+          "slideFrames": 18,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "frame": 200,
+      "word": "spot",
+      "props": [
+        {
+          "id": "bottle",
+          "x": 150,
+          "y": 1530,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "pose": "pointing",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 216,
+      "word": "empty",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "bottle",
+          "label": "empty",
+          "labelAt": {
+            "x": 150,
+            "y": 1260
+          },
+          "until": 247
+        }
+      ]
+    },
+    {
+      "frame": 247,
+      "word": "and",
+      "props": [
+        {
+          "id": "bottle",
+          "exit": "fade"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 560,
+          "slide": true,
+          "slideFrames": 22,
+          "pose": "walk",
+          "eyes": "normal"
+        }
+      ]
+    },
+    {
+      "frame": 262,
+      "word": "sink",
+      "props": [
+        {
+          "id": "sink",
+          "x": 830,
+          "y": 1500,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 274,
+      "word": "wash",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "sink",
+          "until": 290
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 290,
+      "word": "There,",
+      "cut": true,
+      "props": [
+        {
+          "id": "sink",
+          "x": 830
+        },
+        {
+          "id": "mess",
+          "exit": "pop"
+        },
+        {
+          "id": "dishes",
+          "x": 460,
+          "y": 1540,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 200,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 292,
+      "word": "they",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 306,
+      "word": "the",
+      "props": [
+        {
+          "id": "q3",
+          "type": "card",
+          "x": 540,
+          "y": 570,
+          "text": "SIDE QUEST: WIPE COUNTER",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 308,
+      "word": "kitchen",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "dishes",
+          "label": "messy kitchen",
+          "labelAt": {
+            "x": 460,
+            "y": 1300
+          },
+          "until": 330
+        }
+      ]
+    },
+    {
+      "frame": 326,
+      "word": "messy,",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 340,
+      "word": "start",
+      "characters": [
+        {
+          "id": "host",
+          "x": 340,
+          "slide": true,
+          "slideFrames": 8,
+          "pose": "pointing",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 347,
+      "word": "wiping",
+      "characters": [
+        {
+          "id": "host",
+          "x": 200,
+          "slide": true,
+          "slideFrames": 8
+        }
+      ]
+    },
+    {
+      "frame": 356,
+      "word": "counter,",
+      "characters": [
+        {
+          "id": "host",
+          "x": 340,
+          "slide": true,
+          "slideFrames": 8
+        }
+      ]
+    },
+    {
+      "frame": 374,
+      "word": "and",
+      "props": [
+        {
+          "id": "dishes",
+          "exit": "pop"
+        },
+        {
+          "id": "sink",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 384,
+      "word": "suddenly",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handsOnHead",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "WAIT!",
+          "x": 540,
+          "y": 700,
+          "size": 100,
+          "until": 397
+        }
+      ]
+    },
+    {
+      "frame": 395,
+      "word": "remember",
+      "props": [
+        {
+          "id": "phone",
+          "x": 760,
+          "y": 1000,
+          "enter": "float"
+        },
+        {
+          "id": "q4",
+          "type": "card",
+          "x": 540,
+          "y": 660,
+          "text": "SIDE QUEST: REPLY TO TEXT",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "phone",
+          "until": 438
+        }
+      ]
+    },
+    {
+      "frame": 411,
+      "word": "unanswered",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "phone",
+          "label": "unanswered",
+          "labelAt": {
+            "x": 760,
+            "y": 780
+          },
+          "until": 438
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 438,
+      "word": "Twenty",
+      "cut": true,
+      "props": [
+        {
+          "id": "phone",
+          "exit": "pop"
+        },
+        {
+          "id": "clk",
+          "type": "clock",
+          "variant": "skip",
+          "x": 840,
+          "y": 1250,
+          "scale": 0.8,
+          "enter": "pop"
+        },
+        {
+          "id": "laptop",
+          "x": 300,
+          "y": 1330,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "pose": "sitDesk",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "20 MIN LATER",
+          "x": 800,
+          "y": 850,
+          "size": 60,
+          "until": 470
+        }
+      ]
+    },
+    {
+      "frame": 467,
+      "word": "deep",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "open"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "host",
+          "until": 530
+        }
+      ]
+    },
+    {
+      "frame": 477,
+      "word": "documentary",
+      "props": [
+        {
+          "id": "q5",
+          "type": "card",
+          "x": 540,
+          "y": 750,
+          "text": "SIDE QUEST: WHALE DOCUMENTARY",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 511,
+      "word": "whales",
+      "props": [
+        {
+          "id": "clk",
+          "exit": "pop"
+        },
+        {
+          "id": "whale",
+          "x": 760,
+          "y": 1000,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 523,
+      "word": "sleep,",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "whale",
+          "until": 540
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 542,
+      "word": "room",
+      "props": [
+        {
+          "id": "mess",
+          "type": "pile",
+          "x": 760,
+          "y": 1560,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "mess",
+          "label": "room: untouched",
+          "labelAt": {
+            "x": 760,
+            "y": 1340
+          },
+          "until": 592
+        }
+      ]
+    },
+    {
+      "frame": 565,
+      "word": "exactly",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "STILL A MESS",
+          "x": 800,
+          "y": 850,
+          "size": 56,
+          "until": 592
+        }
+      ]
+    },
+    {
+      "frame": 592,
+      "word": "The",
+      "props": [
+        {
+          "id": "whale",
+          "exit": "fade"
+        },
+        {
+          "id": "laptop",
+          "exit": "pop"
+        },
+        {
+          "id": "mess",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "shrug",
+          "eyes": "normal",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 613,
+      "word": "They",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 637,
+      "word": "avoiding",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "not avoiding it",
+          "labelAt": {
+            "x": 540,
+            "y": 600
+          },
+          "until": 655
+        }
+      ]
+    },
+    {
+      "frame": 655,
+      "word": "Their",
+      "props": [
+        {
+          "id": "siren",
+          "x": 200,
+          "y": 1300,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "wide",
+          "mouth": "wide",
+          "pose": "handsOnHead"
+        }
+      ]
+    },
+    {
+      "frame": 677,
+      "word": "surfacing",
+      "props": [
+        {
+          "id": "n1",
+          "type": "note",
+          "x": 860,
+          "y": 1000,
+          "text": "EMERGENCY #6",
+          "rotate": 6,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 695,
+      "word": "emergencies",
+      "props": [
+        {
+          "id": "n2",
+          "type": "note",
+          "x": 860,
+          "y": 1300,
+          "text": "EMERGENCY #7",
+          "rotate": -7,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sweat",
+          "target": "host",
+          "until": 717
+        }
+      ]
+    },
+    {
+      "frame": 717,
+      "word": "until",
+      "props": [
+        {
+          "id": "siren",
+          "exit": "pop"
+        },
+        {
+          "id": "n1",
+          "exit": "pop"
+        },
+        {
+          "id": "n2",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "spiral",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 723,
+      "word": "they",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "side": "right",
+          "until": 745
+        }
+      ]
+    },
+    {
+      "frame": 729,
+      "word": "forgot",
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "mq",
+          "until": 783
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 747,
+      "word": "stood",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ]
+    },
+    {
+      "frame": 762,
+      "word": "first",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 765,
+      "word": "place.",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "QUEST FORGOTTEN",
+          "x": 760,
+          "y": 1000,
+          "size": 56,
+          "until": 783
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "spiral",
+          "mouth": "wide"
+        }
+      ]
+    }
+  ]
+}

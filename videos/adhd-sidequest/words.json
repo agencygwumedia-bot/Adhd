@@ -1,0 +1,512 @@
+[
+ {
+  "word": "a",
+  "start": 0.08,
+  "end": 0.09
+ },
+ {
+  "word": "D.H.D.",
+  "start": 0.09,
+  "end": 1.17
+ },
+ {
+  "word": "side",
+  "start": 1.17,
+  "end": 1.53
+ },
+ {
+  "word": "questing.",
+  "start": 1.53,
+  "end": 1.961
+ },
+ {
+  "word": "They",
+  "start": 1.961,
+  "end": 2.151
+ },
+ {
+  "word": "start",
+  "start": 2.151,
+  "end": 2.411
+ },
+ {
+  "word": "cleaning",
+  "start": 2.411,
+  "end": 2.831
+ },
+ {
+  "word": "their",
+  "start": 2.831,
+  "end": 3.111
+ },
+ {
+  "word": "room,",
+  "start": 3.111,
+  "end": 3.417
+ },
+ {
+  "word": "notice",
+  "start": 3.417,
+  "end": 3.697
+ },
+ {
+  "word": "a",
+  "start": 3.697,
+  "end": 3.747
+ },
+ {
+  "word": "dirty",
+  "start": 3.747,
+  "end": 4.047
+ },
+ {
+  "word": "shirt,",
+  "start": 4.047,
+  "end": 4.447
+ },
+ {
+  "word": "and",
+  "start": 4.447,
+  "end": 4.582
+ },
+ {
+  "word": "carry",
+  "start": 4.582,
+  "end": 4.902
+ },
+ {
+  "word": "it",
+  "start": 4.902,
+  "end": 5.142
+ },
+ {
+  "word": "toward",
+  "start": 5.142,
+  "end": 5.582
+ },
+ {
+  "word": "the",
+  "start": 5.582,
+  "end": 5.742
+ },
+ {
+  "word": "laundry.",
+  "start": 5.742,
+  "end": 6.102
+ },
+ {
+  "word": "On",
+  "start": 6.102,
+  "end": 6.212
+ },
+ {
+  "word": "the",
+  "start": 6.212,
+  "end": 6.382
+ },
+ {
+  "word": "way,",
+  "start": 6.382,
+  "end": 6.745
+ },
+ {
+  "word": "they",
+  "start": 6.745,
+  "end": 6.755
+ },
+ {
+  "word": "spot",
+  "start": 6.755,
+  "end": 6.965
+ },
+ {
+  "word": "their",
+  "start": 6.965,
+  "end": 7.295
+ },
+ {
+  "word": "empty",
+  "start": 7.295,
+  "end": 7.525
+ },
+ {
+  "word": "water",
+  "start": 7.525,
+  "end": 7.795
+ },
+ {
+  "word": "bottle",
+  "start": 7.795,
+  "end": 8.305
+ },
+ {
+  "word": "and",
+  "start": 8.305,
+  "end": 8.315
+ },
+ {
+  "word": "walk",
+  "start": 8.315,
+  "end": 8.635
+ },
+ {
+  "word": "to",
+  "start": 8.635,
+  "end": 8.645
+ },
+ {
+  "word": "the",
+  "start": 8.645,
+  "end": 8.815
+ },
+ {
+  "word": "sink",
+  "start": 8.815,
+  "end": 9.085
+ },
+ {
+  "word": "to",
+  "start": 9.085,
+  "end": 9.215
+ },
+ {
+  "word": "wash",
+  "start": 9.215,
+  "end": 9.475
+ },
+ {
+  "word": "it.",
+  "start": 9.475,
+  "end": 9.736
+ },
+ {
+  "word": "There,",
+  "start": 9.736,
+  "end": 9.832
+ },
+ {
+  "word": "they",
+  "start": 9.832,
+  "end": 9.912
+ },
+ {
+  "word": "notice",
+  "start": 9.912,
+  "end": 10.268
+ },
+ {
+  "word": "the",
+  "start": 10.268,
+  "end": 10.358
+ },
+ {
+  "word": "kitchen",
+  "start": 10.358,
+  "end": 10.828
+ },
+ {
+  "word": "is",
+  "start": 10.828,
+  "end": 10.958
+ },
+ {
+  "word": "messy,",
+  "start": 10.958,
+  "end": 11.418
+ },
+ {
+  "word": "start",
+  "start": 11.418,
+  "end": 11.658
+ },
+ {
+  "word": "wiping",
+  "start": 11.658,
+  "end": 11.738
+ },
+ {
+  "word": "the",
+  "start": 11.738,
+  "end": 11.938
+ },
+ {
+  "word": "counter,",
+  "start": 11.938,
+  "end": 12.538
+ },
+ {
+  "word": "and",
+  "start": 12.538,
+  "end": 12.885
+ },
+ {
+  "word": "suddenly",
+  "start": 12.885,
+  "end": 13.245
+ },
+ {
+  "word": "remember",
+  "start": 13.245,
+  "end": 13.775
+ },
+ {
+  "word": "an",
+  "start": 13.775,
+  "end": 13.795
+ },
+ {
+  "word": "unanswered",
+  "start": 13.795,
+  "end": 14.315
+ },
+ {
+  "word": "text.",
+  "start": 14.315,
+  "end": 14.667
+ },
+ {
+  "word": "Twenty",
+  "start": 14.667,
+  "end": 14.735
+ },
+ {
+  "word": "minutes",
+  "start": 14.735,
+  "end": 14.785
+ },
+ {
+  "word": "later,",
+  "start": 14.785,
+  "end": 15.245
+ },
+ {
+  "word": "they're",
+  "start": 15.245,
+  "end": 15.665
+ },
+ {
+  "word": "deep",
+  "start": 15.665,
+  "end": 15.725
+ },
+ {
+  "word": "into",
+  "start": 15.725,
+  "end": 15.985
+ },
+ {
+  "word": "a",
+  "start": 15.985,
+  "end": 15.985
+ },
+ {
+  "word": "documentary",
+  "start": 15.985,
+  "end": 16.575
+ },
+ {
+  "word": "about",
+  "start": 16.575,
+  "end": 16.935
+ },
+ {
+  "word": "how",
+  "start": 16.935,
+  "end": 17.125
+ },
+ {
+  "word": "whales",
+  "start": 17.125,
+  "end": 17.515
+ },
+ {
+  "word": "sleep,",
+  "start": 17.515,
+  "end": 17.786
+ },
+ {
+  "word": "and",
+  "start": 17.786,
+  "end": 17.836
+ },
+ {
+  "word": "their",
+  "start": 17.836,
+  "end": 18.156
+ },
+ {
+  "word": "room",
+  "start": 18.156,
+  "end": 18.416
+ },
+ {
+  "word": "is",
+  "start": 18.416,
+  "end": 18.656
+ },
+ {
+  "word": "still",
+  "start": 18.656,
+  "end": 18.916
+ },
+ {
+  "word": "exactly",
+  "start": 18.916,
+  "end": 19.316
+ },
+ {
+  "word": "how",
+  "start": 19.316,
+  "end": 19.516
+ },
+ {
+  "word": "they",
+  "start": 19.516,
+  "end": 19.726
+ },
+ {
+  "word": "left",
+  "start": 19.726,
+  "end": 19.726
+ },
+ {
+  "word": "it.",
+  "start": 19.726,
+  "end": 19.829
+ },
+ {
+  "word": "The",
+  "start": 19.829,
+  "end": 20.019
+ },
+ {
+  "word": "weirdest",
+  "start": 20.019,
+  "end": 20.432
+ },
+ {
+  "word": "part?",
+  "start": 20.432,
+  "end": 20.531
+ },
+ {
+  "word": "They",
+  "start": 20.531,
+  "end": 20.741
+ },
+ {
+  "word": "weren't",
+  "start": 20.741,
+  "end": 21.111
+ },
+ {
+  "word": "even",
+  "start": 21.111,
+  "end": 21.321
+ },
+ {
+  "word": "avoiding",
+  "start": 21.321,
+  "end": 21.751
+ },
+ {
+  "word": "the",
+  "start": 21.751,
+  "end": 21.859
+ },
+ {
+  "word": "task.",
+  "start": 21.859,
+  "end": 21.912
+ },
+ {
+  "word": "Their",
+  "start": 21.912,
+  "end": 21.932
+ },
+ {
+  "word": "brain",
+  "start": 21.932,
+  "end": 22.202
+ },
+ {
+  "word": "just",
+  "start": 22.202,
+  "end": 22.402
+ },
+ {
+  "word": "kept",
+  "start": 22.402,
+  "end": 22.662
+ },
+ {
+  "word": "surfacing",
+  "start": 22.662,
+  "end": 23.102
+ },
+ {
+  "word": "new",
+  "start": 23.102,
+  "end": 23.262
+ },
+ {
+  "word": "emergencies",
+  "start": 23.262,
+  "end": 23.972
+ },
+ {
+  "word": "until",
+  "start": 23.992,
+  "end": 24.192
+ },
+ {
+  "word": "they",
+  "start": 24.192,
+  "end": 24.372
+ },
+ {
+  "word": "forgot",
+  "start": 24.372,
+  "end": 24.642
+ },
+ {
+  "word": "why",
+  "start": 24.642,
+  "end": 24.772
+ },
+ {
+  "word": "they",
+  "start": 24.772,
+  "end": 24.982
+ },
+ {
+  "word": "stood",
+  "start": 24.982,
+  "end": 25.202
+ },
+ {
+  "word": "up",
+  "start": 25.202,
+  "end": 25.262
+ },
+ {
+  "word": "in",
+  "start": 25.262,
+  "end": 25.352
+ },
+ {
+  "word": "the",
+  "start": 25.352,
+  "end": 25.482
+ },
+ {
+  "word": "first",
+  "start": 25.482,
+  "end": 25.702
+ },
+ {
+  "word": "place.",
+  "start": 25.572,
+  "end": 25.922
+ }
+]
