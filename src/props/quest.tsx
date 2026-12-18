@@ -58,11 +58,23 @@ const Whale: React.FC<PropProps> = () => (
   </Svg>
 );
 
-export const QUEST_PROPS = { shirt: Shirt, basket: Basket, bottle: Bottle, sink: Sink, whale: Whale };
+/** Two eighth notes (music). */
+const Music: React.FC<PropProps> = () => (
+  <Svg w={220} h={260}>
+    <path d="M 70 40 L 190 20 L 190 190 L 70 210 Z" fill={C.brain} {...ink} />
+    <line x1={70} y1={40} x2={70} y2={210} {...ink} />
+    <line x1={190} y1={20} x2={190} y2={190} {...ink} />
+    <ellipse cx={46} cy={214} rx={34} ry={26} fill={C.ink} />
+    <ellipse cx={166} cy={194} rx={34} ry={26} fill={C.ink} />
+  </Svg>
+);
+
+export const QUEST_PROPS = { shirt: Shirt, basket: Basket, bottle: Bottle, sink: Sink, whale: Whale, music: Music };
 export const QUEST_SIZES: Record<string, [number, number]> = {
   shirt: [260, 240],
   basket: [280, 240],
   bottle: [120, 300],
   sink: [360, 300],
   whale: [460, 300],
+  music: [220, 260],
 };

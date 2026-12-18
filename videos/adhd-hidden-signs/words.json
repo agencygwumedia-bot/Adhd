@@ -1,0 +1,437 @@
+[
+ {
+  "word": "5",
+  "start": 0.12,
+  "end": 0.35
+ },
+ {
+  "word": "hidden",
+  "start": 0.35,
+  "end": 0.89
+ },
+ {
+  "word": "signs",
+  "start": 0.89,
+  "end": 1.38
+ },
+ {
+  "word": "of",
+  "start": 1.38,
+  "end": 1.61
+ },
+ {
+  "word": "ADHD.",
+  "start": 1.61,
+  "end": 2.018
+ },
+ {
+  "word": "1.",
+  "start": 2.018,
+  "end": 2.208
+ },
+ {
+  "word": "They",
+  "start": 2.208,
+  "end": 2.424
+ },
+ {
+  "word": "guess",
+  "start": 2.424,
+  "end": 2.424
+ },
+ {
+  "word": "the",
+  "start": 2.424,
+  "end": 2.483
+ },
+ {
+  "word": "movie",
+  "start": 2.483,
+  "end": 2.733
+ },
+ {
+  "word": "twist",
+  "start": 2.733,
+  "end": 3.043
+ },
+ {
+  "word": "in",
+  "start": 3.043,
+  "end": 3.193
+ },
+ {
+  "word": "the",
+  "start": 3.193,
+  "end": 3.433
+ },
+ {
+  "word": "first",
+  "start": 3.433,
+  "end": 3.683
+ },
+ {
+  "word": "10",
+  "start": 3.683,
+  "end": 4.073
+ },
+ {
+  "word": "minutes.",
+  "start": 4.073,
+  "end": 4.575
+ },
+ {
+  "word": "Quick",
+  "start": 4.575,
+  "end": 4.825
+ },
+ {
+  "word": "pattern",
+  "start": 4.825,
+  "end": 5.255
+ },
+ {
+  "word": "recognition.",
+  "start": 5.255,
+  "end": 5.95
+ },
+ {
+  "word": "2.",
+  "start": 5.95,
+  "end": 6.332
+ },
+ {
+  "word": "They",
+  "start": 6.332,
+  "end": 6.332
+ },
+ {
+  "word": "play",
+  "start": 6.332,
+  "end": 6.391
+ },
+ {
+  "word": "the",
+  "start": 6.391,
+  "end": 6.501
+ },
+ {
+  "word": "same",
+  "start": 6.501,
+  "end": 6.781
+ },
+ {
+  "word": "song",
+  "start": 6.781,
+  "end": 7.081
+ },
+ {
+  "word": "50",
+  "start": 7.081,
+  "end": 7.511
+ },
+ {
+  "word": "times",
+  "start": 7.511,
+  "end": 7.881
+ },
+ {
+  "word": "in",
+  "start": 7.881,
+  "end": 8.001
+ },
+ {
+  "word": "a",
+  "start": 8.001,
+  "end": 8.061
+ },
+ {
+  "word": "row,",
+  "start": 8.061,
+  "end": 8.528
+ },
+ {
+  "word": "because",
+  "start": 8.528,
+  "end": 8.608
+ },
+ {
+  "word": "it",
+  "start": 8.608,
+  "end": 8.718
+ },
+ {
+  "word": "quiets",
+  "start": 8.718,
+  "end": 9.198
+ },
+ {
+  "word": "their",
+  "start": 9.198,
+  "end": 9.508
+ },
+ {
+  "word": "brain.",
+  "start": 9.508,
+  "end": 9.888
+ },
+ {
+  "word": "3.",
+  "start": 9.888,
+  "end": 10.063
+ },
+ {
+  "word": "A",
+  "start": 10.063,
+  "end": 10.083
+ },
+ {
+  "word": "4pm",
+  "start": 10.083,
+  "end": 10.47
+ },
+ {
+  "word": "appointment",
+  "start": 10.47,
+  "end": 10.89
+ },
+ {
+  "word": "cancels",
+  "start": 10.89,
+  "end": 11.41
+ },
+ {
+  "word": "their",
+  "start": 11.41,
+  "end": 11.82
+ },
+ {
+  "word": "whole",
+  "start": 11.82,
+  "end": 12.28
+ },
+ {
+  "word": "day.",
+  "start": 12.28,
+  "end": 12.64
+ },
+ {
+  "word": "They",
+  "start": 12.64,
+  "end": 12.835
+ },
+ {
+  "word": "can't",
+  "start": 12.835,
+  "end": 12.903
+ },
+ {
+  "word": "start",
+  "start": 12.903,
+  "end": 13.263
+ },
+ {
+  "word": "anything",
+  "start": 13.263,
+  "end": 13.913
+ },
+ {
+  "word": "until",
+  "start": 13.913,
+  "end": 14.203
+ },
+ {
+  "word": "it's",
+  "start": 14.203,
+  "end": 14.452
+ },
+ {
+  "word": "over.",
+  "start": 14.452,
+  "end": 14.553
+ },
+ {
+  "word": "4.",
+  "start": 14.553,
+  "end": 14.753
+ },
+ {
+  "word": "Revenge",
+  "start": 14.753,
+  "end": 15.046
+ },
+ {
+  "word": "bedtime",
+  "start": 15.046,
+  "end": 15.546
+ },
+ {
+  "word": "procrastination.",
+  "start": 15.546,
+  "end": 16.746
+ },
+ {
+  "word": "After",
+  "start": 16.746,
+  "end": 16.951
+ },
+ {
+  "word": "a",
+  "start": 16.951,
+  "end": 17.021
+ },
+ {
+  "word": "draining",
+  "start": 17.021,
+  "end": 17.411
+ },
+ {
+  "word": "day,",
+  "start": 17.411,
+  "end": 17.741
+ },
+ {
+  "word": "they",
+  "start": 17.741,
+  "end": 18.011
+ },
+ {
+  "word": "scroll",
+  "start": 18.011,
+  "end": 18.411
+ },
+ {
+  "word": "until",
+  "start": 18.411,
+  "end": 18.761
+ },
+ {
+  "word": "2am",
+  "start": 18.761,
+  "end": 19.111
+ },
+ {
+  "word": "to",
+  "start": 19.111,
+  "end": 19.251
+ },
+ {
+  "word": "get",
+  "start": 19.251,
+  "end": 19.471
+ },
+ {
+  "word": "a",
+  "start": 19.471,
+  "end": 19.531
+ },
+ {
+  "word": "few",
+  "start": 19.531,
+  "end": 19.841
+ },
+ {
+  "word": "hours",
+  "start": 19.841,
+  "end": 20.091
+ },
+ {
+  "word": "that",
+  "start": 20.091,
+  "end": 20.371
+ },
+ {
+  "word": "feel",
+  "start": 20.371,
+  "end": 20.651
+ },
+ {
+  "word": "like",
+  "start": 20.651,
+  "end": 20.931
+ },
+ {
+  "word": "theirs.",
+  "start": 20.931,
+  "end": 21.317
+ },
+ {
+  "word": "5.",
+  "start": 21.49,
+  "end": 21.79
+ },
+ {
+  "word": "Random",
+  "start": 21.79,
+  "end": 22.045
+ },
+ {
+  "word": "bursts",
+  "start": 22.045,
+  "end": 22.665
+ },
+ {
+  "word": "of",
+  "start": 22.665,
+  "end": 22.865
+ },
+ {
+  "word": "energy.",
+  "start": 22.865,
+  "end": 23.357
+ },
+ {
+  "word": "Out",
+  "start": 23.357,
+  "end": 23.467
+ },
+ {
+  "word": "of",
+  "start": 23.467,
+  "end": 23.587
+ },
+ {
+  "word": "nowhere,",
+  "start": 23.587,
+  "end": 24.171
+ },
+ {
+  "word": "they",
+  "start": 24.171,
+  "end": 24.241
+ },
+ {
+  "word": "deep",
+  "start": 24.241,
+  "end": 24.531
+ },
+ {
+  "word": "clean",
+  "start": 24.531,
+  "end": 24.761
+ },
+ {
+  "word": "the",
+  "start": 24.761,
+  "end": 24.931
+ },
+ {
+  "word": "entire",
+  "start": 24.931,
+  "end": 25.281
+ },
+ {
+  "word": "house",
+  "start": 25.281,
+  "end": 25.571
+ },
+ {
+  "word": "at",
+  "start": 25.571,
+  "end": 25.701
+ },
+ {
+  "word": "1am.",
+  "start": 25.701,
+  "end": 26.211
+ }
+]

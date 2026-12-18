@@ -1,0 +1,994 @@
+{
+  "fps": 30,
+  "durationInFrames": 800,
+  "audio": "voiceover.tight.wav",
+  "sections": [
+    {
+      "start": 0,
+      "header": "{Hidden} signs of ADHD",
+      "subtitle": "(5 of them)"
+    },
+    {
+      "start": 58,
+      "header": "Sign {1}: guessing the twist"
+    },
+    {
+      "start": 176,
+      "header": "Sign {2}: song on repeat"
+    },
+    {
+      "start": 294,
+      "header": "Sign {3}: the 4 PM appointment"
+    },
+    {
+      "start": 434,
+      "header": "Sign {4}: revenge bedtime"
+    },
+    {
+      "start": 642,
+      "header": "Sign {5}: random energy"
+    }
+  ],
+  "beats": [
+    {
+      "frame": 1,
+      "word": "5",
+      "speaker": "host",
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile",
+          "enter": "grow"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "5 SIGNS",
+          "x": 540,
+          "y": 700,
+          "size": 120,
+          "until": 58
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "word": "signs",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 46,
+      "word": "ADHD.",
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 58
+        }
+      ]
+    },
+    {
+      "frame": 58,
+      "word": "1.",
+      "characters": [
+        {
+          "id": "host",
+          "x": 300,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "#1",
+          "x": 540,
+          "y": 700,
+          "size": 170,
+          "until": 80
+        }
+      ]
+    },
+    {
+      "frame": 70,
+      "word": "guess",
+      "props": [
+        {
+          "id": "tv",
+          "type": "laptop",
+          "x": 760,
+          "y": 1450,
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "it's the twin!",
+          "side": "right",
+          "until": 91
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "pointing",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 79,
+      "word": "twist",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "TWIST!",
+          "x": 760,
+          "y": 1150,
+          "size": 80,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "frame": 89,
+      "word": "in",
+      "props": [
+        {
+          "id": "ten",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "FIRST 10 MINUTES",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "word": "minutes.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 137
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "hearts",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 135,
+      "word": "Quick",
+      "props": [
+        {
+          "id": "ten",
+          "exit": "pop"
+        },
+        {
+          "id": "tv",
+          "exit": "pop"
+        },
+        {
+          "id": "bulb",
+          "x": 760,
+          "y": 560,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 155,
+      "word": "recognition.",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "bulb",
+          "until": 176
+        },
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "pattern recognition",
+          "labelAt": {
+            "x": 300,
+            "y": 600
+          },
+          "until": 176
+        }
+      ]
+    },
+    {
+      "frame": 176,
+      "word": "2.",
+      "props": [
+        {
+          "id": "bulb",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "smile"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "#2",
+          "x": 540,
+          "y": 700,
+          "size": 170,
+          "until": 198
+        }
+      ]
+    },
+    {
+      "frame": 187,
+      "word": "play",
+      "props": [
+        {
+          "id": "music",
+          "x": 760,
+          "y": 560,
+          "enter": "float"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "wave",
+          "eyes": "hearts",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 201,
+      "word": "song",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "music",
+          "until": 258
+        }
+      ]
+    },
+    {
+      "frame": 210,
+      "word": "50",
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "x50",
+          "x": 540,
+          "y": 700,
+          "size": 150,
+          "until": 236
+        }
+      ]
+    },
+    {
+      "frame": 234,
+      "word": "in",
+      "props": [
+        {
+          "id": "rep",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "SAME SONG. AGAIN.",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 253,
+      "word": "because",
+      "props": [
+        {
+          "id": "rep",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 273,
+      "word": "their",
+      "fx": [
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "brain: quiet",
+          "labelAt": {
+            "x": 300,
+            "y": 600
+          },
+          "until": 294
+        }
+      ]
+    },
+    {
+      "frame": 283,
+      "word": "brain.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 294
+        }
+      ]
+    },
+    {
+      "frame": 294,
+      "word": "3.",
+      "props": [
+        {
+          "id": "music",
+          "exit": "sink"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "#3",
+          "x": 540,
+          "y": 700,
+          "size": 170,
+          "until": 318
+        }
+      ]
+    },
+    {
+      "frame": 299,
+      "word": "A",
+      "props": [
+        {
+          "id": "appt",
+          "type": "calendar",
+          "text": "4 PM",
+          "x": 760,
+          "y": 560,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 312,
+      "word": "appointment",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 324,
+      "word": "cancels",
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "appt",
+          "until": 377
+        },
+        {
+          "type": "Stamp",
+          "text": "WHOLE DAY GONE",
+          "x": 540,
+          "y": 760,
+          "size": 70,
+          "until": 366
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "closed",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 366,
+      "word": "day.",
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "side"
+        }
+      ]
+    },
+    {
+      "frame": 377,
+      "word": "They",
+      "props": [
+        {
+          "id": "appt",
+          "exit": "fade"
+        },
+        {
+          "id": "todo",
+          "type": "checkbox",
+          "x": 760,
+          "y": 700,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "handOnChin",
+          "eyes": "side",
+          "mouth": "wobbly"
+        }
+      ]
+    },
+    {
+      "frame": 385,
+      "word": "start",
+      "fx": [
+        {
+          "type": "GreyOut",
+          "target": "todo",
+          "until": 434
+        },
+        {
+          "type": "DashedLabel",
+          "target": "host",
+          "part": "head",
+          "label": "can't start",
+          "labelAt": {
+            "x": 300,
+            "y": 600
+          },
+          "until": 415
+        }
+      ]
+    },
+    {
+      "frame": 415,
+      "word": "until",
+      "props": [
+        {
+          "id": "clk",
+          "type": "clock",
+          "variant": "skip",
+          "x": 760,
+          "y": 1050,
+          "scale": 0.8,
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 431,
+      "word": "over.",
+      "props": [
+        {
+          "id": "clk",
+          "exit": "pop"
+        },
+        {
+          "id": "todo",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "closed",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 434,
+      "word": "4.",
+      "cut": true,
+      "props": [
+        {
+          "id": "moon",
+          "x": 780,
+          "y": 560,
+          "text": "",
+          "layer": "back",
+          "enter": "fade"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "wide",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "#4",
+          "x": 540,
+          "y": 700,
+          "size": 170,
+          "until": 456
+        }
+      ]
+    },
+    {
+      "frame": 449,
+      "word": "bedtime",
+      "props": [
+        {
+          "id": "bed",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "BEDTIME: 11 PM",
+          "enter": "pop"
+        }
+      ]
+    },
+    {
+      "frame": 464,
+      "word": "procrastination.",
+      "props": [
+        {
+          "id": "bed",
+          "text": "BEDTIME: ... later"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "REVENGE",
+          "x": 540,
+          "y": 740,
+          "size": 100,
+          "until": 500
+        }
+      ]
+    },
+    {
+      "frame": 500,
+      "word": "After",
+      "props": [
+        {
+          "id": "bed",
+          "exit": "pop"
+        },
+        {
+          "id": "bat",
+          "type": "battery",
+          "text": "5%",
+          "x": 540,
+          "y": 420,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "slumped",
+          "eyes": "teary",
+          "mouth": "frown"
+        }
+      ]
+    },
+    {
+      "frame": 530,
+      "word": "they",
+      "props": [
+        {
+          "id": "bat",
+          "exit": "pop"
+        },
+        {
+          "id": "phone",
+          "x": 780,
+          "y": 1000,
+          "enter": "float"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "holdPhone",
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 538,
+      "word": "scroll",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "phone",
+          "until": 642
+        }
+      ]
+    },
+    {
+      "frame": 560,
+      "word": "2am",
+      "props": [
+        {
+          "id": "t2",
+          "type": "card",
+          "x": 540,
+          "y": 380,
+          "text": "2 AM",
+          "enter": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "2 AM",
+          "x": 540,
+          "y": 740,
+          "size": 110,
+          "until": 575
+        }
+      ]
+    },
+    {
+      "frame": 582,
+      "word": "a",
+      "props": [
+        {
+          "id": "t2",
+          "exit": "pop"
+        }
+      ],
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "my time",
+          "side": "right",
+          "until": 627
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "eyes": "hearts"
+        }
+      ]
+    },
+    {
+      "frame": 625,
+      "word": "theirs.",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "hearts",
+          "target": "host",
+          "until": 642
+        }
+      ]
+    },
+    {
+      "frame": 642,
+      "word": "5.",
+      "cut": true,
+      "props": [
+        {
+          "id": "phone",
+          "exit": "pop"
+        },
+        {
+          "id": "moon",
+          "exit": "fade"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "neutral",
+          "eyes": "normal",
+          "mouth": "closed"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "#5",
+          "x": 540,
+          "y": 700,
+          "size": 170,
+          "until": 664
+        }
+      ]
+    },
+    {
+      "frame": 651,
+      "word": "Random",
+      "props": [
+        {
+          "id": "zap",
+          "type": "bolt",
+          "x": 840,
+          "y": 560,
+          "enter": "pop"
+        },
+        {
+          "id": "be",
+          "type": "battery",
+          "text": "100%",
+          "x": 240,
+          "y": 560,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "celebrate",
+          "eyes": "wide",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 659,
+      "word": "bursts",
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "host",
+          "until": 700
+        }
+      ]
+    },
+    {
+      "frame": 683,
+      "word": "energy.",
+      "fx": [
+        {
+          "type": "Glow",
+          "target": "zap",
+          "until": 700
+        }
+      ]
+    },
+    {
+      "frame": 698,
+      "word": "Out",
+      "props": [
+        {
+          "id": "zap",
+          "exit": "pop"
+        },
+        {
+          "id": "be",
+          "exit": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "pose": "shrug",
+          "eyes": "wide",
+          "mouth": "open"
+        }
+      ]
+    },
+    {
+      "frame": 705,
+      "word": "nowhere,",
+      "fx": [
+        {
+          "type": "ThoughtBubble",
+          "target": "host",
+          "text": "?",
+          "side": "right",
+          "until": 725
+        }
+      ]
+    },
+    {
+      "frame": 723,
+      "word": "they",
+      "props": [
+        {
+          "id": "dishes",
+          "x": 220,
+          "y": 1540,
+          "enter": "pop"
+        },
+        {
+          "id": "mess",
+          "type": "pile",
+          "x": 860,
+          "y": 1560,
+          "enter": "pop"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 400,
+          "slide": true,
+          "slideFrames": 8,
+          "pose": "walk",
+          "eyes": "wide",
+          "mouth": "smile"
+        }
+      ]
+    },
+    {
+      "frame": 733,
+      "word": "clean",
+      "characters": [
+        {
+          "id": "host",
+          "x": 680,
+          "slide": true,
+          "slideFrames": 8,
+          "pose": "pointing"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "dishes",
+          "until": 760
+        }
+      ]
+    },
+    {
+      "frame": 740,
+      "word": "the",
+      "characters": [
+        {
+          "id": "host",
+          "x": 400,
+          "slide": true,
+          "slideFrames": 8,
+          "pose": "walk"
+        }
+      ]
+    },
+    {
+      "frame": 756,
+      "word": "house",
+      "characters": [
+        {
+          "id": "host",
+          "x": 680,
+          "slide": true,
+          "slideFrames": 8,
+          "pose": "pointing"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Particles",
+          "kind": "sparkles",
+          "target": "mess",
+          "until": 770
+        }
+      ]
+    },
+    {
+      "frame": 765,
+      "word": "at",
+      "props": [
+        {
+          "id": "dishes",
+          "exit": "sink"
+        },
+        {
+          "id": "mess",
+          "exit": "sink"
+        }
+      ],
+      "characters": [
+        {
+          "id": "host",
+          "x": 540,
+          "slide": true,
+          "pose": "celebrate",
+          "eyes": "spiral",
+          "mouth": "wide"
+        }
+      ]
+    },
+    {
+      "frame": 769,
+      "word": "1am.",
+      "props": [
+        {
+          "id": "moon",
+          "x": 780,
+          "y": 560,
+          "text": "",
+          "layer": "back",
+          "enter": "fade"
+        }
+      ],
+      "fx": [
+        {
+          "type": "Stamp",
+          "text": "1 AM",
+          "x": 540,
+          "y": 700,
+          "size": 130,
+          "until": 800
+        }
+      ]
+    }
+  ]
+}
